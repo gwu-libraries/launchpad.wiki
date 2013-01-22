@@ -3,23 +3,24 @@ Feature: **Launchpad displays non-Roman character sets**.
 
 Reference: Django patch applied. [README](https://github.com/gwu-libraries/launchpad/blob/master/README.md)
 
-Test Cases: [8876792 ](http://findit.library.gwu.edu/item/8876792 ) French diacritics; [11748640 ](http://findit.library.gwu.edu/item/11748640 ) German diacritics; [7771985](http://findit.library.gwu.edu/item/7771985) Chinese characters.
+* Test Cases: [8876792 ](http://findit.library.gwu.edu/item/8876792 ) French diacritics; [11748640 ](http://findit.library.gwu.edu/item/11748640 ) German diacritics; [7771985](http://findit.library.gwu.edu/item/7771985) Chinese characters.
 
 ## Release: m10_002 01/09/2013
 Feature: **Bug Fix: Error eliminated when evaluating Georgetown bibids from z39.50 query**.
 
 Reference: [Issue 269](https://github.com/gwu-libraries/launchpad/commit/e4924efb266610644c55134863690034c397fd9d)
 
-Test Case: [7380262](http://findit.library.gwu.edu/item/7380262) will include Georgetown's holdings.
+* Test Case: [7380262](http://findit.library.gwu.edu/item/7380262) will include Georgetown's holdings.
 
 Feature: **Bug Fix: Error eliminated when retrieving GT / GM holdings for items that have no matching WRLC record**.
 
 Reference: [Issue 273](https://github.com/gwu-libraries/launchpad/commit/3dd42895d1429745db605a68e296a10e41ad0cf5)
 
-Test Case: [http://findit.library.gwu.edu/item/m2001110](http://findit.library.gwu.edu/item/m2001110) returns the title "Public policy in Asia implications for business and government". The words Asia and implications may display without spacing. _This is caused by a problem with the data not having required delimiters_, not with pymarc.
+* Test Case: [http://findit.library.gwu.edu/item/m2001110](http://findit.library.gwu.edu/item/m2001110) returns the title "Public policy in Asia implications for business and government". The words Asia and implications may display without spacing. _This is caused by a problem with the data not having required delimiters_, not with pymarc.
 
 Feature: **Diacritic characters in author fields and title fields are displayed**
 
 Reference: [Issue 274](https://github.com/gwu-libraries/launchpad/commit/58f770b7ecf7ae66edf134581b61a13788643d82)
 
-Test Case: [12280154](http://findit.library.gwu.edu/item/12280154) returns a record with French diacritics in title and author fields.
+* Test Case: [12280154](http://findit.library.gwu.edu/item/12280154) returns a record with French diacritics in title and author fields.
+
