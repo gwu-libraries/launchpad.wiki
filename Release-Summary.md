@@ -40,6 +40,6 @@ Summary: 13 issues
 ## Release: m9_002
 Release Date: 11/29/2012
 
-Summary: 13 issues
+Summary: 4 issues
 
 { add list, reference, test cases here }
