@@ -16,4 +16,4 @@ Feature: **Bug Fix: Error eliminated when retrieving GT / GM holdings for items 
 
 Reference: [Issue 273](https://github.com/gwu-libraries/launchpad/commit/3dd42895d1429745db605a68e296a10e41ad0cf5)
 
-Test Case: [http://findit.library.gwu.edu/item/m2001110](http://findit.library.gwu.edu/item/m2001110)returns the title "Public policy in Asia implications for business and government". The words Asia and implications may display without spacing. _This is caused by a problem with the data not having required delimiters_, not with pymarc.
+Test Case: [http://findit.library.gwu.edu/item/m2001110](http://findit.library.gwu.edu/item/m2001110) returns the title "Public policy in Asia implications for business and government". The words Asia and implications may display without spacing. _This is caused by a problem with the data not having required delimiters_, not with pymarc.
