@@ -24,7 +24,7 @@ Reference: [Issue 274](https://github.com/gwu-libraries/launchpad/commit/58f770b
 
 * Test Case: [12280154](http://findit.library.gwu.edu/item/12280154) returns a record with French diacritics in title and author fields.
 
-Feature:**Bug Fix: Error eliminated when diacritic characters are in ISBN values**.
+Feature: **Bug Fix: Error eliminated when diacritic characters are in ISBN values**.
 
 Reference: [Issue 275](https://github.com/gwu-libraries/launchpad/commit/b1341715ee228adde16ff891a670325fddf3f750)
 
