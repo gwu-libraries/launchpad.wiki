@@ -17,3 +17,9 @@ Feature: **Bug Fix: Error eliminated when retrieving GT / GM holdings for items 
 Reference: [Issue 273](https://github.com/gwu-libraries/launchpad/commit/3dd42895d1429745db605a68e296a10e41ad0cf5)
 
 Test Case: [http://findit.library.gwu.edu/item/m2001110](http://findit.library.gwu.edu/item/m2001110) returns the title "Public policy in Asia implications for business and government". The words Asia and implications may display without spacing. _This is caused by a problem with the data not having required delimiters_, not with pymarc.
+
+Feature: **Diacritic characters in author fields and title fields are displayed**
+
+Reference: [Issue 274](https://github.com/gwu-libraries/launchpad/commit/58f770b7ecf7ae66edf134581b61a13788643d82)
+
+Test Case: [12280154](http://findit.library.gwu.edu/item/12280154) returns a record with French diacritics in title and author fields.
