@@ -12,7 +12,7 @@ Reference: [Issue 269](https://github.com/gwu-libraries/launchpad/commit/e4924ef
 
 Test Case: [7380262](http://findit.library.gwu.edu/item/7380262) will include Georgetown's holdings.
 
-Feature: **Bug Fix: Error eliminated when retrieving GT / GM holdings for items that have no matching WRLC record.
+Feature: **Bug Fix: Error eliminated when retrieving GT / GM holdings for items that have no matching WRLC record**.
 
 Reference: [Issue 273](https://github.com/gwu-libraries/launchpad/commit/3dd42895d1429745db605a68e296a10e41ad0cf5)
 
