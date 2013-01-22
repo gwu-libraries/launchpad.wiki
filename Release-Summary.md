@@ -8,7 +8,7 @@ Reference: Django patch applied. [README](https://github.com/gwu-libraries/launc
 ## Release: m10_002 
 Release Date: 01/09/2013 
 
-Summary: Four bug fixes
+Summary: Four issues
 
 Feature: **Bug Fix: Return Georgetown records from z39.50 query (Fix error with conditional test)**.
 
@@ -30,3 +30,16 @@ Feature: **Bug Fix: Handle diacritic characters in ISBN values**.
 * Reference: [Issue 275](https://github.com/gwu-libraries/launchpad/commit/b1341715ee228adde16ff891a670325fddf3f750)
 Test Case: Same as issue 274 above. You can't see the Voyager bib_index table here, but the full ISBN value contains diacritics.
 
+## Release: m10_001
+Release Date: 12/19/2012
+
+Summary: 13 issues
+
+{ add list, reference, test cases here }
+
+## Release: m9_002
+Release Date: 11/29/2012
+
+Summary: 13 issues
+
+{ add list, reference, test cases here }
