@@ -13,7 +13,7 @@ Summary: Four issues
 Feature: **Bug Fix: Return Georgetown records from z39.50 query (Fix error with conditional test)**.
 
 * Reference: [Issue 269](https://github.com/gwu-libraries/launchpad/commit/e4924efb266610644c55134863690034c397fd9d)
-Test Case: [7380262](http://findit.library.gwu.edu/item/7380262) will include Georgetown's holdings.
+Test Case: [7380262](http://findit.library.gwu.edu/item/7380262) returns "From war to democracy : dilemmas of peacebuilding" held by several libraries and includes Georgetown's holdings.
 
 Feature: **Bug Fix: Handle GT / GM holdings for items that have no matching WRLC record**.
 
