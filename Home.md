@@ -1,2 +1,3 @@
 Welcome to the launchpad wiki!
-Release Summary with test examples.
+
+[Relase Summary with test examples](Release_Summary).
