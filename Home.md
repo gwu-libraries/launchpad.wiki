@@ -1,3 +1,3 @@
-Welcome to the launchpad wiki!
+This wiki contains a page that summarizes features by milestone. It includes test cases which the team may use for regression testing.
 
-[Relase Summary with test examples](Release_Summary).
+* [Release Summary with test examples](Release-Summary).
