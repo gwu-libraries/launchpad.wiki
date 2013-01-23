@@ -26,7 +26,7 @@ Test Case: [12280154](http://findit.library.gwu.edu/item/12280154) returns "Des 
 Feature: **Bug Fix: Handle diacritic characters in ISBN values**.
 
 * Reference: [Issue 275](https://github.com/gwu-libraries/launchpad/commit/b1341715ee228adde16ff891a670325fddf3f750)
-Test Case: Same as issue 274 above. You can't see the Voyager bib_index table here, but the full ISBN value contains diacritics.
+Test Case: Same as issue 274 above, [12280154](http://findit.library.gwu.edu/item/12280154). You can't see the Voyager bib_index table here, but the full ISBN value contains diacritics.
 
 ## Release: m10_001
 Release Date: 12/19/2012
