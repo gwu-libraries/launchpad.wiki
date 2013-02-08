@@ -10,7 +10,7 @@ Summary: 15 issues
 Feature: **Integration of Serials Solutions 360Link API providing the name of the vendor and date range coverage for full text online resources.
 
 * Reference [Issue 42] (https://github.com/gwu-libraries/launchpad/commit/5b4f7e2d7072a9e40bed6a1bf091ce94ad13d801)
-Test Case: [2301184] The publishers weekly. George Washington has full text online from multiple vendors, including Gale, Factiva, ABI/Inform, ProQuest, Academic Search Complete, etc.
+Test Case: [[2301184](http://findit.library.gwu.edu/item/2301184)] The publishers weekly. George Washington has full text online from multiple vendors, including Gale, Factiva, ABI/Inform, ProQuest, Academic Search Complete, etc.
 
 Feature: ** Bug Fix: Exclude ISBN numbers having the word 'set' in the value. This ensures only one title is returned instead of multiple related titles like a collection of Mark Twain writings.
 
