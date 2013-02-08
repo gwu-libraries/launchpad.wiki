@@ -56,6 +56,13 @@ Feature: **Ignore 035a value = bibid when looking up GM bibid**
 
 Test Case: Request for [item/m2763893](http://findit.library.gwu.edu/item/m2763893) should not find a GW bib; it should return "Journey to Persia" held by GM only, with URL .../item/m2763893
 
+Feature: **Verify 035a value returned from z39.50 is an OCLC number before passing it to OpenLibrary API** 
+
+* Reference: [Issue 282] (https://github.com/gwu-libraries/launchpad/commit/23645ffa4b601760241d1b2759814e49089b9550)
+
+Test Case: GM's bib m2009021 has an 035a value (CaPaEBR)ebr10210251. A request for [item/m2009021](http://findit.library.gwu.edu/item/m2009021) should return GM's title, but no Open Library link.
+
+
 ## Release: m10_002 
 Release Date: 01/09/2013 
 
