@@ -7,6 +7,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 Release Date: 01/23/2013 
 
 Summary: 15 issues
+
 Feature: **Integration of Serials Solutions 360Link API** providing the name of the vendor and date range coverage for full text online resources.
 
 * Reference [Issue 42] (https://github.com/gwu-libraries/launchpad/commit/5b4f7e2d7072a9e40bed6a1bf091ce94ad13d801)
@@ -18,6 +19,12 @@ Feature: **Bug Fix: Exclude ISBN numbers having the word 'set' in the value**. T
 
 Test Case: [4110357] search for isbn/0195113454 or [0195090888 (trade ed. set : acid-free paper)](http://findit.library.gwu.edu/isbn/0195090888 (trade ed. set : acid-free paper))
 Althought this ISBN value contains set, it should return only four holdings of "A Connecticut Yankee in King Arthur's Court". (An ALADIN catalog search by isbn 0195090888 would retrieve a set of 59 bib records.)
+
+Feature: **Exclude suppressed bib records from the process that finds related bibs by standard number**
+
+* Reference: [Issue 259](https://github.com/gwu-libraries/launchpad/commit/6bf2049bc9f0110df92d7e2a207c18ee2ca6858b)
+
+Test Case: [[3747375](findit.library.gwu.edu/item/3747375)] Bib is suppressed; search return 'No items found'. Search for [isbn/0374273669](http://findit.library.gwu.edu/isbn/0374273669) should return three bib records (it ignored 3747375)
 
 ## Release: m10_002 
 Release Date: 01/09/2013 
