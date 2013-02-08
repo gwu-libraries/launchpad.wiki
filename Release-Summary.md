@@ -50,6 +50,12 @@ Feature: **Cache JSON page views**
 
 Test Case: Request a [JSON](http://findit.library.gwu.edu/item/m2001110.json) view; then request it again. The response to the second request should be immediate.
 
+Feature: **Ignore 035a value = bibid when looking up GM bibid** 
+
+* Reference: [Issue 281] (https://github.com/gwu-libraries/launchpad/commit/747fe999a2903e9d793dab6ed8f31bf2a1c208f1)
+
+Test Case: Request for [item/m2763893](http://findit.library.gwu.edu/item/m2763893) should not find a GW bib; it should return "Journey to Persia" held by GM only, with URL .../item/m2763893
+
 ## Release: m10_002 
 Release Date: 01/09/2013 
 
