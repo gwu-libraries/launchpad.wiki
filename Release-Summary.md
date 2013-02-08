@@ -38,6 +38,12 @@ Feature: **Bug Fix: Display JSON view in cases where the GM id is not found in V
 
 Test Case: Request [m2001110.json](http://findit.library.gwu.edu/item/m2001110.json) returns JSON for Mason id 2001110
 
+Feature: **Bug Fix: Display JSON view in cases there are Unicode diacritics**
+
+* Reference: [Issue 278] (https://github.com/gwu-libraries/launchpad/commit/18fea6b46e3721264f7034b676c797b8784d23f3)
+
+Test Case: [7765829.json](http://findit.library.gwu.edu/item/7765829.json) successfully returns JSON.
+
 
 ## Release: m10_002 
 Release Date: 01/09/2013 
