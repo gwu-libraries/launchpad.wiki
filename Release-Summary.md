@@ -20,7 +20,7 @@ Feature: **Bug Fix: Exclude ISBN numbers having the word 'set' in the value**. T
 * Reference: [Issue 254] (https://github.com/gwu-libraries/launchpad/commit/dca00d1bf5c744369ae071aaa880cd1350c1a599)
 
 Test Case: [4110357] search for isbn/0195113454 or [0195090888 (trade ed. set : acid-free paper)](http://findit.library.gwu.edu/isbn/0195090888 (trade ed. set : acid-free paper))
-Althought this ISBN value contains set, it should return only four holdings of "A Connecticut Yankee in King Arthur's Court". (An ALADIN catalog search by isbn 0195090888 would retrieve a set of 59 bib records.)
+Althought this ISBN value contains set, it should return only four holdings of "A Connecticut Yankee in King Arthur's Court" represented by bibid 4110357. (An ALADIN catalog search by isbn 0195090888 would retrieve a set of 59 bib records.)
 
 Feature: **Bug Fix: Exclude suppressed bib records from the process that finds related bibs by standard number**
 
