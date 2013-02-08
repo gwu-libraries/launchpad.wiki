@@ -12,7 +12,7 @@ Feature: **Integration of Serials Solutions 360Link API** providing the name of 
 * Reference [Issue 42] (https://github.com/gwu-libraries/launchpad/commit/5b4f7e2d7072a9e40bed6a1bf091ce94ad13d801)
 Test Case: [[2301184](http://findit.library.gwu.edu/item/2301184)] The publishers weekly. George Washington has full text online from multiple vendors, including Gale, Factiva, ABI/Inform, ProQuest, Academic Search Complete, etc.
 
-Feature: ** Bug Fix: Exclude ISBN numbers having the word 'set' in the value**. This ensures only one title is returned instead of multiple related titles like a collection of Mark Twain writings.
+Feature: **Bug Fix: Exclude ISBN numbers having the word 'set' in the value**. This ensures only one title is returned instead of multiple related titles like a collection of Mark Twain writings.
 
 * Reference: [Issue 254] (https://github.com/gwu-libraries/launchpad/commit/dca00d1bf5c744369ae071aaa880cd1350c1a599)
 
@@ -24,7 +24,6 @@ Release Date: 01/09/2013
 
 Summary: Four issues
 
-* Reference [Issue 43]
 Feature: **Bug Fix: Return Georgetown records from z39.50 query (Fix error with conditional test)**.
 
 * Reference: [Issue 269](https://github.com/gwu-libraries/launchpad/commit/e4924efb266610644c55134863690034c397fd9d)
