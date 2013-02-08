@@ -3,7 +3,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 
 * Reference: Django patch applied. [README](https://github.com/gwu-libraries/launchpad/blob/master/README.md) 
 
-Test Cases: [8876792 ](http://findit.library.gwu.edu/item/8876792 ) French diacritics; [11748640 ](http://findit.library.gwu.edu/item/11748640 ) German diacritics; [7771985](http://findit.library.gwu.edu/item/7771985) Chinese characters.
+* Test Cases: [8876792 ](http://findit.library.gwu.edu/item/8876792 ) French diacritics; [11748640 ](http://findit.library.gwu.edu/item/11748640 ) German diacritics; [7771985](http://findit.library.gwu.edu/item/7771985) Chinese characters.
 
 ## Release: m11
 Release Date: 01/23/2013 
@@ -13,56 +13,57 @@ Summary: 15 issues
 Feature: **Integration of Serials Solutions 360Link API** providing the name of the vendor and date range coverage for full text online resources.
 
 * Reference [Issue 42] (https://github.com/gwu-libraries/launchpad/commit/5b4f7e2d7072a9e40bed6a1bf091ce94ad13d801)
-Test Case: [[2301184](http://findit.library.gwu.edu/item/2301184)] The publishers weekly. George Washington has full text online from multiple vendors, including Gale, Factiva, ABI/Inform, ProQuest, Academic Search Complete, etc.
+
+* Test Case: [[2301184](http://findit.library.gwu.edu/item/2301184)] The publishers weekly. George Washington has full text online from multiple vendors, including Gale, Factiva, ABI/Inform, ProQuest, Academic Search Complete, etc.
 
 Feature: **Bug Fix: Exclude ISBN numbers having the word 'set' in the value**. This ensures only one title is returned instead of multiple related titles like a collection of Mark Twain writings.
 
 * Reference: [Issue 254] (https://github.com/gwu-libraries/launchpad/commit/dca00d1bf5c744369ae071aaa880cd1350c1a599)
 
-Test Case: [4110357] search for isbn/0195113454 or [0195090888 (trade ed. set : acid-free paper)](http://findit.library.gwu.edu/isbn/0195090888 (trade ed. set : acid-free paper))
+* Test Case: [4110357] search for isbn/0195113454 or [0195090888 (trade ed. set : acid-free paper)](http://findit.library.gwu.edu/isbn/0195090888 (trade ed. set : acid-free paper))
 Althought this ISBN value contains set, it should return only four holdings of "A Connecticut Yankee in King Arthur's Court" represented by bibid 4110357. (An ALADIN catalog search by isbn 0195090888 would retrieve a set of 59 bib records.)
 
 Feature: **Bug Fix: Exclude suppressed bib records from the process that finds related bibs by standard number**
 
 * Reference: [Issue 259](https://github.com/gwu-libraries/launchpad/commit/6bf2049bc9f0110df92d7e2a207c18ee2ca6858b)
 
-Test Case: [3747375](findit.library.gwu.edu/item/3747375)] Bib is suppressed; search return 'No items found'. Search for [isbn/0374273669](http://findit.library.gwu.edu/isbn/0374273669) should return three bib records (it ignored 3747375)
+* Test Case: [3747375](findit.library.gwu.edu/item/3747375)] Bib is suppressed; search return 'No items found'. Search for [isbn/0374273669](http://findit.library.gwu.edu/isbn/0374273669) should return three bib records (it ignored 3747375)
 
 Feature: **Bug Fix: Display link to Georgetown electronic resources**
 
 * Reference: [Issue 271] (https://github.com/gwu-libraries/launchpad/commit/0505cd35d1abe44f7a843295e4ce6e9154ad8445)
 
-Test Cases: These GT titles should have links to GT electronic resources. [12306700](http://gwfindit-test.wrlc.org/item/12306700), [12294804](http://gwfindit-test.wrlc.org/item/12294804)
+* Test Cases: These GT titles should have links to GT electronic resources. [12306700](http://gwfindit-test.wrlc.org/item/12306700), [12294804](http://gwfindit-test.wrlc.org/item/12294804)
 
 Feature: **Bug Fix: Display JSON view in cases where the GM id is not found in Voyager**
 
 * Reference: [Issue 272] (https://github.com/gwu-libraries/launchpad/commit/f290767f5e04bce4d53d1e8b61ab944db0cc0ad8)
 
-Test Case: Request [m2001110.json](http://findit.library.gwu.edu/item/m2001110.json) returns JSON for Mason id 2001110
+* Test Case: Request [m2001110.json](http://findit.library.gwu.edu/item/m2001110.json) returns JSON for Mason id 2001110
 
 Feature: **Bug Fix: Display JSON view in cases there are Unicode diacritics**
 
 * Reference: [Issue 278] (https://github.com/gwu-libraries/launchpad/commit/18fea6b46e3721264f7034b676c797b8784d23f3)
 
-Test Case: [7765829.json](http://findit.library.gwu.edu/item/7765829.json) successfully returns JSON.
+* Test Case: [7765829.json](http://findit.library.gwu.edu/item/7765829.json) successfully returns JSON.
 
 Feature: **Cache JSON page views**
 
 * Reference: [Issue 280] (https://github.com/gwu-libraries/launchpad/commit/7a6b3c0e2fc980f39eeed21dd89915ed09a36f66)
 
-Test Case: Request a [JSON](http://findit.library.gwu.edu/item/m2001110.json) view; then request it again. The response to the second request should be immediate.
+* Test Case: Request a [JSON](http://findit.library.gwu.edu/item/m2001110.json) view; then request it again. The response to the second request should be immediate.
 
 Feature: **Ignore 035a value = bibid when looking up GM bibid** 
 
 * Reference: [Issue 281] (https://github.com/gwu-libraries/launchpad/commit/747fe999a2903e9d793dab6ed8f31bf2a1c208f1)
 
-Test Case: Request for [item/m2763893](http://findit.library.gwu.edu/item/m2763893) should not find a GW bib; it should return "Journey to Persia" held by GM only, with URL .../item/m2763893
+* Test Case: Request for [item/m2763893](http://findit.library.gwu.edu/item/m2763893) should not find a GW bib; it should return "Journey to Persia" held by GM only, with URL .../item/m2763893
 
 Feature: **Verify 035a value returned from z39.50 is an OCLC number before passing it to OpenLibrary API** 
 
 * Reference: [Issue 282] (https://github.com/gwu-libraries/launchpad/commit/23645ffa4b601760241d1b2759814e49089b9550)
 
-Test Case: GM's bib m2009021 has an 035a value (CaPaEBR)ebr10210251. A request for [item/m2009021](http://findit.library.gwu.edu/item/m2009021) should return GM's title, but no Open Library link.
+* Test Case: GM's bib m2009021 has an 035a value (CaPaEBR)ebr10210251. A request for [item/m2009021](http://findit.library.gwu.edu/item/m2009021) should return GM's title, but no Open Library link.
 
 
 ## Release: m10_002 
@@ -73,24 +74,28 @@ Summary: Four issues
 Feature: **Bug Fix: Return Georgetown records from z39.50 query (Fix error with conditional test)**.
 
 * Reference: [Issue 269](https://github.com/gwu-libraries/launchpad/commit/e4924efb266610644c55134863690034c397fd9d)
-Test Case: [7380262](http://findit.library.gwu.edu/item/7380262) returns "From war to democracy : dilemmas of peacebuilding" held by several libraries and includes Georgetown's holdings.
+
+* Test Case: [7380262](http://findit.library.gwu.edu/item/7380262) returns "From war to democracy : dilemmas of peacebuilding" held by several libraries and includes Georgetown's holdings.
 
 Feature: **Bug Fix: Handle GT / GM holdings for items that have no matching WRLC record**.
 
 * Reference: [Issue 273](https://github.com/gwu-libraries/launchpad/commit/3dd42895d1429745db605a68e296a10e41ad0cf5)
-Test Case: [http://findit.library.gwu.edu/item/m2001110](http://findit.library.gwu.edu/item/m2001110) returns the title "Public policy in Asia implications for business and government". This example is a full text online holding held only at George Mason. There should be an Interlibrary Loan link. There should not be an Aladin link nor a CLS Request link. 
+
+* Test Case: [http://findit.library.gwu.edu/item/m2001110](http://findit.library.gwu.edu/item/m2001110) returns the title "Public policy in Asia implications for business and government". This example is a full text online holding held only at George Mason. There should be an Interlibrary Loan link. There should not be an Aladin link nor a CLS Request link. 
 
 Note: The words "Asia" and "implications" may display without any spacing. _This is caused by a problem with the data not having required delimiters_, not with pymarc.
 
 Feature: **Bug Fix: Handle diacritic characters in author fields as well as title fields**.
 
 * Reference: [Issue 274](https://github.com/gwu-libraries/launchpad/commit/58f770b7ecf7ae66edf134581b61a13788643d82)
-Test Case: [12280154](http://findit.library.gwu.edu/item/12280154) returns "Des débuts qui comptent", a record with French diacritics in title and author fields.
+
+* Test Case: [12280154](http://findit.library.gwu.edu/item/12280154) returns "Des débuts qui comptent", a record with French diacritics in title and author fields.
 
 Feature: **Bug Fix: Handle diacritic characters in ISBN values**.
 
 * Reference: [Issue 275](https://github.com/gwu-libraries/launchpad/commit/b1341715ee228adde16ff891a670325fddf3f750)
-Test Case: Same as issue 274 above, [12280154](http://findit.library.gwu.edu/item/12280154). You can't see the Voyager bib_index table here, but the full ISBN value contains diacritics.
+
+* Test Case: Same as issue 274 above, [12280154](http://findit.library.gwu.edu/item/12280154). You can't see the Voyager bib_index table here, but the full ISBN value contains diacritics.
 
 ## Release: m10_001
 Release Date: 12/19/2012
