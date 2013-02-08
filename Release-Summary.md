@@ -32,6 +32,13 @@ Feature: **Bug Fix: Display link to Georgetown electronic resources**
 
 Test Cases: These GT titles should have links to GT electronic resources. [12306700](http://gwfindit-test.wrlc.org/item/12306700), [12294804](http://gwfindit-test.wrlc.org/item/12294804)
 
+Feature: **Bug Fix: Display JSON view in cases where the GM id is not found in Voyager**
+
+* Reference: [Issue 272] (https://github.com/gwu-libraries/launchpad/commit/f290767f5e04bce4d53d1e8b61ab944db0cc0ad8)
+
+Test Case: Request [m2001110.json](http://findit.library.gwu.edu/item/m2001110.json) returns JSON for Mason id 2001110
+
+
 ## Release: m10_002 
 Release Date: 01/09/2013 
 
