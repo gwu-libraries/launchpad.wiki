@@ -44,6 +44,11 @@ Feature: **Bug Fix: Display JSON view in cases there are Unicode diacritics**
 
 Test Case: [7765829.json](http://findit.library.gwu.edu/item/7765829.json) successfully returns JSON.
 
+Feature: **Cache JSON page views**
+
+* Reference: [Issue 280] (https://github.com/gwu-libraries/launchpad/commit/7a6b3c0e2fc980f39eeed21dd89915ed09a36f66)
+
+Test Case: Request a [JSON](http://findit.library.gwu.edu/item/m2001110.json) view; then request it again. The response to the second request should be immediate.
 
 ## Release: m10_002 
 Release Date: 01/09/2013 
