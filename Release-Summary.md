@@ -3,11 +3,28 @@ Feature: **Launchpad displays non-Roman character sets**.
 
 * Reference: Django patch applied. [README](https://github.com/gwu-libraries/launchpad/blob/master/README.md) Test Cases: [8876792 ](http://findit.library.gwu.edu/item/8876792 ) French diacritics; [11748640 ](http://findit.library.gwu.edu/item/11748640 ) German diacritics; [7771985](http://findit.library.gwu.edu/item/7771985) Chinese characters.
 
+## Release: m11
+Release Date: 01/23/2013 
+
+Summary: 15 issues
+Feature: **Integration of Serials Solutions 360Link API providing the name of the vendor and date range coverage for full text online resources.
+
+* Reference [Issue 42] (https://github.com/gwu-libraries/launchpad/commit/5b4f7e2d7072a9e40bed6a1bf091ce94ad13d801)
+Test Case: [2301184] The publishers weekly. George Washington has full text online from multiple vendors, including Gale, Factiva, ABI/Inform, ProQuest, Academic Search Complete, etc.
+
+Feature: ** Bug Fix: Exclude ISBN numbers having the word 'set' in the value. This ensures only one title is returned instead of multiple related titles like a collection of Mark Twain writings.
+
+* Reference: [Issue 254] (https://github.com/gwu-libraries/launchpad/commit/dca00d1bf5c744369ae071aaa880cd1350c1a599)
+
+Test Case: [4110357] search for isbn/0195113454 or isbn/0195090888 (trade ed. set : acid-free paper)
+Althought this ISBN value contains set, it should return only four holdings of "A Connecticut Yankee in King Arthur's Court". (An ALADIN catalog search by isbn 0195090888 would retrieve a set of 59 bib records.)
+
 ## Release: m10_002 
 Release Date: 01/09/2013 
 
 Summary: Four issues
 
+* Reference [Issue 43]
 Feature: **Bug Fix: Return Georgetown records from z39.50 query (Fix error with conditional test)**.
 
 * Reference: [Issue 269](https://github.com/gwu-libraries/launchpad/commit/e4924efb266610644c55134863690034c397fd9d)
