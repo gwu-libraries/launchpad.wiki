@@ -120,7 +120,7 @@ Feature: **Bug Fix: Handle KeyError when missing LCCN**.
 
 Test Case: [84197] (http://findit.library.gwu.edu/item/84197) This item search returns No Items Found page without error.
 
-Feature: **Match on GT library id when searching items with prefix of ".b"**
+Feature: **Match on GT library id when searching items with prefix of ".b"** Avoid conflict with Howard Millenium record with same id.
 
 * Reference: [Issue 244] (https://github.com/gwu-libraries/launchpad/commit/ec46ff6561eee2b3788ce35721832258bbb6a799)
 
