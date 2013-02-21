@@ -112,6 +112,13 @@ Feature: **Bug Fix: Clean ISBN before calling OpenLibrary fixes assertion errors
 
 * Reference: [Issue 267] (https://github.com/gwu-libraries/launchpad/commit/e26ddf02f66c74d4408a77462256589a403c2d0a)
 
+* Test Case: This search results in a book which is not available at WRLC libraries. (http://findit.library.gwu.edu/isbn/0253327369). The Heritage of Russian Verse.
+
+Feature: **Bug Fix: Handle KeyError when missing LCCN**.
+
+* Reference: [Issue 262] (https://github.com/gwu-libraries/launchpad/commit/fcff690d619e4a2fa7c68f58637435ecfed50d92)
+
+Test Case: [[84197(http://findit.library.gwu.edu/item/84197)] This item search returns No Items Found page without error.
 
 ## Release: m9_002
 Release Date: 11/29/2012
