@@ -118,7 +118,14 @@ Feature: **Bug Fix: Handle KeyError when missing LCCN**.
 
 * Reference: [Issue 262] (https://github.com/gwu-libraries/launchpad/commit/fcff690d619e4a2fa7c68f58637435ecfed50d92)
 
-Test Case: [84197] ((http://findit.library.gwu.edu/item/84197) This item search returns No Items Found page without error.
+Test Case: [84197] (http://findit.library.gwu.edu/item/84197) This item search returns No Items Found page without error.
+
+Feature: **Match on GT library id when searching items with prefix of ".b"**
+
+* Reference: [Issue 244] (https://github.com/gwu-libraries/launchpad/commit/ec46ff6561eee2b3788ce35721832258bbb6a799)
+
+Test Case: [.b1001780x] (http://findit.library.gwu.edu/item/.b1001780x) Search returns GT-owned title "Time's arrow and evolution" (WRLC bibid 4212123)
+
 
 ## Release: m9_002
 Release Date: 11/29/2012
