@@ -102,7 +102,16 @@ Release Date: 12/19/2012
 
 Summary: 13 issues
 
-{ add list, reference, test cases here }
+Feature: **Bug Fix: Fixed LCCN parser rules to avoid invalid OpenLibrary match**.
+
+* Reference: [Issue 268] (https://github.com/gwu-libraries/launchpad/commit/f3ebc910a832525a00e01b5bbe133ce33972e50a)
+
+* Test Case: [2655915] (http://findit.library.gwu.edu/item/2656915). This search returns one holding from GT and CU. There should not be an OpenLibrary link.
+
+Feature: **Bug Fix: Clean ISBN before calling OpenLibrary fixes assertion errors**.
+
+* Reference: [Issue 267] (https://github.com/gwu-libraries/launchpad/commit/e26ddf02f66c74d4408a77462256589a403c2d0a)
+
 
 ## Release: m9_002
 Release Date: 11/29/2012
