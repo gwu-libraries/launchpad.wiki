@@ -11,28 +11,30 @@ Release Date: 03/20/2013
 
 Summary: Five issues
 
-Feature: **Bug Fix: Include GT online holdings
+Feature: **Bug Fix: Include GT online holdings**
 
 * Reference: [Issue 238] 
-* Test Case (live): [[10538310](http://findit.library.gwu.edu/item/10538310)] Returns GT holding with full-text link.
-* Test Case (gwfindit-test): [[10538310](http://gwfindit-test.wrlc.org/item/10538310)] Returns GT holding with full-text link.
+* Test Case (live): [[10538310](http://findit.library.gwu.edu/item/10538310)] 
+* Test Case (gwfindit-test): [[10538310](http://gwfindit-test.wrlc.org/item/10538310)] Returns GT holding, with full-text link.
 
-Feature: **Bug Fix: Display title information
+Feature: **Bug Fix: Display title information**
 * Reference: [Issue 277] 
-* Test Case (live): [[12337921](http://findit.library.gwu.edu/item/12337921)] Bibliographic info includes the title containing diacritics.
-* Test Case (gwfindit-test): [[12337921](http://gwfindit-test.wrlc.org/item/12337921)] 
+* Test Case (live): [[12337921](http://findit.library.gwu.edu/item/12337921)] 
+* Test Case (gwfindit-test): [[12337921](http://gwfindit-test.wrlc.org/item/12337921)]
+Bibliographic information should now include the title containing diacritics. 
 
-Feature: **Bug Fix: Include the full-text link on GT holding
+Feature: **Bug Fix: Include the full-text link on GT holdings**
 * Reference: [Issue 292] 
-* Test Case (live): [[7460812](http://findit.library.gwu.edu/item/7460812)] The GT holding should have a full text link
-* Test Case (gwfindit-test): [[7460812](http://gwfindit-test.wrlc.org/item/8460812)]
+* Test Case (live): [[7460812](http://findit.library.gwu.edu/item/7460812)] 
+* Test Case (gwfindit-test): [[7460812](http://gwfindit-test.wrlc.org/item/7460812)]
+The GT holding should have a full text link.
 
-Feature: **Bug Fix: Include unicode in json output
+Feature: **Bug Fix: JSON should not fail if unicode is present. Include unicode in json output**
 * Reference: [Issue 294] 
 * Test Case (live): [[7765474](http://findit.library.gwu.edu/item/7765474.json)] The JSON request should not fail, and the output will include unicode.
 * Test Case (gwfindit-test): [[7765474](http://gwfindit-test.wrlc.org/item/7765474.json)]
 
-Feature: **Change the ILLIAD sid to GWLaunchpad
+Feature: **Change the ILLIAD sid to say GWLaunchpad**
 * Reference: [Issue 265] 
 * Test Case (live): [[12222222](http://findit.library.gwu.edu/item/12222222)] 
 * Test Case (gwfindit-test): [[12222222](http://gwfindit-test.wrlc.org/item/12222222)]
