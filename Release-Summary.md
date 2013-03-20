@@ -38,7 +38,7 @@ Feature: **Change the ILLIAD sid to say GWLaunchpad**
 * Reference: [Issue 265] 
 * Test Case (live): [[12222222](http://findit.library.gwu.edu/item/12222222)] 
 * Test Case (gwfindit-test): [[12222222](http://gwfindit-test.wrlc.org/item/12222222)]
-Retrieve the title; click the link 'Request a copy from another library"; logon to MyAladin if not already logged on; notice the following value should be contained in the URL string "sid=GWLaunchpad" 
+Retrieve the title; click the link 'Request a copy from another library"; logon to MyAladin if not already logged on; notice the following value should be contained in the URL string "sid=GWLaunchpad" instead of "GWfindit"
 
 
 ## Release: m11
