@@ -15,14 +15,16 @@ Feature: **Integration of Serials Solutions 360Link API** providing the name of 
 
 * Reference [Issue 42] (https://github.com/gwu-libraries/launchpad/commit/5b4f7e2d7072a9e40bed6a1bf091ce94ad13d801)
 
-* Test Case: [[2301184](http://findit.library.gwu.edu/item/2301184)] The publishers weekly. George Washington has full text online from multiple vendors, including Gale, Factiva, ABI/Inform, ProQuest, Academic Search Complete, etc.
+* Test Case (live): [[2301184](http://findit.library.gwu.edu/item/2301184)] The publishers weekly. George Washington has full text online from multiple vendors, including Gale, Factiva, ABI/Inform, ProQuest, Academic Search Complete, etc.
+* Test Case (gwfindit-test): [[2301184](http://gwfindit-test.wrlc.org/item/2301184)] The publishers weekly. George Washington has full text online from multiple vendors, including Gale, Factiva, ABI/Inform, ProQuest, Academic Search Complete, etc.
 
 Feature: **Bug Fix: Exclude ISBN numbers having the word 'set' in the value**. This ensures only one title is returned instead of multiple related titles like a collection of Mark Twain writings.
 
 * Reference: [Issue 254] (https://github.com/gwu-libraries/launchpad/commit/dca00d1bf5c744369ae071aaa880cd1350c1a599)
 
-* Test Case: [4110357] search for isbn/0195113454 or [0195090888 (trade ed. set : acid-free paper)](http://findit.library.gwu.edu/isbn/0195090888 (trade ed. set : acid-free paper))
+* Test Case (live): [4110357] search for isbn/0195113454 or [0195090888 (trade ed. set : acid-free paper)](http://findit.library.gwu.edu/isbn/0195090888 (trade ed. set : acid-free paper))
 Althought this ISBN value contains set, it should return only four holdings of "A Connecticut Yankee in King Arthur's Court" represented by bibid 4110357. (An ALADIN catalog search by isbn 0195090888 would retrieve a set of 59 bib records.)
+* Test Case (gwfindit-test): (http://gwfindit-test.wrlc.org/isbn/0195090888 (trade ed. set : acid-free paper))
 
 Feature: **Bug Fix: Exclude suppressed bib records from the process that finds related bibs by standard number**
 
