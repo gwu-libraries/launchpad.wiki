@@ -6,6 +6,39 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (live): [8876792 ](http://findit.library.gwu.edu/item/8876792 ) French diacritics; [11748640 ](http://findit.library.gwu.edu/item/11748640 ) German diacritics; [7771985](http://findit.library.gwu.edu/item/7771985) Chinese characters.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
+## Release: m11_002
+Release Date: 03/20/2013 
+
+Summary: Five issues
+
+Feature: **Bug Fix: Include GT online holdings
+
+* Reference: [Issue 238] 
+* Test Case (live): [[10538310](http://findit.library.gwu.edu/item/10538310)] Returns GT holding with full-text link.
+* Test Case (gwfindit-test): [[10538310](http://gwfindit-test.wrlc.org/item/10538310)] Returns GT holding with full-text link.
+
+Feature: **Bug Fix: Display title information
+* Reference: [Issue 277] 
+* Test Case (live): [[12337921](http://findit.library.gwu.edu/item/12337921)] Bibliographic info includes the title containing diacritics.
+* Test Case (gwfindit-test): [[12337921](http://gwfindit-test.wrlc.org/item/12337921)] 
+
+Feature: **Bug Fix: Include the full-text link on GT holding
+* Reference: [Issue 292] 
+* Test Case (live): [[7460812](http://findit.library.gwu.edu/item/7460812)] The GT holding should have a full text link
+* Test Case (gwfindit-test): [[7460812](http://gwfindit-test.wrlc.org/item/8460812)]
+
+Feature: **Bug Fix: Include unicode in json output
+* Reference: [Issue 294] 
+* Test Case (live): [[7765474](http://findit.library.gwu.edu/item/7765474.json)] The JSON request should not fail, and the output will include unicode.
+* Test Case (gwfindit-test): [[7765474](http://gwfindit-test.wrlc.org/item/7765474.json)]
+
+Feature: **Change the ILLIAD sid to GWLaunchpad
+* Reference: [Issue 265] 
+* Test Case (live): [[12222222](http://findit.library.gwu.edu/item/12222222)] 
+* Test Case (gwfindit-test): [[12222222](http://gwfindit-test.wrlc.org/item/12222222)]
+Retrieve the title; click the link 'Request a copy from another library"; logon to MyAladin if not already logged on; notice the following value should be contained in the URL string "sid=GWLaunchpad" 
+
+
 ## Release: m11
 Release Date: 01/23/2013 
 
@@ -31,7 +64,7 @@ Feature: **Bug Fix: Exclude suppressed bib records from the process that finds r
 
 * Reference: [Issue 259](https://github.com/gwu-libraries/launchpad/commit/6bf2049bc9f0110df92d7e2a207c18ee2ca6858b)
 
-* Test Case (live): [3747375](findit.library.gwu.edu/item/3747375) Bib is suppressed; search return 'No items found'. Search for [isbn/0374273669](http://findit.library.gwu.edu/isbn/0374273669) should return three bib records (it ignored 3747375)
+* Test Case (live): [3747375](http://findit.library.gwu.edu/item/3747375) Bib is suppressed; search return 'No items found'. Search for [isbn/0374273669](http://findit.library.gwu.edu/isbn/0374273669) should return three bib records (it ignored 3747375)
 * Test Case (findit-test): [isbn/0374273669](http://gwfindit-test.wrlc.org/isbn/0374273669)
 
 Feature: **Bug Fix: Display link to Georgetown electronic resources**
@@ -133,15 +166,15 @@ Feature: **Bug Fix: Handle KeyError when missing LCCN**.
 
 * Reference: [Issue 262] (https://github.com/gwu-libraries/launchpad/commit/fcff690d619e4a2fa7c68f58637435ecfed50d92)
 
-Test Case (live): [84197] (http://findit.library.gwu.edu/item/84197) This item search returns No Items Found page without error.
-Test Case (gwfindit-test): [84197] (http://gwfindit-test.wrlc.org/item/84197) This item search returns No Items Found page without error.
+* Test Case (live): [84197] (http://findit.library.gwu.edu/item/84197) This item search returns No Items Found page without error.
+*Test Case (gwfindit-test): [84197] (http://gwfindit-test.wrlc.org/item/84197) This item search returns No Items Found page without error.
 
 Feature: **Match on GT library id when searching items with prefix of ".b"** Avoid conflict with Howard Millenium record with same id.
 
 * Reference: [Issue 244] (https://github.com/gwu-libraries/launchpad/commit/ec46ff6561eee2b3788ce35721832258bbb6a799)
 
-Test Case (live): [.b1001780x] (http://findit.library.gwu.edu/item/.b1001780x) Search returns GT-owned title "Time's arrow and evolution" (WRLC bibid 4212123)
-Test Case (gwfindit-test): [.b1001780x] (http://gwfindit-test.wrlc.org/item/.b1001780x) Search returns GT-owned title "Time's arrow and evolution" (WRLC bibid 4212123)
+* Test Case (live): [.b1001780x] (http://findit.library.gwu.edu/item/.b1001780x) Search returns GT-owned title "Time's arrow and evolution" (WRLC bibid 4212123)
+* Test Case (gwfindit-test): [.b1001780x] (http://gwfindit-test.wrlc.org/item/.b1001780x) Search returns GT-owned title "Time's arrow and evolution" (WRLC bibid 4212123)
 
 ## Release: m9_002
 Release Date: 11/29/2012
