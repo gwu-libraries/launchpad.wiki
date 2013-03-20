@@ -4,7 +4,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Reference: Django patch applied. [README](https://github.com/gwu-libraries/launchpad/blob/master/README.md) 
 
 * Test Cases (live): [8876792 ](http://findit.library.gwu.edu/item/8876792 ) French diacritics; [11748640 ](http://findit.library.gwu.edu/item/11748640 ) German diacritics; [7771985](http://findit.library.gwu.edu/item/7771985) Chinese characters.
-** Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
+* Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
 ## Release: m11
 Release Date: 01/23/2013 
@@ -24,19 +24,22 @@ Feature: **Bug Fix: Exclude ISBN numbers having the word 'set' in the value**. T
 
 * Test Case (live): [4110357] search for isbn/0195113454 or [0195090888 (trade ed. set : acid-free paper)](http://findit.library.gwu.edu/isbn/0195090888 (trade ed. set : acid-free paper))
 Althought this ISBN value contains set, it should return only four holdings of "A Connecticut Yankee in King Arthur's Court" represented by bibid 4110357. (An ALADIN catalog search by isbn 0195090888 would retrieve a set of 59 bib records.)
-* Test Case (gwfindit-test): (http://gwfindit-test.wrlc.org/isbn/0195090888 (trade ed. set : acid-free paper))
+* Test Case (gwfindit-test): 
+(http://gwfindit-test.wrlc.org/isbn/0195090888 (trade ed. set : acid-free paper))
 
 Feature: **Bug Fix: Exclude suppressed bib records from the process that finds related bibs by standard number**
 
 * Reference: [Issue 259](https://github.com/gwu-libraries/launchpad/commit/6bf2049bc9f0110df92d7e2a207c18ee2ca6858b)
 
-* Test Case: [3747375](findit.library.gwu.edu/item/3747375)] Bib is suppressed; search return 'No items found'. Search for [isbn/0374273669](http://findit.library.gwu.edu/isbn/0374273669) should return three bib records (it ignored 3747375)
+* Test Case (live): [3747375](findit.library.gwu.edu/item/3747375)] Bib is suppressed; search return 'No items found'. Search for [isbn/0374273669](http://findit.library.gwu.edu/isbn/0374273669) should return three bib records (it ignored 3747375)
+* Test Case (findit-test: [isbn/0374273669](http://gwfindit-test.wrlc.org/isbn/0374273669)
 
 Feature: **Bug Fix: Display link to Georgetown electronic resources**
 
 * Reference: [Issue 271] (https://github.com/gwu-libraries/launchpad/commit/0505cd35d1abe44f7a843295e4ce6e9154ad8445)
 
-* Test Cases: These GT titles should have links to GT electronic resources. [12306700](http://gwfindit-test.wrlc.org/item/12306700), [12294804](http://gwfindit-test.wrlc.org/item/12294804)
+* Test Cases (live): These GT titles should have links to GT electronic resources. [12306700](http://findit.library.gwu.edu/item/12306700), [12294804](http://findit.library.gwu.edu/item/12294804)
+* Test Case (gwfindit-test): (http://gwfindit-test.wrlc.org/item/12294804)
 
 Feature: **Bug Fix: Display JSON view in cases where the GM id is not found in Voyager**
 
