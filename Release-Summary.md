@@ -31,8 +31,8 @@ The GT holding should have a full text link.
 
 Feature: **Bug Fix: JSON should not fail if unicode is present. Include unicode in json output**
 * Reference: [Issue 294] 
-* Test Case (live): [[7765474](http://findit.library.gwu.edu/item/7765474.json)] The JSON request should not fail, and the output will include unicode.
-* Test Case (gwfindit-test): [[7765474](http://gwfindit-test.wrlc.org/item/7765474.json)]
+* Test Case (live): [[7765474](http://findit.library.gwu.edu/item/7765474.json)] 
+* Test Case (gwfindit-test): [[7765474](http://gwfindit-test.wrlc.org/item/7765474.json)] The JSON request should not fail, and the output will include unicode.
 
 Feature: **Change the ILLIAD sid to say GWLaunchpad**
 * Reference: [Issue 265] 
