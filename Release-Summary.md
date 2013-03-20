@@ -13,29 +13,29 @@ Summary: Five issues
 
 Feature: **Bug Fix: Include GT online holdings**
 
-* Reference: [Issue 238] 
+* Reference: [Issue 238](https://github.com/gwu-libraries/launchpad/issues/238)
 * Test Case (live): [[10538310](http://findit.library.gwu.edu/item/10538310)] 
 * Test Case (gwfindit-test): [[10538310](http://gwfindit-test.wrlc.org/item/10538310)] Returns GT holding, with full-text link.
 
 Feature: **Bug Fix: Display title information**
-* Reference: [Issue 277] 
+* Reference: [Issue 277](https://github.com/gwu-libraries/launchpad/issues/277)
 * Test Case (live): [[12337921](http://findit.library.gwu.edu/item/12337921)] 
 * Test Case (gwfindit-test): [[12337921](http://gwfindit-test.wrlc.org/item/12337921)]
 Bibliographic information should now include the title containing diacritics. 
 
 Feature: **Bug Fix: Include the full-text link on GT holdings**
-* Reference: [Issue 292] 
+* Reference: [Issue 292](https://github.com/gwu-libraries/launchpad/issues/292)
 * Test Case (live): [[7460812](http://findit.library.gwu.edu/item/7460812)] 
 * Test Case (gwfindit-test): [[7460812](http://gwfindit-test.wrlc.org/item/7460812)]
 The GT holding should have a full text link.
 
 Feature: **Bug Fix: JSON should not fail if unicode is present. Include unicode in json output**
-* Reference: [Issue 294] 
+* Reference: [Issue 294](https://github.com/gwu-libraries/launchpad/issues/294)
 * Test Case (live): [[7765474](http://findit.library.gwu.edu/item/7765474.json)] 
 * Test Case (gwfindit-test): [[7765474](http://gwfindit-test.wrlc.org/item/7765474.json)] The JSON request should not fail, and the output will include unicode.
 
 Feature: **Change the ILLIAD sid to say GWLaunchpad**
-* Reference: [Issue 265] 
+* Reference: [Issue 265](https://github.com/gwu-libraries/launchpad/issues/265)
 * Test Case (live): [[12222222](http://findit.library.gwu.edu/item/12222222)] 
 * Test Case (gwfindit-test): [[12222222](http://gwfindit-test.wrlc.org/item/12222222)]
 Retrieve the title; click the link 'Request a copy from another library"; logon to MyAladin if not already logged on; notice the following value should be contained in the URL string "sid=GWLaunchpad" instead of "GWfindit"
