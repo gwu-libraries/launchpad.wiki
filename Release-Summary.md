@@ -25,52 +25,55 @@ Feature: **Bug Fix: Exclude ISBN numbers having the word 'set' in the value**. T
 * Test Case (live): [4110357] search for isbn/0195113454 or [0195090888 (trade ed. set : acid-free paper)](http://findit.library.gwu.edu/isbn/0195090888 (trade ed. set : acid-free paper))
 Althought this ISBN value contains set, it should return only four holdings of "A Connecticut Yankee in King Arthur's Court" represented by bibid 4110357. (An ALADIN catalog search by isbn 0195090888 would retrieve a set of 59 bib records.)
 * Test Case (gwfindit-test): 
-(http://gwfindit-test.wrlc.org/isbn/0195090888 (trade ed. set : acid-free paper))
+[isbn/0195090888] (http://gwfindit-test.wrlc.org/isbn/0195090888 (trade ed. set : acid-free paper))
 
 Feature: **Bug Fix: Exclude suppressed bib records from the process that finds related bibs by standard number**
 
 * Reference: [Issue 259](https://github.com/gwu-libraries/launchpad/commit/6bf2049bc9f0110df92d7e2a207c18ee2ca6858b)
 
-* Test Case (live): [3747375](findit.library.gwu.edu/item/3747375)] Bib is suppressed; search return 'No items found'. Search for [isbn/0374273669](http://findit.library.gwu.edu/isbn/0374273669) should return three bib records (it ignored 3747375)
-* Test Case (findit-test: [isbn/0374273669](http://gwfindit-test.wrlc.org/isbn/0374273669)
+* Test Case (live): [3747375](findit.library.gwu.edu/item/3747375) Bib is suppressed; search return 'No items found'. Search for [isbn/0374273669](http://findit.library.gwu.edu/isbn/0374273669) should return three bib records (it ignored 3747375)
+* Test Case (findit-test): [isbn/0374273669](http://gwfindit-test.wrlc.org/isbn/0374273669)
 
 Feature: **Bug Fix: Display link to Georgetown electronic resources**
 
 * Reference: [Issue 271] (https://github.com/gwu-libraries/launchpad/commit/0505cd35d1abe44f7a843295e4ce6e9154ad8445)
 
 * Test Cases (live): These GT titles should have links to GT electronic resources. [12306700](http://findit.library.gwu.edu/item/12306700), [12294804](http://findit.library.gwu.edu/item/12294804)
-* Test Case (gwfindit-test): (http://gwfindit-test.wrlc.org/item/12294804)
+* Test Case (gwfindit-test): [12294804](http://gwfindit-test.wrlc.org/item/12294804)
 
 Feature: **Bug Fix: Display JSON view in cases where the GM id is not found in Voyager**
 
 * Reference: [Issue 272] (https://github.com/gwu-libraries/launchpad/commit/f290767f5e04bce4d53d1e8b61ab944db0cc0ad8)
 
-* Test Case: Request [m2001110.json](http://findit.library.gwu.edu/item/m2001110.json) returns JSON for Mason id 2001110
+* Test Case (live): Request [m2001110.json](http://findit.library.gwu.edu/item/m2001110.json) returns JSON for Mason id 2001110
+* Test Case (gwfindit-test): Request [m2001110.json](http://gwfindit-test.wrlc.org/item/m2001110.json) returns JSON for Mason id 2001110
 
 Feature: **Bug Fix: Display JSON view in cases there are Unicode diacritics**
 
 * Reference: [Issue 278] (https://github.com/gwu-libraries/launchpad/commit/18fea6b46e3721264f7034b676c797b8784d23f3)
 
-* Test Case: [7765829.json](http://findit.library.gwu.edu/item/7765829.json) successfully returns JSON.
+* Test Case (live): [7765829.json](http://findit.library.gwu.edu/item/7765829.json) successfully returns JSON.
+* Test Case (gwfindit-test): [7765829.json](http://gwfindit-test.wrlc.org/item/7765829.json) successfully returns JSON.
 
 Feature: **Cache JSON page views**
 
 * Reference: [Issue 280] (https://github.com/gwu-libraries/launchpad/commit/7a6b3c0e2fc980f39eeed21dd89915ed09a36f66)
 
-* Test Case: Request a [JSON](http://findit.library.gwu.edu/item/m2001110.json) view; then request it again. The response to the second request should be immediate.
-
+* Test Case (live): Request a [JSON](http://findit.library.gwu.edu/item/m2001110.json) view; then request it again. The response to the second request should be immediate.
+* Test Case (gwfindit-test): Request a [JSON](http://gwfindit-test.wrlc.org/item/m2001110.json) view; then request it again. The response to the second request should be immediate.
 Feature: **Ignore 035a value = bibid when looking up GM bibid** 
 
 * Reference: [Issue 281] (https://github.com/gwu-libraries/launchpad/commit/747fe999a2903e9d793dab6ed8f31bf2a1c208f1)
 
-* Test Case: Request for [item/m2763893](http://findit.library.gwu.edu/item/m2763893) should not find a GW bib; it should return "Journey to Persia" held by GM only, with URL .../item/m2763893
+* Test Case (live): Request for [item/m2763893](http://findit.library.gwu.edu/item/m2763893) should not find a GW bib; it should return "Journey to Persia" held by GM only, with URL .../item/m2763893
+* Test Case (gwfindit-test): Request for [item/m2763893](http://gwfindit-test.wrlc.org/item/m2763893) should not find a GW bib; it should return "Journey to Persia" held by GM only, with URL .../item/m2763893
 
 Feature: **Verify 035a value returned from z39.50 is an OCLC number before passing it to OpenLibrary API** 
 
 * Reference: [Issue 282] (https://github.com/gwu-libraries/launchpad/commit/23645ffa4b601760241d1b2759814e49089b9550)
 
-* Test Case: GM's bib m2009021 has an 035a value (CaPaEBR)ebr10210251. A request for [item/m2009021](http://findit.library.gwu.edu/item/m2009021) should return GM's title, but no Open Library link.
-
+* Test Case (live): GM's bib m2009021 has an 035a value (CaPaEBR)ebr10210251. A request for [item/m2009021](http://findit.library.gwu.edu/item/m2009021) should return GM's title, but no Open Library link.
+* Test Case (gwfindit-test): GM's bib m2009021 has an 035a value (CaPaEBR)ebr10210251. A request for [item/m2009021](http://gwfindit-test.wrlc.org/item/m2009021) should return GM's title, but no Open Library link.
 
 ## Release: m10_002 
 Release Date: 01/09/2013 
@@ -81,13 +84,15 @@ Feature: **Bug Fix: Return Georgetown records from z39.50 query (Fix error with 
 
 * Reference: [Issue 269](https://github.com/gwu-libraries/launchpad/commit/e4924efb266610644c55134863690034c397fd9d)
 
-* Test Case: [7380262](http://findit.library.gwu.edu/item/7380262) returns "From war to democracy : dilemmas of peacebuilding" held by several libraries and includes Georgetown's holdings.
+* Test Case (live): [7380262](http://findit.library.gwu.edu/item/7380262) returns "From war to democracy : dilemmas of peacebuilding" held by several libraries and includes Georgetown's holdings.
+* Test Case (gwfindit-test): [7380262](http://gwfindit-test.wrlc.org/item/7380262) returns "From war to democracy : dilemmas of peacebuilding" held by several libraries and includes Georgetown's holdings.
 
 Feature: **Bug Fix: Handle GT / GM holdings for items that have no matching WRLC record**.
 
 * Reference: [Issue 273](https://github.com/gwu-libraries/launchpad/commit/3dd42895d1429745db605a68e296a10e41ad0cf5)
 
-* Test Case: [http://findit.library.gwu.edu/item/m2001110](http://findit.library.gwu.edu/item/m2001110) returns the title "Public policy in Asia implications for business and government". This example is a full text online holding held only at George Mason. There should be an Interlibrary Loan link. There should not be an Aladin link nor a CLS Request link. 
+* Test Case (live): [http://findit.library.gwu.edu/item/m2001110](http://findit.library.gwu.edu/item/m2001110) returns the title "Public policy in Asia implications for business and government". This example is a full text online holding held only at George Mason. There should be an Interlibrary Loan link. There should not be an Aladin link nor a CLS Request link. 
+* Test Case (gwfindit-test): [item/m2001110](http://gwfindit-test.wrlc.org/item/m2001110)
 
 Note: The words "Asia" and "implications" may display without any spacing. _This is caused by a problem with the data not having required delimiters_, not with pymarc.
 
@@ -95,13 +100,15 @@ Feature: **Bug Fix: Handle diacritic characters in author fields as well as titl
 
 * Reference: [Issue 274](https://github.com/gwu-libraries/launchpad/commit/58f770b7ecf7ae66edf134581b61a13788643d82)
 
-* Test Case: [12280154](http://findit.library.gwu.edu/item/12280154) returns "Des débuts qui comptent", a record with French diacritics in title and author fields.
+* Test Case (live): [12280154](http://findit.library.gwu.edu/item/12280154) returns "Des débuts qui comptent", a record with French diacritics in title and author fields.
+* Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154) returns "Des débuts qui comptent", a record with French diacritics in title and author fields.
 
 Feature: **Bug Fix: Handle diacritic characters in ISBN values**.
 
 * Reference: [Issue 275](https://github.com/gwu-libraries/launchpad/commit/b1341715ee228adde16ff891a670325fddf3f750)
 
-* Test Case: Same as issue 274 above, [12280154](http://findit.library.gwu.edu/item/12280154). You can't see the Voyager bib_index table here, but the full ISBN value contains diacritics.
+* Test Case (live): Same as issue 274 above, [12280154](http://findit.library.gwu.edu/item/12280154). You can't see the Voyager bib_index table here, but the full ISBN value contains diacritics.
+* Test Case (gwfindit-test): Same as issue 274 above, [12280154](http://gwfindit-test.wrlc.org/item/12280154). You can't see the Voyager bib_index table here, but the full ISBN value contains diacritics.
 
 ## Release: m10_001
 Release Date: 12/19/2012
@@ -112,26 +119,29 @@ Feature: **Bug Fix: Fixed LCCN parser rules to avoid invalid OpenLibrary match**
 
 * Reference: [Issue 268] (https://github.com/gwu-libraries/launchpad/commit/f3ebc910a832525a00e01b5bbe133ce33972e50a)
 
-* Test Case: [2655915] (http://findit.library.gwu.edu/item/2656915). This search returns one holding from GT and CU. There should not be an OpenLibrary link.
+* Test Case (live): [2655915] (http://findit.library.gwu.edu/item/2656915). This search returns one holding from GT and CU. There should not be an OpenLibrary link.
+* Test Case (gwfindit-test): [2655915] (http://gwfindit-test.wrlc.org/item/2656915). This search returns one holding from GT and CU. There should not be an OpenLibrary link.
 
 Feature: **Bug Fix: Clean ISBN before calling OpenLibrary fixes assertion errors**.
 
 * Reference: [Issue 267] (https://github.com/gwu-libraries/launchpad/commit/e26ddf02f66c74d4408a77462256589a403c2d0a)
 
-* Test Case: This search results in a book which is not available at WRLC libraries. (http://findit.library.gwu.edu/isbn/0253327369). The Heritage of Russian Verse.
+* Test Case (live): This search results in a book which is not available at WRLC libraries. (http://findit.library.gwu.edu/isbn/0253327369). The Heritage of Russian Verse.
+* Test Case (gwfindit-test): This search results in a book which is not available at WRLC libraries. (http://gwfindit-test.wrlc.org/isbn/0253327369). The Heritage of Russian Verse.
 
 Feature: **Bug Fix: Handle KeyError when missing LCCN**.
 
 * Reference: [Issue 262] (https://github.com/gwu-libraries/launchpad/commit/fcff690d619e4a2fa7c68f58637435ecfed50d92)
 
-Test Case: [84197] (http://findit.library.gwu.edu/item/84197) This item search returns No Items Found page without error.
+Test Case (live): [84197] (http://findit.library.gwu.edu/item/84197) This item search returns No Items Found page without error.
+Test Case (gwfindit-test): [84197] (http://gwfindit-test.wrlc.org/item/84197) This item search returns No Items Found page without error.
 
 Feature: **Match on GT library id when searching items with prefix of ".b"** Avoid conflict with Howard Millenium record with same id.
 
 * Reference: [Issue 244] (https://github.com/gwu-libraries/launchpad/commit/ec46ff6561eee2b3788ce35721832258bbb6a799)
 
-Test Case: [.b1001780x] (http://findit.library.gwu.edu/item/.b1001780x) Search returns GT-owned title "Time's arrow and evolution" (WRLC bibid 4212123)
-
+Test Case (live): [.b1001780x] (http://findit.library.gwu.edu/item/.b1001780x) Search returns GT-owned title "Time's arrow and evolution" (WRLC bibid 4212123)
+Test Case (gwfindit-test): [.b1001780x] (http://gwfindit-test.wrlc.org/item/.b1001780x) Search returns GT-owned title "Time's arrow and evolution" (WRLC bibid 4212123)
 
 ## Release: m9_002
 Release Date: 11/29/2012
