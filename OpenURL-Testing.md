@@ -3,8 +3,8 @@
 The following is a breakdown of information you might need to test OpenURL. In each section you'll find:
 * meta OpenURLs; ie OpenURLs about OpenURLs
 * example OpenURLs
+
 ## Book
-This is to be used for a book.
 ### Meta OpenURL
 ### Example OpenURL
 ## Book: Item
