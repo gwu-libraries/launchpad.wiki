@@ -6,8 +6,29 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (live): [8876792 ](http://findit.library.gwu.edu/item/8876792 ) French diacritics; [11748640 ](http://findit.library.gwu.edu/item/11748640 ) German diacritics; [7771985](http://findit.library.gwu.edu/item/7771985) Chinese characters.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
+## Release: m12
+Release Date: Scheduled for April 17, 2013
+
+Summary: 13 issues mostly around ILL and OpenURL
+
+Feature: **Bug Fix: Do not use ISSN stored in 022Y field**
+
+* Reference: [[Issue 305](https://github.com/gwu-libraries/launchpad/issues/238)
+* Test Case (live): [5842594](http://findit.library.gwu.edu/item/5842594)
+* Test Case (gwfindit-test): [5842594](http://gwfindit-test.wrlc.org/item/5842594) Should list ISSN 1472-4561 holdings and should not include holdings for bibid 2697053 (which is ISSN 0965-092X)
+
+Feature: **Switch to GW bootswatch with hosted CDN links**
+
+* Reference: [[Issue 302](https://github.com/gwu-libraries/launchpad/issues/302)
+* Test Case (live): ???
+* Test Case (gwfindit-test): ???
+
+Feature: **Develop "test openurls" to exercise all potential values for common types**
+A wiki page may contain test cases.
+
 ## Release: m11_002
 Release Date: 03/20/2013 
+
 
 Summary: Five issues
 
