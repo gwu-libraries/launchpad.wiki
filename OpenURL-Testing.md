@@ -52,7 +52,7 @@ rft.volume=rft.volume&
 
 rft_dat=rft_dat&
 
-rft_id=rft_id&
+rft_id=rft_id
 ### Example OpenURL
 ## Book: Item
 ### Meta OpenURL
