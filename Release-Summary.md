@@ -6,7 +6,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (live): [8876792 ](http://findit.library.gwu.edu/item/8876792 ) French diacritics; [11748640 ](http://findit.library.gwu.edu/item/11748640 ) German diacritics; [7771985](http://findit.library.gwu.edu/item/7771985) Chinese characters.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
-## Release: m12
+## Release: m12_001
 Release Date: Scheduled for April 17, 2013
 
 Summary: 13 issues mostly around ILL and OpenURL
@@ -15,7 +15,8 @@ Feature: **Bug Fix: Do not use ISSN stored in 022Y field**
 
 * Reference: [[Issue 305](https://github.com/gwu-libraries/launchpad/issues/238)
 * Test Case (live): [5842594](http://findit.library.gwu.edu/item/5842594)
-* Test Case (gwfindit-test): [5842594](http://gwfindit-test.wrlc.org/item/5842594) Should list ISSN 1472-4561 holdings and should not include holdings for bibid 2697053 (which is ISSN 0965-092X)
+* Test Case (gwfindit-test): [5842594](http://gwfindit-test.wrlc.org/item/5842594) 
+Should list ISSN 1472-4561 holdings and should not include holdings for bibid 2697053 (which is ISSN 0965-092X)
 
 Feature: **Switch to GW bootswatch with hosted CDN links**
 
@@ -24,7 +25,28 @@ Feature: **Switch to GW bootswatch with hosted CDN links**
 * Test Case (gwfindit-test): ???
 
 Feature: **Develop "test openurls" to exercise all potential values for common types**
-A wiki page may contain test cases.
+
+* Reference: [[Issue 301](https://github.com/gwu-libraries/launchpad/issues/301). Related: 264,298,299
+* A [wiki page on this github site](https://github.com/gwu-libraries/launchpad/wiki/OpenURL-Testing) contains documentation. 
+
+Feature: **Append ":GWLaunchPad" to source id for ILL**
+
+* Reference: [Issue 299](https://github.com/gwu-libraries/launchpad/issues/299). Related: 264,298,301
+* Test Case (live): ???
+* Test Case (gwfindit-test): ???
+
+Feature: **Clean up OpenURL values passed to ILLiad**
+
+* Reference: [Issue 298](https://github.com/gwu-libraries/launchpad/issues/298). Related: 264,299,301
+* Test Case (live): ???
+* Test Case (gwfindit-test): ???
+
+Feature: **Bug fix: Handle null 'from' and 'to' text in ebooks with openURLs in holding records**
+
+* Reference: [[Issue 297](https://github.com/gwu-libraries/launchpad/issues/297)
+* Test Case (live): [10522828](http://findit.library.gwu.edu/item/10522828)
+* Test Case (gwfindit-test): [10522828](http://gwfindit-test.wrlc.org/item/10522828) 
+Should not say "from to present" next to the Full Text Online button.
 
 ## Release: m11_002
 Release Date: 03/20/2013 
