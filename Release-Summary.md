@@ -51,26 +51,27 @@ Feature: **Develop "test openurls" to exercise all potential values for common t
 * Reference: [Issue 301](https://github.com/gwu-libraries/launchpad/issues/301). Related: 264,298,299
 * A [wiki page on this github site](https://github.com/gwu-libraries/launchpad/wiki/OpenURL-Testing) contains documentation. 
 
-Feature: **Append ":GWLaunchPad" to source id for ILL**
-
-* Reference: [Issue 299](https://github.com/gwu-libraries/launchpad/issues/299). Related: 264,298,301
-* Test Case (live): ???
-* Test Case (gwfindit-test): ???
-{ _specify what we expect to see here_ }
-
-Feature: **Add the OCLC number field to the ILL form**
+   Feature: **Add the OCLC number field to the ILL form**
 
 * Reference: [Issue 264](https://github.com/gwu-libraries/launchpad/issues/264). Related: 298,299,301
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
 { _specify what we expect to see here_ }
 
-Feature: **Clean up OpenURL values passed to ILLiad**
+   Feature: **Clean up OpenURL values passed to ILLiad**
 
 * Reference: [Issue 298](https://github.com/gwu-libraries/launchpad/issues/298). Related: 264,299,301
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
 { _specify what we expect to see here_ }
+
+   Feature: **Append ":GWLaunchPad" to source id for ILL**
+
+* Reference: [Issue 299](https://github.com/gwu-libraries/launchpad/issues/299). Related: 264,298,301
+* Test Case (live): ???
+* Test Case (gwfindit-test): ???
+{ _specify what we expect to see here_ }
+
 
 Feature: **Show openurl.query_string information**
 
