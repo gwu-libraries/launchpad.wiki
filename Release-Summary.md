@@ -13,20 +13,42 @@ Summary: 13 issues mostly around ILL and OpenURL
 
 Feature: **Bug Fix: Do not use ISSN stored in 022Y field**
 
-* Reference: [[Issue 305](https://github.com/gwu-libraries/launchpad/issues/238)
+* Reference: [Issue 305](https://github.com/gwu-libraries/launchpad/issues/238)
 * Test Case (live): [5842594](http://findit.library.gwu.edu/item/5842594)
 * Test Case (gwfindit-test): [5842594](http://gwfindit-test.wrlc.org/item/5842594) 
 Should list ISSN 1472-4561 holdings and should not include holdings for bibid 2697053 (which is ISSN 0965-092X)
 
+Feature: **Bug Fix: ILL links are not appearing on journals we don't own**
+
+* Reference: [Issue 296](https://github.com/gwu-libraries/launchpad/issues/296)
+* Test Case (live): [issn/1051-0176](http://findit.library.gwu.edu/issn/1051-0176)
+* Test Case (gwfindit-test): [issn/1051-0176](http://gwfindit-test.wrlc.org/issn/1051-0176) 
+Should display an ILL request link.
+
+Feature: **Bug fix: Handle null 'from' and 'to' text in ebooks with openURLs in holding records**
+
+* Reference: [Issue 297](https://github.com/gwu-libraries/launchpad/issues/297)
+* Test Case (live): [10522828](http://findit.library.gwu.edu/item/10522828)
+* Test Case (gwfindit-test): [10522828](http://gwfindit-test.wrlc.org/item/10522828) 
+Should not say "from to present" next to the Full Text Online button.
+
+Feature: **Bug fix: an open library full text online button does not work**
+
+* Reference: [Issue 291](https://github.com/gwu-libraries/launchpad/issues/291)
+* Test Case (live): [2247457](http://findit.library.gwu.edu/item/2247457)
+* Test Case (gwfindit-test): [2247457](http://gwfindit-test.wrlc.org/item/2247457) 
+The full text button should link to the full text.
+
 Feature: **Switch to GW bootswatch with hosted CDN links**
 
-* Reference: [[Issue 302](https://github.com/gwu-libraries/launchpad/issues/302)
+* Reference: [Issue 302](https://github.com/gwu-libraries/launchpad/issues/302)
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
+{ _specify what we expect to see here_ }
 
 Feature: **Develop "test openurls" to exercise all potential values for common types**
 
-* Reference: [[Issue 301](https://github.com/gwu-libraries/launchpad/issues/301). Related: 264,298,299
+* Reference: [Issue 301](https://github.com/gwu-libraries/launchpad/issues/301). Related: 264,298,299
 * A [wiki page on this github site](https://github.com/gwu-libraries/launchpad/wiki/OpenURL-Testing) contains documentation. 
 
 Feature: **Append ":GWLaunchPad" to source id for ILL**
@@ -34,23 +56,45 @@ Feature: **Append ":GWLaunchPad" to source id for ILL**
 * Reference: [Issue 299](https://github.com/gwu-libraries/launchpad/issues/299). Related: 264,298,301
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
+{ _specify what we expect to see here_ }
+
+Feature: **Add the OCLC number field to the ILL form**
+
+* Reference: [Issue 264](https://github.com/gwu-libraries/launchpad/issues/264). Related: 298,299,301
+* Test Case (live): ???
+* Test Case (gwfindit-test): ???
+{ _specify what we expect to see here_ }
 
 Feature: **Clean up OpenURL values passed to ILLiad**
 
 * Reference: [Issue 298](https://github.com/gwu-libraries/launchpad/issues/298). Related: 264,299,301
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
+{ _specify what we expect to see here_ }
 
-Feature: **Bug fix: Handle null 'from' and 'to' text in ebooks with openURLs in holding records**
+Feature: **Show openurl.query_string information**
 
-* Reference: [[Issue 297](https://github.com/gwu-libraries/launchpad/issues/297)
-* Test Case (live): [10522828](http://findit.library.gwu.edu/item/10522828)
-* Test Case (gwfindit-test): [10522828](http://gwfindit-test.wrlc.org/item/10522828) 
-Should not say "from to present" next to the Full Text Online button.
+* Reference: [Issue 237](https://github.com/gwu-libraries/launchpad/issues/237). Related 182
+* Test Case (live): [5162329](http://findit.library.gwu.edu/item/5162329)
+* Test Case (gwfindit-test): [5162329](http://gwfindit-test.wrlc.org/item/5162329) 
+{ _specify what we expect to see here_ }
+
+Feature: **Handle display of openurl values as citation more robustly**
+
+* Reference: [Issue 182](https://github.com/gwu-libraries/launchpad/issues/182). Related 237
+* Test Case (live): ???
+* Test Case (gwfindit-test): ???
+{ _specify what we expect to see here_ }
+
+Feature: **Bug fix: itemscope markup missing for isbns w/external lookup**
+
+* Reference: [Issue 230](https://github.com/gwu-libraries/launchpad/issues/230)
+* Test Case (live): [/isbn/1571685154](http://findit.library.gwu.edu/isbn/1571685154)
+* Test Case (gwfindit-test): [/isbn/1571685154](http://gwfindit-test.wrlc.org/isbn/1571685154) 
+Verify the source code for the page has itemscope/itemtype is not null.
 
 ## Release: m11_002
 Release Date: 03/20/2013 
-
 
 Summary: Five issues
 
