@@ -66,7 +66,7 @@ rft.ssn=rft.ssn&
 rft.quarter=rft.quarter&
 rft.part=rft.part&
 rft_dat=rft_dat&
-rft_id=rft_id&
+rft_id=rft_id
 ### Example OpenURL
 ## Book: Conference
 ### Meta OpenURL
