@@ -144,9 +144,6 @@ rft.part=rft.part&
 rft_dat=rft_dat&
 rft_id=rft_id
 ### Example OpenURL
-## Book: Document
-### Meta OpenURL
-### Example OpenURL
 ## Journal
 ### Meta OpenURL
 ### Example OpenURL
