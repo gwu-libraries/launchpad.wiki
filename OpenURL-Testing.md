@@ -8,24 +8,33 @@ The following is a breakdown of different types of material you might want to lo
 Keep in mind that these OpenURLs are a perfect world scenario.  Different vendors choose to implement the standard in different ways.  This means that the OpenURLs that Summon creates, are not necessarily the same as the OpenURLs that EbscoHost creates, are not necessarily the same as the OpenURLs that ProQuest creates, and so on.
 
 ## Book
+### Meta OpenURL Links
 ### Meta OpenURL
 ### Example OpenURL
 ## Book: Item
+### Meta OpenURL Links
 ### Meta OpenURL
 ### Example OpenURL
 ## Conference
+### Meta OpenURL Links
 ### Meta OpenURL
 ### Example OpenURL
 ## Proceeding
+### Meta OpenURL Links
 ### Meta OpenURL
 ### Example OpenURL
 ## Journal
+### Meta OpenURL Links
 ### Meta OpenURL
 ### Example OpenURL
 ## Journal: Article
+### Meta OpenURL Links
 ### Meta OpenURL
 ### Example OpenURL
 ## Journal: Preprint
+### Meta OpenURL Links
+[Link to LaunchPad](http://findit.library.gwu.edu/?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2013-04-01T15:0:18EDT&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&svc_val_fmt=info:ofi/fmt:kev:mtx:sch_svc&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=preprint&res_id=http://findit.library.gwu.edu&rfr_id=rfr_id&rft.aufirst=rft.aufirst&rft.auinit=rft.auinit&rft.aulast=rft.aulast&rft.au=rft.au&rft.title=rft.title&rft.jtitle=rft.jtitle&rft.spage=rft.spage&rft.epage=rft.epage&rft.pages=rft.pages&rft.date=rft.date&rft.number=rft.number&rft.ssn=rft.ssn&rft.quarter=rft.quarter&rft_dat=rft_dat&rft_id=rft_id)
+[Link to 360Link](http://findit.library.gwu.edu/go?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2013-04-01T15:0:18EDT&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&svc_val_fmt=info:ofi/fmt:kev:mtx:sch_svc&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=preprint&res_id=http://findit.library.gwu.edu/go&rfr_id=rfr_id&rft.aufirst=rft.aufirst&rft.auinit=rft.auinit&rft.aulast=rft.aulast&rft.au=rft.au&rft.title=rft.title&rft.jtitle=rft.jtitle&rft.spage=rft.spage&rft.epage=rft.epage&rft.pages=rft.pages&rft.date=rft.date&rft.number=rft.number&rft.ssn=rft.ssn&rft.quarter=rft.quarter&rft_dat=rft_dat&rft_id=rft_id)
 ### Meta OpenURL
 ### Example OpenURL
 ## Dissertation
