@@ -37,6 +37,60 @@ Keep in mind that these OpenURLs are a perfect world scenario.  Different vendor
 
 [Link to 360Link](http://findit.library.gwu.edu/go?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2013-04-01T15:0:18EDT&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&svc_val_fmt=info:ofi/fmt:kev:mtx:sch_svc&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=preprint&res_id=http://findit.library.gwu.edu/go&rfr_id=rfr_id&rft.aufirst=rft.aufirst&rft.auinit=rft.auinit&rft.aulast=rft.aulast&rft.au=rft.au&rft.title=rft.title&rft.jtitle=rft.jtitle&rft.spage=rft.spage&rft.epage=rft.epage&rft.pages=rft.pages&rft.date=rft.date&rft.number=rft.number&rft.ssn=rft.ssn&rft.quarter=rft.quarter&rft_dat=rft_dat&rft_id=rft_id)
 ### Meta OpenURL
+
+http://findit.library.gwu.edu/?
+
+ctx_enc=info:ofi/enc:UTF-8&
+
+ctx_id=10_1&
+
+ctx_tim=2013-04-01T15:0:18EDT&
+
+ctx_ver=Z39.88-2004&
+
+url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&
+
+url_ver=Z39.88-2004&
+
+svc_val_fmt=info:ofi/fmt:kev:mtx:sch_svc&
+
+rft_val_fmt=info:ofi/fmt:kev:mtx:journal&
+
+rft.genre=preprint&
+
+res_id=http://findit.library.gwu.edu/go&
+
+rfr_id=rfr_id&
+
+rft.aufirst=rft.aufirst&
+
+rft.auinit=rft.auinit&
+
+rft.aulast=rft.aulast&
+
+rft.au=rft.au&
+
+rft.title=rft.title&
+
+rft.jtitle=rft.jtitle&
+
+rft.spage=rft.spage&
+
+rft.epage=rft.epage&
+
+rft.pages=rft.pages&
+
+rft.date=rft.date&
+
+rft.number=rft.number&
+
+rft.ssn=rft.ssn&
+
+rft.quarter=rft.quarter&
+
+rft_dat=rft_dat&
+
+rft_id=rft_id
 ### Example OpenURL
 ## Dissertation
 ### Meta OpenURL Links
