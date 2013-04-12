@@ -1,9 +1,9 @@
 # OpenURL 1.0 Data Dictionary
 # Introduction
 The following is a breakdown of different types of material you might want to look at when testing OpenURLs. In each section you'll find:
-* Meta OpenURL Links -- these link to both LaunchPad and 360Link so that you can see how the two display OpenURLs
-* Meta OpenURLs -- these sections show you the breakdown of the different values that are contained in the OpenURL
-* Example OpenURLs -- these sections show you an actual example of the material.  There are two links for each type of material; one link goes to LaunchPad, the other to 360Link.
+* **Meta OpenURL Links** -- these link to both LaunchPad and 360Link so that you can see how the two display OpenURLs
+* **Meta OpenURLs** -- these sections show you the breakdown of the different values that are contained in the OpenURL
+* **Example OpenURLs** -- these sections show you an actual example of the material.  There are two links for each type of material; one link goes to LaunchPad, the other to 360Link.
 
 Keep in mind that these OpenURLs are a perfect world scenario.  Different vendors choose to implement the standard in different ways.  This means that the OpenURLs that Summon creates, are not necessarily the same as the OpenURLs that EbscoHost creates, are not necessarily the same as the OpenURLs that ProQuest creates, and so on.
 
