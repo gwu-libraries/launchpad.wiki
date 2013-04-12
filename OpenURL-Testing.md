@@ -1,5 +1,5 @@
 # OpenURL 1.0 Data Dictionary
-# OpenURL 1.0 Testing
+# Introduction
 The following is a breakdown of different types of material you might want to look at when testing OpenURLs. In each section you'll find:
 * Meta OpenURL Links -- these link to both LaunchPad and 360Link so that you can see how the two display OpenURLs
 * Meta OpenURLs -- these sections show you the breakdown of the different values that are contained in the OpenURL
