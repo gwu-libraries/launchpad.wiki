@@ -71,7 +71,8 @@ Feature: **Append ":GWLaunchPad" to source id for ILL**
 * Reference: [Issue 299](https://github.com/gwu-libraries/launchpad/issues/299). 
 * Test Case (live): This [link from Ebsco](http://findit.library.gwu.edu/item/7869426?genre=article&issn=15574571&title=American+Journal+of+Food+Technology&volume=7&issue=4&date=20120401&atitle=Effect+of+Gamma+Radiation+and+Low+Temperature+on+Pathogenic+Staphylococcus+aureus+Isolated+from+Pizza.&spage=204&pages=204-213&sid=EBSCO:Academic+Search+Complete&aulast=Arzina%2c+H) brings up the Launchpad page.
 * Test Case (gwfindit-test): This [link from Ebsco](http://gwfindit.wrlc.org/item/7869426?genre=article&issn=15574571&title=American+Journal+of+Food+Technology&volume=7&issue=4&date=20120401&atitle=Effect+of+Gamma+Radiation+and+Low+Temperature+on+Pathogenic+Staphylococcus+aureus+Isolated+from+Pizza.&spage=204&pages=204-213&sid=EBSCO:Academic+Search+Complete&aulast=Arzina%2c+H) brings up the Launchpad page. 
-Click the ILL link; authenticate with Aladin. The ILL form field labelled "Where did you find this item cited?" should contain "EBSCO:Academic Search Complete:GWLaunchpad"
+
+Click the ILL link; authenticate with Aladin. The ILL form field labelled "Where did you find this item cited?" should contain "EBSCO:Academic Search Complete:GWLaunchpad", not just "GWLaunchpad".
 
 
 
