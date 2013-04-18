@@ -13,7 +13,7 @@ Summary: 14 issues mostly around ILL and OpenURL
 
 Feature: **Bug Fix: Do not use ISSN stored in 022Y field**
 
-* Reference: [Issue 305](https://github.com/gwu-libraries/launchpad/issues/238)
+* Reference: [Issue 305](https://github.com/gwu-libraries/launchpad/issues/305)
 * Test Case (live): [5842594](http://findit.library.gwu.edu/item/5842594)
 * Test Case (gwfindit-test): [5842594](http://gwfindit-test.wrlc.org/item/5842594) 
 Should list ISSN 1472-4561 holdings and should not include holdings for bibid 2697053 (which is ISSN 0965-092X)
@@ -21,7 +21,7 @@ Should list ISSN 1472-4561 holdings and should not include holdings for bibid 26
 Feature: **Bug Fix: Add error handling to API calls**
 
 * Reference: [Issue 314](https://github.com/gwu-libraries/launchpad/issues/314)
-Unable to test scenario, but try/except clauses have been added to API sections that handle OpenLibrary, google books, Worldcat, and Serials Solutions 360 Link.
+Unable to test scenario where the API call fails, however try/except clauses have been added to sections of the code that request data from OpenLibrary, google books, Worldcat, and Serials Solutions 360 Link. 
 
 Feature: **Bug Fix: ILL links are not appearing on journals we don't own**
 
@@ -44,9 +44,25 @@ Feature: **Bug fix: an open library full text online button does not work**
 * Test Case (gwfindit-test): [2247457](http://gwfindit-test.wrlc.org/item/2247457) 
 The full text button should link to the full text.
 
-Feature: **Develop "test openurls" to exercise all potential values for common types**
+Feature: **Handle display of openurl values as citation more robustly**
 
-* Reference: [Issue 301](https://github.com/gwu-libraries/launchpad/issues/301). Related: 264,298,299
+* Reference: [Issue 182](https://github.com/gwu-libraries/launchpad/issues/182). Related 237
+* Test Case (live): ???
+* Test Case (gwfindit-test): ???
+{ _specify what we expect to see here_ }
+
+Feature: **Bug fix: itemscope markup missing for isbns w/external lookup**
+
+* Reference: [Issue 230](https://github.com/gwu-libraries/launchpad/issues/230)
+* Test Case (live): [/isbn/1571685154](http://findit.library.gwu.edu/isbn/1571685154)
+* Test Case (gwfindit-test): [/isbn/1571685154](http://gwfindit-test.wrlc.org/isbn/1571685154) 
+Verify the source code for the page has itemscope/itemtype is not null.
+
+### Four issues related to OpenURL / ILL
+
+    Feature: **Develop "test openurls" to exercise all potential values for common types**
+
+* Reference: [Issue 301](https://github.com/gwu-libraries/launchpad/issues/301). Related: 264,298,299, 308
 * A [wiki page on this github site](https://github.com/gwu-libraries/launchpad/wiki/OpenURL-Testing) contains documentation. 
 
    Feature: **Add the OCLC number field to the ILL form**
@@ -76,27 +92,6 @@ Feature: **Develop "test openurls" to exercise all potential values for common t
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
 { _specify what we expect to see here_ }
-
-Feature: **Show openurl.query_string information**
-
-* Reference: [Issue 237](https://github.com/gwu-libraries/launchpad/issues/237). Related 182
-* Test Case (live): [5162329](http://findit.library.gwu.edu/item/5162329)
-* Test Case (gwfindit-test): [5162329](http://gwfindit-test.wrlc.org/item/5162329) 
-{ _specify what we expect to see here_ }
-
-Feature: **Handle display of openurl values as citation more robustly**
-
-* Reference: [Issue 182](https://github.com/gwu-libraries/launchpad/issues/182). Related 237
-* Test Case (live): ???
-* Test Case (gwfindit-test): ???
-{ _specify what we expect to see here_ }
-
-Feature: **Bug fix: itemscope markup missing for isbns w/external lookup**
-
-* Reference: [Issue 230](https://github.com/gwu-libraries/launchpad/issues/230)
-* Test Case (live): [/isbn/1571685154](http://findit.library.gwu.edu/isbn/1571685154)
-* Test Case (gwfindit-test): [/isbn/1571685154](http://gwfindit-test.wrlc.org/isbn/1571685154) 
-Verify the source code for the page has itemscope/itemtype is not null.
 
 ## Release: m11_002
 Release Date: 03/20/2013 
