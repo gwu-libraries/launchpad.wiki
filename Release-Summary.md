@@ -53,7 +53,7 @@ Verify the source code for the page has itemscope/itemtype is not null.
 
 _Five issues related to OpenURL / ILL_
 
-    Feature: **Develop "test openurls" to exercise all potential values for common types**
+    Feature: **Develop 'test openurls' to exercise all potential values for common types**
 
 * Reference: [Issue 301](https://github.com/gwu-libraries/launchpad/issues/301). 
 * A [wiki page on this github site](https://github.com/gwu-libraries/launchpad/wiki/OpenURL-Testing) contains documentation. 
