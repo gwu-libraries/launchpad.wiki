@@ -44,13 +44,6 @@ Feature: **Bug fix: an open library full text online button does not work**
 * Test Case (gwfindit-test): [2247457](http://gwfindit-test.wrlc.org/item/2247457) 
 The full text button should link to the full text.
 
-Feature: **Handle display of openurl values as citation more robustly**
-
-* Reference: [Issue 182](https://github.com/gwu-libraries/launchpad/issues/182). Related 237
-* Test Case (live): ???
-* Test Case (gwfindit-test): ???
-{ _specify what we expect to see here_ }
-
 Feature: **Bug fix: itemscope markup missing for isbns w/external lookup**
 
 * Reference: [Issue 230](https://github.com/gwu-libraries/launchpad/issues/230)
@@ -58,37 +51,37 @@ Feature: **Bug fix: itemscope markup missing for isbns w/external lookup**
 * Test Case (gwfindit-test): [/isbn/1571685154](http://gwfindit-test.wrlc.org/isbn/1571685154) 
 Verify the source code for the page has itemscope/itemtype is not null.
 
-### Five issues related to OpenURL / ILL
+_Five issues related to OpenURL / ILL_
 
     Feature: **Develop "test openurls" to exercise all potential values for common types**
 
-* Reference: [Issue 301](https://github.com/gwu-libraries/launchpad/issues/301). Related: 264,298,299, 308
+* Reference: [Issue 301](https://github.com/gwu-libraries/launchpad/issues/301). 
 * A [wiki page on this github site](https://github.com/gwu-libraries/launchpad/wiki/OpenURL-Testing) contains documentation. 
 
    Feature: **Add the OCLC number field to the ILL form**
 
-* Reference: [Issue 264](https://github.com/gwu-libraries/launchpad/issues/264). Related: 298,299,301,308
+* Reference: [Issue 264](https://github.com/gwu-libraries/launchpad/issues/264). 
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
 { _specify what we expect to see here_ }
 
    Feature: **Clean up OpenURL values passed to ILLiad**
 
-* Reference: [Issue 298](https://github.com/gwu-libraries/launchpad/issues/298). Related: 264,299,301,308
+* Reference: [Issue 298](https://github.com/gwu-libraries/launchpad/issues/298). 
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
 { _specify what we expect to see here_ }
 
    Feature: **Append ":GWLaunchPad" to source id for ILL**
 
-* Reference: [Issue 299](https://github.com/gwu-libraries/launchpad/issues/299). Related: 264,298,301,308
+* Reference: [Issue 299](https://github.com/gwu-libraries/launchpad/issues/299). 
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
 { _specify what we expect to see here_ }
 
    Feature: **Consider both 0.1 and 1.0 identifiers in query string related to ILL link**
 
-* Reference: [Issue 308](https://github.com/gwu-libraries/launchpad/issues/308). Related: 264,298,299,301
+* Reference: [Issue 308](https://github.com/gwu-libraries/launchpad/issues/308). 
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
 { _specify what we expect to see here_ }
