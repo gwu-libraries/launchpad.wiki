@@ -67,8 +67,7 @@ Click the request through ILL link. Authenticate with Aladin. On the ILL form th
 
 Feature: **Clean up OpenURL values passed to ILLiad** and
 Feature: **Append ":GWLaunchPad" to source id for ILL**
-* Reference: [Issue 298](https://github.com/gwu-libraries/launchpad/issues/298). 
-* Reference: [Issue 299](https://github.com/gwu-libraries/launchpad/issues/299). 
+* Reference: [Issue 298](https://github.com/gwu-libraries/launchpad/issues/298), [Issue 299](https://github.com/gwu-libraries/launchpad/issues/299). 
 * Test Case (live): This [link from Ebsco](http://findit.library.gwu.edu/item/7869426?genre=article&issn=15574571&title=American+Journal+of+Food+Technology&volume=7&issue=4&date=20120401&atitle=Effect+of+Gamma+Radiation+and+Low+Temperature+on+Pathogenic+Staphylococcus+aureus+Isolated+from+Pizza.&spage=204&pages=204-213&sid=EBSCO:Academic+Search+Complete&aulast=Arzina%2c+H) brings up the Launchpad page.
 * Test Case (gwfindit-test): This [link from Ebsco](http://gwfindit.wrlc.org/item/7869426?genre=article&issn=15574571&title=American+Journal+of+Food+Technology&volume=7&issue=4&date=20120401&atitle=Effect+of+Gamma+Radiation+and+Low+Temperature+on+Pathogenic+Staphylococcus+aureus+Isolated+from+Pizza.&spage=204&pages=204-213&sid=EBSCO:Academic+Search+Complete&aulast=Arzina%2c+H) brings up the Launchpad page. 
 
