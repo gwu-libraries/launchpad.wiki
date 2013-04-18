@@ -58,7 +58,7 @@ Feature: **Bug fix: itemscope markup missing for isbns w/external lookup**
 * Test Case (gwfindit-test): [/isbn/1571685154](http://gwfindit-test.wrlc.org/isbn/1571685154) 
 Verify the source code for the page has itemscope/itemtype is not null.
 
-### Four issues related to OpenURL / ILL
+### Five issues related to OpenURL / ILL
 
     Feature: **Develop "test openurls" to exercise all potential values for common types**
 
