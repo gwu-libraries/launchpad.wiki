@@ -26,15 +26,12 @@ Unable to test scenario where the API call fails except by setting up a test on 
 * Test Case: Google Books: (live) [9781608053162](http://findit.library.gwu.edu/isbn/9781608053162). 
 * Test Case: Google Books: (gwfindit-test): [9781608053162] (http://gwfindit-test.wrlc.org/isbn/9781608053162). 
 This page will not have any WRLC holdings, but should have an ILL link for the record.
-
 * Test Case: OpenLibrary: (live): [2247457](http://findit.library.gwu.edu/item/2247457)
 * Test Case OpenLibrary: (gwfindit-test): [2247457](http://gwfindit-test.wrlc.org/item/2247457) 
 The full text button should link to the full text.
-
 * Test Case: Serials Solutions 360 Link: (live) [2267332](http://findit.library.gwu.edu/item/2267332)
 * Test Case: Serials Solutions 360 Link: (gwfindit-test) [2267332](http://gwfindit-test.wrlc.org/item/2267332)
 There should be detailed information about each full text online offering, eg from 07/01/1993 to 03/03/2011 Academic Search Premier.
-
 * Test Case: Worldcat: {This test needs to be done on the server}
 
 Feature: **Bug Fix: ILL links are not appearing on journals we don't own**
