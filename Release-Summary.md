@@ -61,9 +61,9 @@ Feature: **Develop 'test openurls' to exercise all potential values for common t
 Feature: **Add the OCLC number field to the ILL form**
 
 * Reference: [Issue 264](https://github.com/gwu-libraries/launchpad/issues/264). 
-* Test Case (live): ???
-* Test Case (gwfindit-test): ???
-{ _specify what we expect to see here_ }
+* Test Case (live): [7869426](http://findit.library.gwu.edu/item/7869426) 
+* Test Case (gwfindit-test): [7869426](http://gwfindit-test.wrlc.org/item/7869426) 
+Click the request through ILL link. Authenticate with Aladin. On the ILL form there should be an OCLC number.
 
 Feature: **Clean up OpenURL values passed to ILLiad**
 
