@@ -73,16 +73,10 @@ Feature: **Append ":GWLaunchPad" to source id for ILL**
 
 Click the ILL link; authenticate with Aladin. The ILL form field labelled "Where did you find this item cited?" should contain "EBSCO:Academic Search Complete:GWLaunchpad", not just "GWLaunchpad".
 
-
-
-
-
 Feature: **Consider both 0.1 and 1.0 identifiers in query string related to ILL link**
 
 * Reference: [Issue 308](https://github.com/gwu-libraries/launchpad/issues/308). 
-* Test Case (live): ???
-* Test Case (gwfindit-test): ???
-{ _specify what we expect to see here_ }
+Nothing to test; code revised to simply pass OpenURL on without modification of the "sid" or "rfid" parameters.
 
 ## Release: m11_002
 Release Date: 03/20/2013 
