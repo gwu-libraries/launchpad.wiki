@@ -9,7 +9,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 ## Release: m12_001
 Release Date: Scheduled for April 17, 2013
 
-Summary: 13 issues mostly around ILL and OpenURL
+Summary: 14 issues mostly around ILL and OpenURL
 
 Feature: **Bug Fix: Do not use ISSN stored in 022Y field**
 
@@ -17,6 +17,11 @@ Feature: **Bug Fix: Do not use ISSN stored in 022Y field**
 * Test Case (live): [5842594](http://findit.library.gwu.edu/item/5842594)
 * Test Case (gwfindit-test): [5842594](http://gwfindit-test.wrlc.org/item/5842594) 
 Should list ISSN 1472-4561 holdings and should not include holdings for bibid 2697053 (which is ISSN 0965-092X)
+
+Feature: **Bug Fix: Add error handling to API calls**
+
+* Reference: [Issue 314](https://github.com/gwu-libraries/launchpad/issues/314)
+Unable to test scenario, but try/except clauses have been added to API sections that handle OpenLibrary, google books, Worldcat, and Serials Solutions 360 Link.
 
 Feature: **Bug Fix: ILL links are not appearing on journals we don't own**
 
@@ -39,13 +44,6 @@ Feature: **Bug fix: an open library full text online button does not work**
 * Test Case (gwfindit-test): [2247457](http://gwfindit-test.wrlc.org/item/2247457) 
 The full text button should link to the full text.
 
-Feature: **Switch to GW bootswatch with hosted CDN links**
-
-* Reference: [Issue 302](https://github.com/gwu-libraries/launchpad/issues/302)
-* Test Case (live): ???
-* Test Case (gwfindit-test): ???
-{ _specify what we expect to see here_ }
-
 Feature: **Develop "test openurls" to exercise all potential values for common types**
 
 * Reference: [Issue 301](https://github.com/gwu-libraries/launchpad/issues/301). Related: 264,298,299
@@ -53,25 +51,31 @@ Feature: **Develop "test openurls" to exercise all potential values for common t
 
    Feature: **Add the OCLC number field to the ILL form**
 
-* Reference: [Issue 264](https://github.com/gwu-libraries/launchpad/issues/264). Related: 298,299,301
+* Reference: [Issue 264](https://github.com/gwu-libraries/launchpad/issues/264). Related: 298,299,301,308
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
 { _specify what we expect to see here_ }
 
    Feature: **Clean up OpenURL values passed to ILLiad**
 
-* Reference: [Issue 298](https://github.com/gwu-libraries/launchpad/issues/298). Related: 264,299,301
+* Reference: [Issue 298](https://github.com/gwu-libraries/launchpad/issues/298). Related: 264,299,301,308
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
 { _specify what we expect to see here_ }
 
    Feature: **Append ":GWLaunchPad" to source id for ILL**
 
-* Reference: [Issue 299](https://github.com/gwu-libraries/launchpad/issues/299). Related: 264,298,301
+* Reference: [Issue 299](https://github.com/gwu-libraries/launchpad/issues/299). Related: 264,298,301,308
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
 { _specify what we expect to see here_ }
 
+   Feature: **Consider both 0.1 and 1.0 identifiers in query string related to ILL link**
+
+* Reference: [Issue 308](https://github.com/gwu-libraries/launchpad/issues/308). Related: 264,298,299,301
+* Test Case (live): ???
+* Test Case (gwfindit-test): ???
+{ _specify what we expect to see here_ }
 
 Feature: **Show openurl.query_string information**
 
