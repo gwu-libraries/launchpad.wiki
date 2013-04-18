@@ -16,7 +16,7 @@ Feature: **Bug Fix: Do not use ISSN stored in 022Y field**
 * Reference: [Issue 305](https://github.com/gwu-libraries/launchpad/issues/305)
 * Test Case (live): [5842594](http://findit.library.gwu.edu/item/5842594)
 * Test Case (gwfindit-test): [5842594](http://gwfindit-test.wrlc.org/item/5842594) 
-Should list ISSN 1472-4561 holdings and should not include holdings for bibid 2697053 (which is ISSN 0965-092X)
+Should list ISSN 1472-4561 holdings. Mouse over CLS links, status bar should NOT show the holdings are for bibid 2697053 (which is ISSN 0965-092X).
 
 Feature: **Bug Fix: Add error handling to API calls**
 
