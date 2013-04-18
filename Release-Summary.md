@@ -28,8 +28,8 @@ This page will not have any WRLC holdings, but should have an ILL link for the r
 * Test Case: OpenLibrary: (live): [2247457](http://findit.library.gwu.edu/item/2247457)
 * Test Case OpenLibrary: (gwfindit-test): [2247457](http://gwfindit-test.wrlc.org/item/2247457) 
 The full text button should link to the full text.
-* Test Case: Serials Solutions 360 Link: (live) ![http://findit.library.gwu.edu/item/2267332](2267332)
-* Test Case: Serials Solutions 360 Link: (gwfindit-test) ![http://gwfindit-test.wrlc.org/item/2267332](2267332)
+* Test Case: Serials Solutions 360 Link: (live) [2267332](http://findit.library.gwu.edu/item/2267332)
+* Test Case: Serials Solutions 360 Link: (gwfindit-test) [2267332](http://gwfindit-test.wrlc.org/item/2267332)
 There should be detailed information about each full text online offering, eg from 07/01/1993 to 03/03/2011 Academic Search Premier.
 * Test Case: Worldcat: {to be determined}
 
