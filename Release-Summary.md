@@ -53,33 +53,33 @@ Verify the source code for the page has itemscope/itemtype is not null.
 
 _Five issues related to OpenURL / ILL_
 
-    Feature: **Develop 'test openurls' to exercise all potential values for common types**
+Feature: **Develop 'test openurls' to exercise all potential values for common types**
 
 * Reference: [Issue 301](https://github.com/gwu-libraries/launchpad/issues/301). 
 * A [wiki page on this github site](https://github.com/gwu-libraries/launchpad/wiki/OpenURL-Testing) contains documentation. 
 
-   Feature: **Add the OCLC number field to the ILL form**
+Feature: **Add the OCLC number field to the ILL form**
 
 * Reference: [Issue 264](https://github.com/gwu-libraries/launchpad/issues/264). 
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
 { _specify what we expect to see here_ }
 
-   Feature: **Clean up OpenURL values passed to ILLiad**
+Feature: **Clean up OpenURL values passed to ILLiad**
 
 * Reference: [Issue 298](https://github.com/gwu-libraries/launchpad/issues/298). 
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
 { _specify what we expect to see here_ }
 
-   Feature: **Append ":GWLaunchPad" to source id for ILL**
+Feature: **Append ":GWLaunchPad" to source id for ILL**
 
 * Reference: [Issue 299](https://github.com/gwu-libraries/launchpad/issues/299). 
 * Test Case (live): ???
 * Test Case (gwfindit-test): ???
 { _specify what we expect to see here_ }
 
-   Feature: **Consider both 0.1 and 1.0 identifiers in query string related to ILL link**
+Feature: **Consider both 0.1 and 1.0 identifiers in query string related to ILL link**
 
 * Reference: [Issue 308](https://github.com/gwu-libraries/launchpad/issues/308). 
 * Test Case (live): ???
