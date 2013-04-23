@@ -53,9 +53,12 @@ Should display an ILL request link.
 Feature: **Bug fix: Handle null 'from' and 'to' text in ebooks with openURLs in holding records**
 
 * Reference: [Issue 297](https://github.com/gwu-libraries/launchpad/issues/297)
-* Test Case (live): [10522828](http://findit.library.gwu.edu/item/10522828)
-* Test Case (gwfindit-test): [10522828](http://gwfindit-test.wrlc.org/item/10522828) 
-Should not say "from to present" next to the Full Text Online button.
+* Test Case 1 (live): [10522828](http://findit.library.gwu.edu/item/10522828)
+* Test Case 2 (live): [12240885](http://findit.library.gwu.edu/item/12240885)
+* Test Case 1 (gwfindit-test): [10522828](http://gwfindit-test.wrlc.org/item/10522828) 
+* Test Case 2 (gwfindit-test): [12240885](http://gwfindit-test.wrlc.org/item/12240885) 
+Test case 1: It should not say "from to present" next to the Full Text Online button.
+Test case 2: There are multiple full text buttons which are vertically aligned.
 
 Feature: **Bug fix: an open library full text online button does not work**
 
