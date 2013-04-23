@@ -86,7 +86,7 @@ Feature: **Add the OCLC number field to the ILL form**
 * Reference: [Issue 264](https://github.com/gwu-libraries/launchpad/issues/264). 
 * Test Case (live): [7869426](http://findit.library.gwu.edu/item/7869426) 
 * Test Case (gwfindit-test): [7869426](http://gwfindit-test.wrlc.org/item/7869426) 
-Click the request through ILL link. Authenticate with Aladin. On the ILL form there should be an OCLC number.
+Click the request through ILL link. Authenticate with Aladin. On the ILL form there should be an OCLC number. The field should only contain the OCLC number, no prefix.
 
 Feature: **Clean up OpenURL values passed to ILLiad** and
 Feature: **Append ":GWLaunchPad" to source id for ILL**
