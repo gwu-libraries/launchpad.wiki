@@ -8,7 +8,8 @@ Feature: **Launchpad displays non-Roman character sets**.
 
 ## Release: m12_001 / m12_002
 Release Date: Test deployment Rescheduled for April 23, 2013
-The m12_002 relates to re-work of issues found in m12_001 re issues 264, 297, 299, and a new ticket, 317.
+
+The m12_002 release contains minor re-work of issues found in testing m12_001. (Issues 264, 297, 299, and a new ticket, 317)
 
 Summary: 14 issues mostly around ILL and OpenURL
 
