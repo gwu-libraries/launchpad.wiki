@@ -6,10 +6,18 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (live): [8876792 ](http://findit.library.gwu.edu/item/8876792 ) French diacritics; [11748640 ](http://findit.library.gwu.edu/item/11748640 ) German diacritics; [7771985](http://findit.library.gwu.edu/item/7771985) Chinese characters.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
-## Release: m12_001
-Release Date: Scheduled for April 17, 2013
+## Release: m12_001 / m12_002
+Release Date: Test deployment Rescheduled for April 23, 2013
+The m12_002 relates to re-work of issues found in m12_001 re issues 264, 297, 299, and a new ticket, 317.
 
 Summary: 14 issues mostly around ILL and OpenURL
+
+Feature: **Bug Fix: Pass ILLIAD au parameter for authorized form of author, not aulast, aufirst**
+
+* Reference: [Issue 317](https://github.com/gwu-libraries/launchpad/issues/317)
+* Test Case (live): [11734014](http://findit.library.gwu.edu/item/11734014)
+* Test Case (gwfindit-test): [11734014](http://gwfindit-test.wrlc.org/item/11734014) 
+Click the Interlibrary Loan link; on the ILL form the author name should be displayed as "Flynn, Gillian, 1971-"
 
 Feature: **Bug Fix: Do not use ISSN stored in 022Y field**
 
