@@ -16,23 +16,22 @@ Feature: **Render OpenUrl data in the UI**
 * Test Case (live): [1043-6618 Vol 40 Issue 2](http://findit.library.gwu.edu//item/5162329?ctx_ver=Z39.88-2004&ctx_enc=info%3Aofi%2Fenc%3AUTF-8&rfr_id=info:sid/summon.serialssolutions.com&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=Renal+metabolism+of+acrylonitrile+to+cyanide%3A+In+vitro+studies&rft.jtitle=PHARMACOLOGICAL+RESEARCH&rft.au=Mostafa%2C+AM&rft.au=Abdel-Naim%2C+AB&rft.au=Abo-Salem%2C+O&rft.au=Abdel-Aziz%2C+AH&rft.date=1999-08-01&rft.pub=ACADEMIC+PRESS+LTD&rft.issn=1043-6618&rft.volume=40&rft.issue=2&rft.spage=195&rft.epage=200&rft.externalDBID=n%2Fa&rft.externalDocID=000081871800017) 
 * Test Case (gwfindit-test): [1043-6618 Vol 40 Issue 2](http://gwfindit-test.wrlc.org//item/5162329?ctx_ver=Z39.88-2004&ctx_enc=info%3Aofi%2Fenc%3AUTF-8&rfr_id=info:sid/summon.serialssolutions.com&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=Renal+metabolism+of+acrylonitrile+to+cyanide%3A+In+vitro+studies&rft.jtitle=PHARMACOLOGICAL+RESEARCH&rft.au=Mostafa%2C+AM&rft.au=Abdel-Naim%2C+AB&rft.au=Abo-Salem%2C+O&rft.au=Abdel-Aziz%2C+AH&rft.date=1999-08-01&rft.pub=ACADEMIC+PRESS+LTD&rft.issn=1043-6618&rft.volume=40&rft.issue=2&rft.spage=195&rft.epage=200&rft.externalDBID=n%2Fa&rft.externalDocID=000081871800017) 
 
-There will be details available for Pharmacological research, Volume 40 issue 2.
+A section of article details Pharmacological research, Volume 40 issue 2 will be displayed. The display will have a Show / Hide feature.
 
 Feature: **Switched to GW Bootswatch with hosted CDN links** [Issue 302](https://github.com/gwu-libraries/launchpad/issues/302)
 
 Subtle UI change; verify CDN links are used by viewing the source of the page. Near top of page, script tags should reference netdna.bootstrapcdn.com
 
-Feature: **Move TN5 sersol parameter in API call to settings file** [Issue 305](https://github.com/gwu-libraries/launchpad/issues/305)
-
-Feature: **Fix ILL protocol, encoding**
+Features: **Group of fixes regarding Interlibrary loan protocol, encoding**
 
 * Use query_string for ILL urls rather than query_string_encoded. [Issue 320](https://github.com/gwu-libraries/launchpad/issues/320)
 * Use HTTPS in links to ILLiad rather than HTTP. [Issue 324](https://github.com/gwu-libraries/launchpad/issues/324)
 * Decode ILLiad link before passing the user through. [Issue 321](https://github.com/gwu-libraries/launchpad/issues/321)
 
-As a result of the above three issues, any ILL form should not display encoded values.
 * Test Case (live): [/issn/0001-0329](http://findit.library.gwu.edu/issn/0001-0329)
 * Test Case (gwfindit-test): [/issn/0001-0329](http://gwfindit-test.wrlc.org/issn/0001-0329)
+
+As a result of the above three issues, when you continue to the ILL form it should NOT display encoded values.
 
 Feature: **Bug Fix: GT and GM items with no matching record in WRLC**
 (see Issue 279 re GT)
@@ -40,7 +39,7 @@ Feature: **Bug Fix: GT and GM items with no matching record in WRLC**
 * Test Case (live): [m2001110](http://findit.library.gwu.edu/item/m2001110)
 * Test Case (gwfindit-test): [m2001110](http://gwfindit-test.wrlc.org/item/m2001110)
 
-Returns GM holding.
+The result should show GM's holding for Public policy in Asia.
 
 Possible new issue regarding title format from z39_50.
 Public policy in Asiaimplications for business and government (sic). Title is 245a Public Policy in Asia, 245h [electronic resource], 245b implications for business and government.
@@ -51,20 +50,25 @@ Feature: **Bug Fix: Handle GT bib with no related WRLC record**
 * Test Case (live): [b23540552](http://findit.library.gwu.edu/item/b23540552)
 * Test Case (gwfindit-test): [b23540552](http://gwfindit-test.wrlc.org/item/b23540552)
 
-Returns GT holding HN786.A8 S526 2000.
-
+The result should display GT's items for call number HN786.A8 S526 2000. The URL will end with item/b23540552
 
 Feature: **Bug Fix: Handle case where one bad OCLC value does not reject valid numbers**
 * Reference: [Issue 322](https://github.com/gwu-libraries/launchpad/issues/322)
 * Test Case (live): [oclc/(OCoLC)751341](http://findit.library.gwu.edu/oclc/(OCoLC)751341)
 * Test Case (gwfindit-test): [oclc/(OCoLC)751341](http://gwfindit-test.wrlc.org/oclc/(OCoLC)751341)
 
-Returns title for bibid item/6961368 Is Shakespeare dead?
+The title for bibid item/6961368 Is Shakespeare dead? should be displayed.
 
 Feature: **Print 'Checked out' instead of 'Charged' as the item status**
 
 * Reference: [Issue 323](https://github.com/gwu-libraries/launchpad/issues/323)
-* Find any item checked out from an institution other than GT. Status should say 'Checked out'
+
+Find any item checked out from an institution other than GT. Status should say 'Checked out'
+
+Feature: **Move TN5 sersol parameter in API call to settings file** 
+* Reference: [Issue 305](https://github.com/gwu-libraries/launchpad/issues/305)
+
+Verify the settings file is revised. No test available in the user interface.
 
 ## Release: m12_001 / m12_002
 Release Date: Test deployment Rescheduled for April 23, 2013
