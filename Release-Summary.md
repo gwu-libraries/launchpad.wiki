@@ -9,7 +9,11 @@ Feature: **Launchpad displays non-Roman character sets**.
 ## Release: m13_001 
 Release Date: Test deployment Rescheduled for May 23, 2013
 
-Summary:
+Summary: Miscellaneous fixes, configuration updates.
+
+Feature: **Switched to GW Bootswatch with hosted CDN links** Issue 318
+Feature: **Move TN5 sersol parameter in API call to settings file** Issue 318
+Feature: **Use query_string for ILL urls rather than query_string_encoded** Issue 320
 
 Feature: **Bug Fix: GT and GM items with no matching record in WRLC**
 (see Issue 279 re GT)
