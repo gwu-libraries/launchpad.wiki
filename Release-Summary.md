@@ -12,7 +12,6 @@ Release Date: Test deployment Rescheduled for May 23, 2013
 Summary:
 
 Feature: **Bug Fix: GT and GM items with no matching record in WRLC**
-http://gwdev-gilani.wrlc.org:8081/item/m2001110
 
 * Reference: [Issue 273](https://github.com/gwu-libraries/launchpad/issues/273)
 * Test Case (live): [m2001110](http://findit.library.gwu.edu/item/m2001110)
