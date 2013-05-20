@@ -58,8 +58,8 @@ The result should display GT's items for call number HN786.A8 S526 2000. The URL
 
 Feature: **Bug Fix: Handle case where one bad OCLC value does not reject valid numbers**
 * Reference: [Issue 322](https://github.com/gwu-libraries/launchpad/issues/322)
-* Test Case (live): [oclc/(OCoLC)751341](http://findit.library.gwu.edu/oclc/(OCoLC)751341)
-* Test Case (gwfindit-test): [(OCoLC)751341](http://gwfindit-test.wrlc.org/oclc/(OCoLC)751341)
+* Test Case (live): [751341](http://findit.library.gwu.edu/oclc/(OCoLC)751341)
+* Test Case (gwfindit-test): [751341](http://gwfindit-test.wrlc.org/oclc/(OCoLC)751341)
 
 The title for bibid item/6961368 Is Shakespeare dead? should be displayed.
 
