@@ -18,7 +18,11 @@ Feature: **Render OpenUrl data in the UI**
 
 A section of article details for Pharmacological research, Volume 40 issue 2 will be displayed. The display will have a Show / Hide feature.
 
-Feature: **Switched to GW Bootswatch with hosted CDN links** [Issue 302](https://github.com/gwu-libraries/launchpad/issues/302)
+Feature: **Switched to GW Bootswatch with hosted CDN links** 
+
+Reference: [Issue 302](https://github.com/gwu-libraries/launchpad/issues/302)
+* Test Case (live): [10000000](http://findit.library.gwu.edu/item/10000000)
+* Test Case (gwfindit-test): [/issn/0001-0329](http://gwfindit-test.wrlc.org/item/10000000)
 
 Subtle UI change; verify CDN links are used by viewing the source of the page. Near top of page, script tags should reference netdna.bootstrapcdn.com
 
