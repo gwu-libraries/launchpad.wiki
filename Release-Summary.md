@@ -66,6 +66,7 @@ The title for bibid item/6961368 Is Shakespeare dead? should be displayed.
 Feature: **Print 'Checked out' instead of 'Charged' as the item status**
 
 * Reference: [Issue 323](https://github.com/gwu-libraries/launchpad/issues/323)
+* Test Case (live): http://findit.library.gwu.edu/item/12215445
 * Test Case (gwfindit-test): http://gwfindit-test.wrlc.org/item/12215445
 
 Find any item checked out from an institution other than GT. Status should say 'Checked out'
