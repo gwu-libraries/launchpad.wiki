@@ -16,7 +16,7 @@ Feature: **Render OpenUrl data in the UI**
 * Test Case (live): [1043-6618 Vol 40 Issue 2](http://findit.library.gwu.edu//item/5162329?ctx_ver=Z39.88-2004&ctx_enc=info%3Aofi%2Fenc%3AUTF-8&rfr_id=info:sid/summon.serialssolutions.com&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=Renal+metabolism+of+acrylonitrile+to+cyanide%3A+In+vitro+studies&rft.jtitle=PHARMACOLOGICAL+RESEARCH&rft.au=Mostafa%2C+AM&rft.au=Abdel-Naim%2C+AB&rft.au=Abo-Salem%2C+O&rft.au=Abdel-Aziz%2C+AH&rft.date=1999-08-01&rft.pub=ACADEMIC+PRESS+LTD&rft.issn=1043-6618&rft.volume=40&rft.issue=2&rft.spage=195&rft.epage=200&rft.externalDBID=n%2Fa&rft.externalDocID=000081871800017) 
 * Test Case (gwfindit-test): [1043-6618 Vol 40 Issue 2](http://gwfindit-test.wrlc.org//item/5162329?ctx_ver=Z39.88-2004&ctx_enc=info%3Aofi%2Fenc%3AUTF-8&rfr_id=info:sid/summon.serialssolutions.com&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=Renal+metabolism+of+acrylonitrile+to+cyanide%3A+In+vitro+studies&rft.jtitle=PHARMACOLOGICAL+RESEARCH&rft.au=Mostafa%2C+AM&rft.au=Abdel-Naim%2C+AB&rft.au=Abo-Salem%2C+O&rft.au=Abdel-Aziz%2C+AH&rft.date=1999-08-01&rft.pub=ACADEMIC+PRESS+LTD&rft.issn=1043-6618&rft.volume=40&rft.issue=2&rft.spage=195&rft.epage=200&rft.externalDBID=n%2Fa&rft.externalDocID=000081871800017) 
 
-A section of article details Pharmacological research, Volume 40 issue 2 will be displayed. The display will have a Show / Hide feature.
+A section of article details for Pharmacological research, Volume 40 issue 2 will be displayed. The display will have a Show / Hide feature.
 
 Feature: **Switched to GW Bootswatch with hosted CDN links** [Issue 302](https://github.com/gwu-libraries/launchpad/issues/302)
 
