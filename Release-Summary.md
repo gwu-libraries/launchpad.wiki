@@ -28,9 +28,9 @@ Subtle UI change; verify CDN links are used by viewing the source of the page. N
 
 Features: **Group of fixes regarding Interlibrary loan protocol, encoding**
 
-* Use query_string for ILL urls rather than query_string_encoded. [Issue 320](https://github.com/gwu-libraries/launchpad/issues/320)
-* Use HTTPS in links to ILLiad rather than HTTP. [Issue 324](https://github.com/gwu-libraries/launchpad/issues/324)
-* Decode ILLiad link before passing the user through. [Issue 321](https://github.com/gwu-libraries/launchpad/issues/321)
+1. Use query_string for ILL urls rather than query_string_encoded. [Issue 320](https://github.com/gwu-libraries/launchpad/issues/320)
+2. Use HTTPS in links to ILLiad rather than HTTP. [Issue 324](https://github.com/gwu-libraries/launchpad/issues/324)
+3. Decode ILLiad link before passing the user through. [Issue 321](https://github.com/gwu-libraries/launchpad/issues/321)
 
 * Test Case (live): [/issn/0001-0329](http://findit.library.gwu.edu/issn/0001-0329)
 * Test Case (gwfindit-test): [/issn/0001-0329](http://gwfindit-test.wrlc.org/issn/0001-0329)
