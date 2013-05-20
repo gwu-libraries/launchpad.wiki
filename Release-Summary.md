@@ -11,9 +11,9 @@ Release Date: Test deployment Rescheduled for May 23, 2013
 
 Summary: Miscellaneous fixes, configuration updates.
 
-Feature: **Switched to GW Bootswatch with hosted CDN links** Issue 302
+Feature: **Switched to GW Bootswatch with hosted CDN links** [Issue 302](https://github.com/gwu-libraries/launchpad/issues/302)
 
-Feature: **Move TN5 sersol parameter in API call to settings file** Issue 318
+Feature: **Move TN5 sersol parameter in API call to settings file** [Issue 305](https://github.com/gwu-libraries/launchpad/issues/305)
 
 Feature: **Fix ILL protocol, encoding**
 
