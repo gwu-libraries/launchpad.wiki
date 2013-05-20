@@ -17,9 +17,11 @@ Feature: **Move TN5 sersol parameter in API call to settings file** Issue 318
 
 Feature: **Fix ILL protocol, encoding**
 
-* Use query_string for ILL urls rather than query_string_encoded* Issue 320
-* Use HTTPS in links to ILLiad rather than HTTP* Issue 324
-* Decode ILLiad link before passing the user through* Issue 321
+* Use query_string for ILL urls rather than query_string_encoded. [Issue 320](https://github.com/gwu-libraries/launchpad/issues/320)
+* Use HTTPS in links to ILLiad rather than HTTP. [Issue 324](https://github.com/gwu-libraries/launchpad/issues/324)
+* Decode ILLiad link before passing the user through. [Issue 321](https://github.com/gwu-libraries/launchpad/issues/321)
+
+As a result of the above three issues, any ILL form should not display encoded values.
 
 Feature: **Bug Fix: GT and GM items with no matching record in WRLC**
 (see Issue 279 re GT)
