@@ -28,6 +28,7 @@ Feature: **Bug Fix: GT and GM items with no matching record in WRLC**
 * Reference: [Issue 273](https://github.com/gwu-libraries/launchpad/issues/273)
 * Test Case (live): [m2001110](http://findit.library.gwu.edu/item/m2001110)
 * Test Case (gwfindit-test): [m2001110](http://gwfindit-test.wrlc.org/item/m2001110)
+
 Returns GM holding.
 
 Possible new issue regarding title format from z39_50.
@@ -38,6 +39,7 @@ Feature: **Bug Fix: Handle GT bib with no related WRLC record**
 * Reference: [Issue 279](https://github.com/gwu-libraries/launchpad/issues/279)
 * Test Case (live): [b23540552](http://findit.library.gwu.edu/item/b23540552)
 * Test Case (gwfindit-test): [b23540552](http://gwfindit-test.wrlc.org/item/b23540552)
+
 Returns GT holding HN786.A8 S526 2000.
 
 
