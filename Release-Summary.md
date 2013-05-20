@@ -9,7 +9,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 ## Release: m13_001 
 Release Date: Test deployment Rescheduled for May 23, 2013
 
-Summary: Miscellaneous fixes, configuration updates.
+Summary: Miscellaneous fixes. Revisions include CSS files, local_settings, apis, and requirements.
 
 Feature: **Render OpenUrl data in the UI** 
 * Reference: [Issue 316](https://github.com/gwu-libraries/launchpad/issues/316) Also see [Issue 182](https://github.com/gwu-libraries/launchpad/issues/182)
@@ -20,7 +20,7 @@ There will be details available for Pharmacological research, Volume 40 issue 2.
 
 Feature: **Switched to GW Bootswatch with hosted CDN links** [Issue 302](https://github.com/gwu-libraries/launchpad/issues/302)
 
-Subtle UI change, but can verify CDN links are used by viewing the source of the page. Near top of page, script tags should reference netdna.bootstrapcdn.com
+Subtle UI change; verify CDN links are used by viewing the source of the page. Near top of page, script tags should reference netdna.bootstrapcdn.com
 
 Feature: **Move TN5 sersol parameter in API call to settings file** [Issue 305](https://github.com/gwu-libraries/launchpad/issues/305)
 
