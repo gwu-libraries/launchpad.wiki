@@ -24,6 +24,8 @@ Feature: **Fix ILL protocol, encoding**
 * Decode ILLiad link before passing the user through. [Issue 321](https://github.com/gwu-libraries/launchpad/issues/321)
 
 As a result of the above three issues, any ILL form should not display encoded values.
+* Test Case (live): [/issn/0001-0329](http://findit.library.gwu.edu/issn/0001-0329)
+* Test Case (gwfindit-test): [/issn/0001-0329](http://gwfindit-test.wrlc.org/issn/0001-0329)
 
 Feature: **Bug Fix: GT and GM items with no matching record in WRLC**
 (see Issue 279 re GT)
