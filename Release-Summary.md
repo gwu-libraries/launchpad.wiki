@@ -11,9 +11,13 @@ Release Date: Test deployment Rescheduled for May 23, 2013
 
 Summary: Miscellaneous fixes, configuration updates.
 
-Feature: **Switched to GW Bootswatch with hosted CDN links** Issue 318
+Feature: **Switched to GW Bootswatch with hosted CDN links** Issue 302
+
 Feature: **Move TN5 sersol parameter in API call to settings file** Issue 318
+
 Feature: **Use query_string for ILL urls rather than query_string_encoded** Issue 320
+
+Feature: **Decode ILLiad link before passing the user through** Issue 321
 
 Feature: **Bug Fix: GT and GM items with no matching record in WRLC**
 (see Issue 279 re GT)
@@ -24,6 +28,13 @@ Returns GM holding.
 
 Possible new issue regarding title format from z39_50.
 Public policy in Asiaimplications for business and government (sic). Title is 245a Public Policy in Asia, 245h [electronic resource], 245b implications for business and government.
+
+Feature: **Bug Fix: Handle case where one bad OCLC value does not reject valid numbers**
+* Reference: [Issue 322](https://github.com/gwu-libraries/launchpad/issues/322)
+* Test Case (live): [oclc/(OCoLC)751341](http://findit.library.gwu.edu/oclc/(OCoLC)751341)
+* Test Case (gwfindit-test): [oclc/(OCoLC)751341](http://gwfindit-test.wrlc.org/oclc/(OCoLC)751341)
+Returns title for bibid item/6961368 Is Shakespeare dead?
+
 
 ## Release: m12_001 / m12_002
 Release Date: Test deployment Rescheduled for April 23, 2013
