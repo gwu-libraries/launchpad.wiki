@@ -11,11 +11,16 @@ Release Date: Test deployment Rescheduled for May 23, 2013
 
 Summary: Miscellaneous fixes, configuration updates.
 
+Feature: **Render OpenUrl data in the UI** [Issue 316](https://github.com/gwu-libraries/launchpad/issues/316) Also see [Issue 182](https://github.com/gwu-libraries/launchpad/issues/182)
+
+
 Feature: **Switched to GW Bootswatch with hosted CDN links** [Issue 302](https://github.com/gwu-libraries/launchpad/issues/302)
 
 Subtle UI change, but can verify CDN links are used by viewing the source of the page. Near top of page, script tags should reference netdna.bootstrapcdn.com
 
 Feature: **Move TN5 sersol parameter in API call to settings file** [Issue 305](https://github.com/gwu-libraries/launchpad/issues/305)
+* Test Case (live): [????](http://findit.library.gwu.edu/????) to be determined
+* Test Case (gwfindit-test): [????](http://gwfindit-test.wrlc.org/????) to be determined
 
 Feature: **Fix ILL protocol, encoding**
 
