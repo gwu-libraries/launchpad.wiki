@@ -12,11 +12,12 @@ Release Date: Test deployment Rescheduled for May 23, 2013
 Summary:
 
 Feature: **Bug Fix: GT and GM items with no matching record in WRLC**
-
+(see Issue 279 re GT)
 * Reference: [Issue 273](https://github.com/gwu-libraries/launchpad/issues/273)
 * Test Case (live): [m2001110](http://findit.library.gwu.edu/item/m2001110)
 * Test Case (gwfindit-test): [m2001110](http://gwfindit-test.wrlc.org/item/m2001110)
 Returns GM holding.
+
 Possible new issue regarding title format from z39_50.
 Public policy in Asiaimplications for business and government (sic). Title is 245a Public Policy in Asia, 245h [electronic resource], 245b implications for business and government.
 
