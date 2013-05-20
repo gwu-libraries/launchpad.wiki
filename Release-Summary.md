@@ -6,6 +6,21 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (live): [8876792 ](http://findit.library.gwu.edu/item/8876792 ) French diacritics; [11748640 ](http://findit.library.gwu.edu/item/11748640 ) German diacritics; [7771985](http://findit.library.gwu.edu/item/7771985) Chinese characters.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
+## Release: m13_001 
+Release Date: Test deployment Rescheduled for May 23, 2013
+
+Summary:
+
+Feature: **Bug Fix: GT and GM items with no matching record in WRLC**
+http://gwdev-gilani.wrlc.org:8081/item/m2001110
+
+* Reference: [Issue 273](https://github.com/gwu-libraries/launchpad/issues/273)
+* Test Case (live): [m2001110](http://findit.library.gwu.edu/item/m2001110)
+* Test Case (gwfindit-test): [m2001110](http://gwfindit-test.wrlc.org/item/m2001110)
+Returns GM holding.
+Possible new issue regarding title format from z39_50.
+Public policy in Asiaimplications for business and government (sic). Title is 245a Public Policy in Asia, 245h [electronic resource], 245b implications for business and government.
+
 ## Release: m12_001 / m12_002
 Release Date: Test deployment Rescheduled for April 23, 2013
 
