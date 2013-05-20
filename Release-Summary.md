@@ -33,6 +33,14 @@ Returns GM holding.
 Possible new issue regarding title format from z39_50.
 Public policy in Asiaimplications for business and government (sic). Title is 245a Public Policy in Asia, 245h [electronic resource], 245b implications for business and government.
 
+Feature: **Bug Fix: Handle GT bib with no related WRLC record**
+
+* Reference: [Issue 279](https://github.com/gwu-libraries/launchpad/issues/279)
+* Test Case (live): [b23540552](http://findit.library.gwu.edu/item/b23540552)
+* Test Case (gwfindit-test): [b23540552](http://gwfindit-test.wrlc.org/item/b23540552)
+Returns GT holding HN786.A8 S526 2000.
+
+
 Feature: **Bug Fix: Handle case where one bad OCLC value does not reject valid numbers**
 * Reference: [Issue 322](https://github.com/gwu-libraries/launchpad/issues/322)
 * Test Case (live): [oclc/(OCoLC)751341](http://findit.library.gwu.edu/oclc/(OCoLC)751341)
