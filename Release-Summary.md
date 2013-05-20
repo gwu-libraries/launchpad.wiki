@@ -12,7 +12,8 @@ Release Date: Test deployment Rescheduled for May 23, 2013
 Summary: Miscellaneous fixes, configuration updates.
 
 Feature: **Switched to GW Bootswatch with hosted CDN links** [Issue 302](https://github.com/gwu-libraries/launchpad/issues/302)
-Subtle UI change, but can verify CND links are used by viewing the source of the page. Near top of page, script tags should reference netdna.bootstrapcdn.com
+
+Subtle UI change, but can verify CDN links are used by viewing the source of the page. Near top of page, script tags should reference netdna.bootstrapcdn.com
 
 Feature: **Move TN5 sersol parameter in API call to settings file** [Issue 305](https://github.com/gwu-libraries/launchpad/issues/305)
 
