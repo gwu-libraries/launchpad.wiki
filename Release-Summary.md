@@ -33,8 +33,13 @@ Feature: **Bug Fix: Handle case where one bad OCLC value does not reject valid n
 * Reference: [Issue 322](https://github.com/gwu-libraries/launchpad/issues/322)
 * Test Case (live): [oclc/(OCoLC)751341](http://findit.library.gwu.edu/oclc/(OCoLC)751341)
 * Test Case (gwfindit-test): [oclc/(OCoLC)751341](http://gwfindit-test.wrlc.org/oclc/(OCoLC)751341)
+
 Returns title for bibid item/6961368 Is Shakespeare dead?
 
+Feature: **Print 'Checked out' instead of 'Charged' as the item status**
+
+* Reference: [Issue 323](https://github.com/gwu-libraries/launchpad/issues/323)
+* Find any item checked out from an institution other than GT. Status should say 'Checked out'
 
 ## Release: m12_001 / m12_002
 Release Date: Test deployment Rescheduled for April 23, 2013
