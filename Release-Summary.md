@@ -377,6 +377,14 @@ Reference: [Issue 245](https://github.com/gwu-libraries/launchpad/issues/245)
 
 Returns title 'Moodle 2.0 e-learning...' from GM. There will be no CLS request link because there is no corresponding record in WRLC Voyager.
 
+Feature: **Fix broken SMS link**
+
+Reference: [Issue 242](https://github.com/gwu-libraries/launchpad/issues/242)
+* Test Case (live): [7267502](http://findit.library.gwu.edu/item/7267502 )
+* Test Case (gwfindit-test): [7267502](http://gwfindit-test.wrlc.org/item/7267502 )
+
+Click the text / email icon next to an item status. The text / email window should open.
+
 ## Release: m9_001
 Release Date: 11/13/2012
 
