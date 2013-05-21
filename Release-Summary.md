@@ -361,7 +361,21 @@ Release Date: 11/29/2012
 
 Summary: Four issues
 
-{ add list, reference, test cases here }
+Feature: **Handle GT bibid from Summon having no corresponding WRLC bib record**
+
+Reference: [Issue 246](https://github.com/gwu-libraries/launchpad/issues/246)
+* Test Case (live): [b23785275](http://findit.library.gwu.edu/item/b23785275 )
+* Test Case (gwfindit-test): [b23785275](http://gwfindit-test.wrlc.org/item/b23785275 )
+
+Returns title 'The Jesuits; their foundation and history' from GT. There will be no CLS request link because there is no corresponding record in WRLC Voyager.
+
+Feature: **Handle GM bibid from Summon having no corresponding WRLC bib record**
+
+Reference: [Issue 245](https://github.com/gwu-libraries/launchpad/issues/245)
+* Test Case (live): [m2792424](http://findit.library.gwu.edu/item/m2792424 )
+* Test Case (gwfindit-test): [m2792424](http://gwfindit-test.wrlc.org/item/m2792424 )
+
+Returns title 'Moodle 2.0 e-learning...' from GM. There will be no CLS request link because there is no corresponding record in WRLC Voyager.
 
 ## Release: m9_001
 Release Date: 11/13/2012
