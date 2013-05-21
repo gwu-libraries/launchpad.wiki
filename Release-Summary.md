@@ -350,7 +350,7 @@ Summary: One issue
 
 Feature: **Fix bibids with unicode return error 503**
 
-Reference: [Issue 255(https://github.com/gwu-libraries/launchpad/issues/255)
+Reference: [Issue 255](https://github.com/gwu-libraries/launchpad/issues/255)
 * Test Case (live): [11534929](http://findit.library.gwu.edu/item/11534929 )
 * Test Case (gwfindit-test): [11534929](http://gwfindit-test.wrlc.org/item/11534929 )
 
