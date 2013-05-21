@@ -343,6 +343,19 @@ Feature: **Match on GT library id when searching items with prefix of ".b"** Avo
 * Test Case (live): [.b1001780x] (http://findit.library.gwu.edu/item/.b1001780x) Search returns GT-owned title "Time's arrow and evolution" (WRLC bibid 4212123)
 * Test Case (gwfindit-test): [.b1001780x] (http://gwfindit-test.wrlc.org/item/.b1001780x) Search returns GT-owned title "Time's arrow and evolution" (WRLC bibid 4212123)
 
+## Release: m9_003 / m9_004
+Release Date: 12/13/2012
+
+Summary: One issue
+
+Feature: **Fix bibids with unicode return error 503**
+
+Reference: [Issue 255(https://github.com/gwu-libraries/launchpad/issues/255)
+* Test Case (live): [11534929](http://findit.library.gwu.edu/item/11534929 )
+* Test Case (gwfindit-test): [11534929](http://gwfindit-test.wrlc.org/item/11534929 )
+
+Returns title beginning with 'Zwanzigster Bericht...'
+
 ## Release: m9_002
 Release Date: 11/29/2012
 
