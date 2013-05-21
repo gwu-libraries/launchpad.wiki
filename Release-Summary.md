@@ -385,6 +385,14 @@ Reference: [Issue 242](https://github.com/gwu-libraries/launchpad/issues/242)
 
 Click the text / email icon next to an item status. The text / email window should open.
 
+Feature: **Handle GT bibid having terminal digit of 'x'**
+
+Reference: [Issue 226](https://github.com/gwu-libraries/launchpad/issues/226)
+* Test Case (live): [b1255201x](http://findit.library.gwu.edu/item/b1255201x )
+* Test Case (gwfindit-test): [b1255201x](http://gwfindit-test.wrlc.org/item/b1255201x )
+
+Returns results for 'The Andean group; a case study...' (item 4454725)
+
 ## Release: m9_001
 Release Date: 11/13/2012
 
