@@ -206,7 +206,7 @@ Feature: **Change the ILLIAD sid to say GWLaunchpad**
 Retrieve the title; click the link 'Request a copy from another library"; logon to MyAladin if not already logged on; notice the following value should be contained in the URL string "sid=GWLaunchpad" instead of "GWfindit"
 
 
-## Release: m11
+## Release: m11_001
 Release Date: 01/23/2013 
 
 Summary: 15 issues
