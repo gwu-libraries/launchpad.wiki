@@ -7,7 +7,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
 ## Release: m13_001 
-Release Date: Test deployment Rescheduled for May 23, 2013
+Release Date: May 21, 2013
 
 Summary: Miscellaneous fixes. Revisions include CSS files, local_settings, apis, and requirements.
 
