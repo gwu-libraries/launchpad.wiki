@@ -396,8 +396,23 @@ Returns results for 'The Andean group; a case study...' (item 4454725)
 ## Release: m9_001
 Release Date: 11/13/2012
 
-Summary: 13 issues
+Summary: 11 issues
 
-{ add list, reference, test cases here }
+Feature: **Catch empty bib in JSON view**
 
-etcetera
+Reference: [Issue 235](https://github.com/gwu-libraries/launchpad/issues/235)
+* Test Case (live): [20.json](http://findit.library.gwu.edu/item/20.json )
+* Test Case (gwfindit-test): [20.json](http://gwfindit-test.wrlc.org/item/20.json )
+
+Returns an empty JSON structure '{ }'
+
+Feature: **CLS should also be false for location DA: Qatar Stacks**
+
+Reference: [Issue 231](https://github.com/gwu-libraries/launchpad/issues/231)
+* Test Case (live): [7326072](http://findit.library.gwu.edu/item/7326072 )
+* Test Case (gwfindit-test): [7326072](http://gwfindit-test.wrlc.org/item/7326072 )
+
+GT's holding at Qatar stacks should not have a CLS Request link.
+These GT items also ineligible for CLS because they are at campuses outside of the United States:
+[b138080111] (http://findit.library.gwu.edu/item/b138080111) Turkey
+[b23136297] (http://findit.library.gwu.edu/item/b23136297) Italy
