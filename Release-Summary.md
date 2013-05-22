@@ -435,7 +435,7 @@ Reference: [Issue 220](https://github.com/gwu-libraries/launchpad/issues/220)
 
 GW's holding is not included in the display. 
 
-Feature: **add "feedback" form to landing page**
+Feature: **Add "feedback" form to landing page**
 
 Reference: [Issue 218](https://github.com/gwu-libraries/launchpad/issues/218)
 * Test Case (live): [250052](http://findit.library.gwu.edu/item/250052)
@@ -443,10 +443,18 @@ Reference: [Issue 218](https://github.com/gwu-libraries/launchpad/issues/218)
 
 Any result page will do. There should be a link in the header 'Found a Problem?' which opens a Google doc form.
 
-Feature: **sort items within same holding location by status and then by callnumber**
+Feature: **Sort items within same holding location by status and then by callnumber**
 
 Reference: [Issue 216](https://github.com/gwu-libraries/launchpad/issues/216)
 * Test Case (live): [2265350](http://findit.library.gwu.edu/item/2265350)
 * Test Case (gwfindit-test): [2265350](http://gwfindit-test.wrlc.org/item/2265350)
 
 Gelman Global Resources Center holdings are sorted by volume.
+
+Feature: **Many GT Dahlgren titles display title info but no library or holding line**
+
+Reference: [Issue 210](https://github.com/gwu-libraries/launchpad/issues/210)
+* Test Case (live): [5688246](http://findit.library.gwu.edu/item/5688246)
+* Test Case (gwfindit-test): [5688246](http://gwfindit-test.wrlc.org/item/5688246)
+
+GT's Dahlgren Medical holdings are displayed.
