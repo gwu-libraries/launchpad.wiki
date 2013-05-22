@@ -434,3 +434,19 @@ Reference: [Issue 220](https://github.com/gwu-libraries/launchpad/issues/220)
 * Test Case (gwfindit-test): [11593504](http://gwfindit-test.wrlc.org/item/11593504)
 
 GW's holding is not included in the display. 
+
+Feature: **add "feedback" form to landing page**
+
+Reference: [Issue 218](https://github.com/gwu-libraries/launchpad/issues/218)
+* Test Case (live): [250052](http://findit.library.gwu.edu/item/250052)
+* Test Case (gwfindit-test): [250052](http://gwfindit-test.wrlc.org/item/250052)
+
+Any result page will do. There should be a link in the header 'Found a Problem?' which opens a Google doc form.
+
+Feature: **sort items within same holding location by status and then by callnumber**
+
+Reference: [Issue 216](https://github.com/gwu-libraries/launchpad/issues/216)
+* Test Case (live): [2265350](http://findit.library.gwu.edu/item/2265350)
+* Test Case (gwfindit-test): [2265350](http://gwfindit-test.wrlc.org/item/2265350)
+
+Gelman Global Resources Center holdings are sorted by volume.
