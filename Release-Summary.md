@@ -414,5 +414,5 @@ Reference: [Issue 231](https://github.com/gwu-libraries/launchpad/issues/231)
 
 GT's holding at Qatar stacks should not have a CLS Request link.
 These GT items also ineligible for CLS because they are at campuses outside of the United States:
-[b138080111] (http://findit.library.gwu.edu/item/b138080111) Turkey
-[b23136297] (http://findit.library.gwu.edu/item/b23136297) Italy
+[b13808011] (http://findit.library.gwu.edu/item/b13808011)= Turkey;
+[b23136297] (http://findit.library.gwu.edu/item/b23136297)= Italy
