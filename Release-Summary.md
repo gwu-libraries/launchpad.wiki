@@ -372,24 +372,24 @@ Returns title 'The Jesuits; their foundation and history' from GT. There will be
 Feature: **Handle GM bibid from Summon having no corresponding WRLC bib record**
 
 Reference: [Issue 245](https://github.com/gwu-libraries/launchpad/issues/245)
-* Test Case (live): [m2792424](http://findit.library.gwu.edu/item/m2792424 )
-* Test Case (gwfindit-test): [m2792424](http://gwfindit-test.wrlc.org/item/m2792424 )
+* Test Case (live): [m2792424](http://findit.library.gwu.edu/item/m2792424)
+* Test Case (gwfindit-test): [m2792424](http://gwfindit-test.wrlc.org/item/m2792424)
 
 Returns title 'Moodle 2.0 e-learning...' from GM. There will be no CLS request link because there is no corresponding record in WRLC Voyager.
 
 Feature: **Fix broken SMS link**
 
 Reference: [Issue 242](https://github.com/gwu-libraries/launchpad/issues/242)
-* Test Case (live): [7267502](http://findit.library.gwu.edu/item/7267502 )
-* Test Case (gwfindit-test): [7267502](http://gwfindit-test.wrlc.org/item/7267502 )
+* Test Case (live): [7267502](http://findit.library.gwu.edu/item/7267502)
+* Test Case (gwfindit-test): [7267502](http://gwfindit-test.wrlc.org/item/7267502)
 
 Click the text / email icon next to an item status. The text / email window should open.
 
 Feature: **Handle GT bibid having terminal digit of 'x'**
 
 Reference: [Issue 226](https://github.com/gwu-libraries/launchpad/issues/226)
-* Test Case (live): [b1255201x](http://findit.library.gwu.edu/item/b1255201x )
-* Test Case (gwfindit-test): [b1255201x](http://gwfindit-test.wrlc.org/item/b1255201x )
+* Test Case (live): [b1255201x](http://findit.library.gwu.edu/item/b1255201x)
+* Test Case (gwfindit-test): [b1255201x](http://gwfindit-test.wrlc.org/item/b1255201x)
 
 Returns results for 'The Andean group; a case study...' (item 4454725)
 
@@ -401,18 +401,36 @@ Summary: 11 issues
 Feature: **Catch empty bib in JSON view**
 
 Reference: [Issue 235](https://github.com/gwu-libraries/launchpad/issues/235)
-* Test Case (live): [20.json](http://findit.library.gwu.edu/item/20.json )
-* Test Case (gwfindit-test): [20.json](http://gwfindit-test.wrlc.org/item/20.json )
+* Test Case (live): [20.json](http://findit.library.gwu.edu/item/20.json)
+* Test Case (gwfindit-test): [20.json](http://gwfindit-test.wrlc.org/item/20.json)
 
 Returns an empty JSON structure '{ }'
 
 Feature: **CLS should also be false for location DA: Qatar Stacks**
 
 Reference: [Issue 231](https://github.com/gwu-libraries/launchpad/issues/231)
-* Test Case (live): [7326072](http://findit.library.gwu.edu/item/7326072 )
-* Test Case (gwfindit-test): [7326072](http://gwfindit-test.wrlc.org/item/7326072 )
+* Test Case (live): [7326072](http://findit.library.gwu.edu/item/7326072)
+* Test Case (gwfindit-test): [7326072](http://gwfindit-test.wrlc.org/item/7326072)
 
 GT's holding at Qatar stacks should not have a CLS Request link.
 These GT items also ineligible for CLS because they are at campuses outside of the United States:
 [b13808011] (http://findit.library.gwu.edu/item/b13808011)= Turkey;
 [b23136297] (http://findit.library.gwu.edu/item/b23136297)= Italy
+
+Feature: **Show bound periodical notes**
+
+Reference: [Issue 223](https://github.com/gwu-libraries/launchpad/issues/223)
+* Test Case (live): [2262190](http://findit.library.gwu.edu/item/2262190)
+* Test Case (gwfindit-test): [2262190](http://gwfindit-test.wrlc.org/item/2262190)
+
+Notes for Gelman Periodicals holding are displayed.
+
+Feature: **Ignore holding from location GW Online if it has no items nor a link to online resource**
+
+Reference: [Issue 221](https://github.com/gwu-libraries/launchpad/issues/221) AND
+Reference: [Issue 220](https://github.com/gwu-libraries/launchpad/issues/220)
+
+* Test Case (live): [11593504](http://findit.library.gwu.edu/item/11593504)
+* Test Case (gwfindit-test): [11593504](http://gwfindit-test.wrlc.org/item/11593504)
+
+GW's holding is not included in the display. 
