@@ -12,7 +12,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * **11_002** = 238 . 265 . 277 . 292 . 294
 * **11_001** = 042 . 254 . 259 . 271 . 272 . 278 . 280 . 281 . 282 
 * **10_002** = 269 . 273 . 274 . 275
-* **10_001** = 262 . 267 . 268 . 244 . 261 . 256 . 252 . more
+* **10_001** = 262 . 267 . 268 . 244 . 261 . 256 . 252 . 247 . more
 * **09_004** = 255
 * **09_003** = 255
 * **09_002** = 226 . 242 . 245 . 246 
@@ -366,11 +366,21 @@ Feature: **display problem when diacritics are in the title**
 
 The title and author include Chinese characters. This relies on a step in the deployment process that can inadvertently be missed. The step updates a Django setting. This test is now done on All deployments.
 
+Feature: **change css and favicon.ico to agree with new GW styles**
+
+* Reference: [Issue 247] (https://github.com/gwu-libraries/launchpad/issues/247)
+
+* Test Case (live): [11000000] (http://findit.library.gwu.edu/item/11000000) 
+* Test Case (gwfindit-test): [11000000] (http://gwfindit-test.wrlc.org/item/11000000)
+
+The top right icon is a square GW logo; the source code shows libheader7_lite.css
+
 Feature: **handle empty items from external APIs**
 
 * Reference: [Issue 252] (https://github.com/gwu-libraries/launchpad/issues/252)
 
 _No examples to test this issue._
+
 
 Feature: **Match on GT library id when searching items with prefix of ".b"** Avoid conflict with Howard Millenium record with same id.
 
@@ -378,6 +388,15 @@ Feature: **Match on GT library id when searching items with prefix of ".b"** Avo
 
 * Test Case (live): [.b1001780x] (http://findit.library.gwu.edu/item/.b1001780x) Search returns GT-owned title "Time's arrow and evolution" (WRLC bibid 4212123)
 * Test Case (gwfindit-test): [.b1001780x] (http://gwfindit-test.wrlc.org/item/.b1001780x) Search returns GT-owned title "Time's arrow and evolution" (WRLC bibid 4212123)
+
+Feature: **CLS should be false for law libraries**
+
+* Reference: [Issue 229] (https://github.com/gwu-libraries/launchpad/issues/229)
+
+* Test Case (live): [5720976] (http://findit.library.gwu.edu/item/5720976) 
+* Test Case (gwfindit-test): [5720976] (http://gwfindit-test.wrlc.org/item/5720976)
+
+This example contains institutions where the name contains Law as in Howard and Jacob Burns. There is no CLS link. 
 
 ## Release: m9_003 / m9_004
 Release Date: 12/13/2012
