@@ -1,4 +1,4 @@
-> This page is: **Complete**. It covers m9 through m13.
+> This page status is: **Complete**. It covers m9 through m13.
 
 ## Release: All
 Feature: **Launchpad displays non-Roman character sets**. 
