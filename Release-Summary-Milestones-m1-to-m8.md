@@ -1,4 +1,4 @@
-> This page covers Milestones m1 through m8_003.
+> This page is: **In progress**. It will cover Milestones m1 through m8_003.
 > Test cases for later milestones [beginning with m9](Release-Summary-Milestones-m9-to-m13) are also available.
 
 ### m#	Issues
