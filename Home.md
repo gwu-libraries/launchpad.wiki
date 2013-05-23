@@ -2,6 +2,8 @@ Visit the auto-generated index on the [Pages] (https://github.com/gwu-libraries/
 
 ### m#	Issues
 
+Histogram
+
 [m9-13](https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestones-m9-to-m13)
 
 * **13_001** = 273 . 279 . 302 . 316 . 320 . 321 . 322 . 323 . 324 
