@@ -485,4 +485,4 @@ Reference: [Issue 134](https://github.com/gwu-libraries/launchpad/issues/134)
 GW's location Gelman Periodicals and GT's location Off-Campus Shelving have long lists of holdings. A toggle Show / Hide displays after the first six or seven items.
 
 ### Continue
-[Milestones m1 through m8_003](Release-Summary-8)
+[Milestones m1 through m8_003](Release-Summary-Milestones-m1-m8_003)
