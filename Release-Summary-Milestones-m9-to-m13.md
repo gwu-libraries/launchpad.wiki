@@ -12,7 +12,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * **11_002** = 238 . 265 . 277 . 292 . 294
 * **11_001** = 042 . 254 . 259 . 271 . 272 . 278 . 280 . 281 . 282 
 * **10_002** = 269 . 273 . 274 . 275
-* **10_001** = 262 . 267 . 268 . 244 . 261 . 256 . 252 . 247 . 229 .more
+* **10_001** = 219 . 222 . 229 . 244 . 247 . 252 . 256 . 261 . 262 . 267 . 268  
 * **09_004** = 255
 * **09_003** = 255
 * **09_002** = 226 . 242 . 245 . 246 
@@ -325,8 +325,6 @@ Feature: **Bug Fix: Handle diacritic characters in ISBN values**.
 ## Release: m10_001
 Release Date: 12/19/2012
 
-Summary: 13 issues
-
 Feature: **Bug Fix: Fixed LCCN parser rules to avoid invalid OpenLibrary match**.
 
 * Reference: [Issue 268] (https://github.com/gwu-libraries/launchpad/commit/f3ebc910a832525a00e01b5bbe133ce33972e50a)
@@ -397,6 +395,24 @@ Feature: **CLS should be false for law libraries**
 * Test Case (gwfindit-test): [5720976] (http://gwfindit-test.wrlc.org/item/5720976)
 
 This example contains institutions where the name contains Law as in Howard and Jacob Burns. There is no CLS link. 
+
+Feature: **schema.org and humans.txt markup conflicts around "author"**
+
+* Reference: [Issue 222] (https://github.com/gwu-libraries/launchpad/issues/222)
+
+* Test Case (live): [11222860] (http://findit.library.gwu.edu/item/11222860) 
+* Test Case (gwfindit-test): [11222860] (http://gwfindit-test.wrlc.org/item/11222860)
+
+View page source. Verify it contains itemprop="author"
+
+Feature: **add links to full text at internet archive**
+
+* Reference: [Issue 219] (https://github.com/gwu-libraries/launchpad/issues/219)
+
+* Test Case (live): [4403350] (http://findit.library.gwu.edu/item/4403350) 
+* Test Case (gwfindit-test): [4403350] (http://gwfindit-test.wrlc.org/item/4403350)
+
+Result includes Internet Archive / Open Library OL7073342M with 'Full text online' button.
 
 ## Release: m9_003 / m9_004
 Release Date: 12/13/2012
