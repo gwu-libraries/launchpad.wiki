@@ -483,3 +483,6 @@ Reference: [Issue 134](https://github.com/gwu-libraries/launchpad/issues/134)
 * Test Case (gwfindit-test): [2262190](http://gwfindit-test.wrlc.org/item/2262190)
 
 GW's location Gelman Periodicals and GT's location Off-Campus Shelving have long lists of holdings. A toggle Show / Hide displays after the first six or seven items.
+
+### Continue
+[Milestones m1 through m8_003](Release-Summary-8)
