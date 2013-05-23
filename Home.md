@@ -31,3 +31,5 @@ Histogram - most recent first
 * **03_000** = 022 . 028 . 029 . 030 . 031 . 033 . 034 . 040 . 043 . 044 . 047 . 048 . 049 . 051 . 052 . 054 . 056
 * **02_000** = 008 . 009 . 010 . 011 . 012 . 020 . 023 . 024 . 026 . 027
 * **01_000** = 001 . 002 . 003 . 004 . 005
+
+Due to the maximum width of this page some elements are truncated. These are indicated by _italic_ font.
