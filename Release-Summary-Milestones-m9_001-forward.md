@@ -12,7 +12,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * **11_002** = 238 . 265 . 277 . 292 . 294
 * **11_001** = 042 . 254 . 259 . 271 . 272 . 278 . 280 . 281 . 282 
 * **10_002** = 269 . 273 . 274 . 275
-* **10_001** = 262 . 267 . 268 . 244 . more
+* **10_001** = 262 . 267 . 268 . 244 . 261 . 256 . more
 * **09_004** = 255
 * **09_003** = 255
 * **09_002** = 226 . 242 . 245 . 246 
@@ -350,12 +350,23 @@ Feature: **Bug Fix: Handle KeyError when missing LCCN**.
 
 Feature: **Add OpenLibrary links to non_wrlc_item() view**
 
-* Reference: [Issue 261] (https://github.com/gwu-libraries/launchpad/issues/61)
+* Reference: [Issue 261] (https://github.com/gwu-libraries/launchpad/issues/261)
 
 * Test Case (live): [2253936] (http://findit.library.gwu.edu/item/2253936) 
 * Test Case (gwfindit-test): [2253936] (http://gwfindit-test.wrlc.org/item/2253936) 
 
 The location Internet Archive Open Library lists call number OL6710196M with a button 'full text online'
+
+Feature: **display problem when diacritics are in the title**
+
+* Reference: [Issue 256] (https://github.com/gwu-libraries/launchpad/issues/256)
+
+* Test Case (live): [11587135] (http://findit.library.gwu.edu/item/11587135) 
+* Test Case (gwfindit-test): [11587135] (http://gwfindit-test.wrlc.org/item/11587135) 
+
+The title and author include Chinese characters. This relies on a step in the deployment process that can inadvertently be missed. The step updates a Django setting. This test is now done on All deployments.
+
+Feature: **Match on GT library id when searching items with prefix of ".b"** Avoid conflict with Howard Millenium record with same id.
 
 Feature: **Match on GT library id when searching items with prefix of ".b"** Avoid conflict with Howard Millenium record with same id.
 
