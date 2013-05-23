@@ -11,7 +11,9 @@ Visit the auto-generated index on the [Pages] (https://github.com/gwu-libraries/
 * **09_003** = 255
 * **09_002** = 226 . 242 . 245 . 246 
 * **09_001** = 134 . 166 . 178 . 210 . 216 . 218 . 221 . 223 . 231 . 235
+
 [m1-m8](https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestones-m1-to-m8)
+
 * **08_003** = 190 . 211 . 214 . 215 . 217 . 224
 * **08_002** = 212
 * **08_001** = 136 . 174 . 197 . 199 . 203 . 204 . 206 . 207 . 208 . 209
