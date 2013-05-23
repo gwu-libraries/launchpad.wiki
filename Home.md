@@ -32,4 +32,4 @@ Histogram - most recent first
 * **02_000** = 008 . 009 . 010 . 011 . 012 . 020 . 023 . 024 . 026 . 027
 * **01_000** = 001 . 002 . 003 . 004 . 005
 
-> Due to the maximum width of this page, m5, m6, m7 3 or 4 elements are truncated into a range in order to fit the space available. These ranges are indicated by _italic_ font. 
+> Due to the maximum width of this page, in m5, m6, and m7 there are 3 or 4 elements truncated into a range in order to fit the space available. These ranges are indicated by _italic_ font. 
