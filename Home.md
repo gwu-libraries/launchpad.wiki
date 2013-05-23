@@ -1,4 +1,3 @@
 
-The following page documents OpenURL requirements.
+Visit the [Pages] (_pages) tab for list of the pages in this wiki.
 
-* [OpenURL page](https://github.com/gwu-libraries/launchpad/wiki/OpenURL-Testing)
