@@ -12,7 +12,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * **11_002** = 238 . 265 . 277 . 292 . 294
 * **11_001** = 042 . 254 . 259 . 271 . 272 . 278 . 280 . 281 . 282 
 * **10_002** = 269 . 273 . 274 . 275
-* **10_001** = 262 . 267 . 268 . 244 . 261 . 256 . more
+* **10_001** = 262 . 267 . 268 . 244 . 261 . 256 . 252 . more
 * **09_004** = 255
 * **09_003** = 255
 * **09_002** = 226 . 242 . 245 . 246 
@@ -366,7 +366,11 @@ Feature: **display problem when diacritics are in the title**
 
 The title and author include Chinese characters. This relies on a step in the deployment process that can inadvertently be missed. The step updates a Django setting. This test is now done on All deployments.
 
-Feature: **Match on GT library id when searching items with prefix of ".b"** Avoid conflict with Howard Millenium record with same id.
+Feature: **handle empty items from external APIs**
+
+* Reference: [Issue 252] (https://github.com/gwu-libraries/launchpad/issues/252)
+
+_No examples to test this issue._
 
 Feature: **Match on GT library id when searching items with prefix of ".b"** Avoid conflict with Howard Millenium record with same id.
 
