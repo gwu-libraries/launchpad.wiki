@@ -11,7 +11,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * **12_001** = 230 . 264 . 291 . 296 . 297 . 298 . 299 . 301 . 305 . 308 . 314 . 317
 * **11_002** = 238 . 265 . 277 . 292 . 294
 * **11_001** = 042 . 254 . 259 . 271 . 272 . 278 . 280 . 281 . 282 
-* **10_002** = 269 . 274 . 275
+* **10_002** = 269 . 273 . 274 . 275
 * **10_001** = 262 . 267 . 268 . 244 . more
 * **09_004** = 255
 * **09_003** = 255
@@ -347,6 +347,15 @@ Feature: **Bug Fix: Handle KeyError when missing LCCN**.
 
 * Test Case (live): [84197] (http://findit.library.gwu.edu/item/84197) This item search returns No Items Found page without error.
 *Test Case (gwfindit-test): [84197] (http://gwfindit-test.wrlc.org/item/84197) This item search returns No Items Found page without error.
+
+Feature: **Add OpenLibrary links to non_wrlc_item() view**
+
+* Reference: [Issue 261] (https://github.com/gwu-libraries/launchpad/issues/61)
+
+* Test Case (live): [2253936] (http://findit.library.gwu.edu/item/2253936) 
+* Test Case (gwfindit-test): [2253936] (http://gwfindit-test.wrlc.org/item/2253936) 
+
+The location Internet Archive Open Library lists call number OL6710196M with a button 'full text online'
 
 Feature: **Match on GT library id when searching items with prefix of ".b"** Avoid conflict with Howard Millenium record with same id.
 
