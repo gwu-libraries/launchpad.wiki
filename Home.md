@@ -1,6 +1,3 @@
-This following page summarizes features by milestone. It includes test cases which the team may use for regression testing.
-
-* [Release Summary with test examples](wiki/Release-Summary). Covers m9_002 through m13_001. Last updated 05/21/2013
 
 The following page documents OpenURL requirements.
 
