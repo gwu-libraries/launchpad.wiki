@@ -315,8 +315,6 @@ Feature: **Bug Fix: Handle diacritic characters in author fields as well as titl
 * Test Case (live): [12280154](http://findit.library.gwu.edu/item/12280154) returns "Des débuts qui comptent", a record with French diacritics in title and author fields.
 * Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154) returns "Des débuts qui comptent", a record with French diacritics in title and author fields.
 
-***
-
 Feature: **Bug Fix: Handle diacritic characters in ISBN values**.
 
 * Reference: [Issue 275](https://github.com/gwu-libraries/launchpad/commit/b1341715ee228adde16ff891a670325fddf3f750)
