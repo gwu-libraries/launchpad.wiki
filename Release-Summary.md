@@ -458,3 +458,28 @@ Reference: [Issue 210](https://github.com/gwu-libraries/launchpad/issues/210)
 * Test Case (gwfindit-test): [5688246](http://gwfindit-test.wrlc.org/item/5688246)
 
 GT's Dahlgren Medical holdings are displayed.
+
+Feature: **Long title More/Less toggle refinement**
+
+Reference: [Issue 178](https://github.com/gwu-libraries/launchpad/issues/178)
+* Test Case (live): [8578438](http://findit.library.gwu.edu/item/8578438)
+* Test Case (gwfindit-test): [8578438](http://gwfindit-test.wrlc.org/item/8578438)
+
+This is an adjustment on issue 76. In the test case above, the text should say Show or Hide.  The toggle will appear based on two values in local_settings.py -- on titles n1 characters or longer if there are at least n2 leftover characters. (Recommended n1=255 / n2=80)
+
+
+Feature: **Apply these rules for GW SPEC catalog record for finding aids**
+
+Reference: [Issue 166](https://github.com/gwu-libraries/launchpad/issues/166)
+* Test Case (live): [3053324](http://findit.library.gwu.edu/item/3053324)
+* Test Case (gwfindit-test): [3053324](http://gwfindit-test.wrlc.org/item/3053324)
+
+There should be a link 'View the Finding Aid' displayed under the call number 'MS2025'. The Status is Off-site, and there is no CLS Request or Interlibrary Loan link. In addition to the temporary location WRLC Center, the location text 'Gelman Special Collections' is displayed.
+
+Feature: **provide hide/show toggle for long lists of serial holdings**
+
+Reference: [Issue 134](https://github.com/gwu-libraries/launchpad/issues/134)
+* Test Case (live): [2262190](http://findit.library.gwu.edu/item/2262190)
+* Test Case (gwfindit-test): [2262190](http://gwfindit-test.wrlc.org/item/2262190)
+
+GW's location Gelman Periodicals and GT's location Off-Campus Shelving have long lists of holdings. A toggle Show / Hide displays after the first six or seven items.
