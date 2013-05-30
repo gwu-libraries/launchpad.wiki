@@ -39,3 +39,10 @@ Feature: **read-only clone url in README**
 * Test Case (live) [github] (https://github.com/gwu-libraries/launchpad)
 
 There is a read-only clone option available in github.
+
+Feature: **ensure license matches approved language**
+
+* Reference: [Issue 214](https://github.com/gwu-libraries/launchpad/issues/214)
+* Test Case (live) [github] (https://github.com/gwu-libraries/launchpad/blob/master/LICENSE.txt)
+
+The license says "Copyright (c) 2012, The George Washington University".
