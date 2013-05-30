@@ -101,3 +101,45 @@ Feature: **Fix the global name not defined error**
 
 The page with title 'Trends in the well-being of America's children and youth ...' displays.
 
+Feature: **Fix the unicode encoding error**
+
+* Reference: [Issue 206](https://github.com/gwu-libraries/launchpad/issues/206)
+* Test Case (live): [/isbn/1933890517](http://findit.library.gwu.edu/isbn/1933890517)
+* Test Case (gwfindit-test): [/isbn/1933890517](http://gwfindit-test.wrlc.org/isbn/1933890517)
+
+The page with title 'A guide to the project management  ...' displays. (It has a registered trademark symbol)
+
+Feature: **do not show online links found in in 856$x**
+Feature: **consider converting buttons to a button class**
+
+* Reference: [Issue 204](https://github.com/gwu-libraries/launchpad/issues/204)
+* Reference: [Issue 199](https://github.com/gwu-libraries/launchpad/issues/199)
+* Test Case (live): [11838484](http://findit.library.gwu.edu/item/11838484)
+* Test Case (gwfindit-test): [11838484](http://gwfindit-test.wrlc.org/item/11838484)
+
+The page with title 'Expanding the frontiers of visual analytics   ...' displays. It has an online button for GW and online link for GA. When you mouseover the button you can see the button URL in the tool tip.
+
+Feature: **isbns appear in rendered pages with trailing "%20"**
+
+* Reference: [Issue 203](https://github.com/gwu-libraries/launchpad/issues/203)
+* Test Case (live): [isbn/9781608053162](http://findit.library.gwu.edu/isbn/9781608053162)
+* Test Case (gwfindit-test): [isbn/9781608053162](http://gwfindit-test.wrlc.org/isbn/9781608053162)
+
+The page with title 'The Role of New Technologies...' displays. The ISBN's do not have %20. 
+
+Feature: **gw online resource link appears twice**
+
+* Reference: [Issue 197](https://github.com/gwu-libraries/launchpad/issues/197)
+
+No test required / non-issue.
+
+Feature: **oclc search in url doesn't work**
+
+* Reference: [Issue 174](https://github.com/gwu-libraries/launchpad/issues/174)
+* Test Case (live): [oclc/(OCoLC)10745101](http://findit.library.gwu.edu/oclc/(OCoLC)10745101)
+* Test Case (gwfindit-test): [oclc/(OCoLC)10745101](http://gwfindit-test.wrlc.org/oclc/(OCoLC)10745101)
+
+The page with title 'El Rodeo' displays.
+
+
+
