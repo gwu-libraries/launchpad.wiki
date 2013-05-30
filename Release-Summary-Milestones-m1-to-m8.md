@@ -30,6 +30,7 @@ Feature: **unicode error on isbns with openurl data**
 
 * Reference: [Issue 217](https://github.com/gwu-libraries/launchpad/issues/217)
 * Test Case (live) [isbn/2745303899] (http://findit.library.gwu.edu/isbn/2745303899?genre=bookitem&isbn=9782745303899&title=Jean-Jacques+Rousseau%2c+politique+et+nation&volume=&issue=&date=20010101&atitle=Politique+et+culture+dans+le+Discours+sur+les+sciences+et+les+arts+et+dans+la+Lettre+%C3%A0+d%27Alembert&spage=823&pages=823-829&sid=EBSCO:MLA+International+Bibliography&aulast=Kawa%C3%AF%2c+Kiyotaka')
+* Test Case (gwfindit-test) [isbn/2745303899] (http://gw-findit-test.wrlc.org/isbn/2745303899?genre=bookitem&isbn=9782745303899&title=Jean-Jacques+Rousseau%2c+politique+et+nation&volume=&issue=&date=20010101&atitle=Politique+et+culture+dans+le+Discours+sur+les+sciences+et+les+arts+et+dans+la+Lettre+%C3%A0+d%27Alembert&spage=823&pages=823-829&sid=EBSCO:MLA+International+Bibliography&aulast=Kawa%C3%AF%2c+Kiyotaka')
 
 The page for 'Jean-Jacques Rousseau, politique et nation' should display 
 
@@ -59,7 +60,7 @@ Feature: **text of online button for streaming audio, video**
 * Reference: [Issue 190](https://github.com/gwu-libraries/launchpad/issues/190)
 * Test Case (live) [8528955] (http://findit.library.gwu.edu/item/8528955) Listen Online
 * Test Case (live) [8583197] (http://findit.library.gwu.edu/item/8583197) Watch Online
-* Test Case (test) [8528955] (http://gwfindit-test.wrlc.org/item/8528955) Listen Online
-* Test Case (test) [8583197] (http://gwfindit-test.wrlc.org/item/8583197) Watch Online
+* Test Case (gwfindit-test) [8528955] (http://gwfindit-test.wrlc.org/item/8528955) Listen Online
+* Test Case (gwfindit-test) [8583197] (http://gwfindit-test.wrlc.org/item/8583197) Watch Online
 
 The text on the button says 'Listen Online' or 'Watch Online' as appropriate.
