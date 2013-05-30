@@ -73,4 +73,31 @@ Feature: **ISBN search**
 * Test Case (live): [isbn/0942063147](http://findit.library.gwu.edu/isbn/0942063147)
 * Test Case (gwfindit-test): [isbn/0942063147](http://gwfindit-test.wrlc.org/isbn/0942063147)
 
-The page with the GT title 'Museum store management' displays
+The page with the GT title 'Museum store management' displays.
+
+## Release m8_001
+
+Feature: **Handle bibs that are None**
+
+* Reference: [Issue 209](https://github.com/gwu-libraries/launchpad/issues/209)
+* Test Case (live): [596008](http://findit.library.gwu.edu/item/596008)
+* Test Case (gwfindit-test): [596008](http://gwfindit-test.wrlc.org/item/596008)
+
+The page with the title 'World communism; a handbook' displays.
+
+Feature: **Handle the case of multiple bibs when issuing a zoom query**
+
+* Reference: [Issue 208](https://github.com/gwu-libraries/launchpad/issues/208)
+* Test Case (live): [7347071](http://findit.library.gwu.edu/item/7347071)
+* Test Case (gwfindit-test): [7347071](http://gwfindit-test.wrlc.org/item/7347071)
+
+The page with GT title 'Review of the current status of empowerment zones ...' displays.
+
+Feature: **Fix the global name not defined error**
+
+* Reference: [Issue 207](https://github.com/gwu-libraries/launchpad/issues/207)
+* Test Case (live): [10173488](http://findit.library.gwu.edu/item/10173488)
+* Test Case (gwfindit-test): [10173488](http://gwfindit-test.wrlc.org/item/10173488)
+
+The page with title 'Trends in the well-being of America's children and youth ...' displays.
+
