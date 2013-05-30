@@ -57,9 +57,9 @@ There is one entry for LL in lp/lp/local_settings.py.template
 Feature: **text of online button for streaming audio, video**
 
 * Reference: [Issue 190](https://github.com/gwu-libraries/launchpad/issues/190)
-* Test Case (live) [8528955] (http://findit.library.gwu.edu/item/8528955)
-* Test Case (live) [8583197] (http://findit.library.gwu.edu/item/8583197)
-* Test Case (test) [8528955] (http://gwfindit-test.wrlc.org/item/8528955)
-* Test Case (test) [8583197] (http://gwfindit-test.wrlc.org/item/8583197)
+* Test Case (live) [8528955] (http://findit.library.gwu.edu/item/8528955) Listen Online
+* Test Case (live) [8583197] (http://findit.library.gwu.edu/item/8583197) Watch Online
+* Test Case (test) [8528955] (http://gwfindit-test.wrlc.org/item/8528955) Listen Online
+* Test Case (test) [8583197] (http://gwfindit-test.wrlc.org/item/8583197) Watch Online
 
 The text on the button says 'Listen Online' or 'Watch Online' as appropriate.
