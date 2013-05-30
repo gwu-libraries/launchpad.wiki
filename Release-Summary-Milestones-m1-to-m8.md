@@ -21,7 +21,14 @@
 Feature: **item/* requests fall back to 503 error on proxied remote host**
 
 * Reference: [Issue 224](https://github.com/gwu-libraries/launchpad/issues/224)
-* Test Case (live): [v](http://findit.library.gwu.edu/item/v)
-* Test Case (gwfindit-test): [v](http://gwfindit-test.wrlc.org/item/v)
+* Test Case (live): [testme](http://findit.library.gwu.edu/item/testme)
+* Test Case (gwfindit-test): [testme](http://gwfindit-test.wrlc.org/item/testme)
 
 The page with the item not found message should display.
+
+Feature: **unicode error on isbns with openurl data**
+
+* Reference: [Issue 217](https://github.com/gwu-libraries/launchpad/issues/217)
+* Test Case (live) [isbn/2745303899] (http://findit.library.gwu.edu/isbn/2745303899?genre=bookitem&isbn=9782745303899&title=Jean-Jacques+Rousseau%2c+politique+et+nation&volume=&issue=&date=20010101&atitle=Politique+et+culture+dans+le+Discours+sur+les+sciences+et+les+arts+et+dans+la+Lettre+%C3%A0+d%27Alembert&spage=823&pages=823-829&sid=EBSCO:MLA+International+Bibliography&aulast=Kawa%C3%AF%2c+Kiyotaka')
+
+The page for 'Jean-Jacques Rousseau, politique et nation' should display 
