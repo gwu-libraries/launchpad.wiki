@@ -64,3 +64,13 @@ Feature: **text of online button for streaming audio, video**
 * Test Case (gwfindit-test) [8583197] (http://gwfindit-test.wrlc.org/item/8583197) Watch Online
 
 The text on the button says 'Listen Online' or 'Watch Online' as appropriate.
+
+## Release m8_002
+
+Feature: **ISBN search**
+
+* Reference: [Issue 212](https://github.com/gwu-libraries/launchpad/issues/212)
+* Test Case (live): [isbn/0942063147](http://findit.library.gwu.edu/isbn/0942063147)
+* Test Case (gwfindit-test): [isbn/0942063147](http://gwfindit-test.wrlc.org/isbn/0942063147)
+
+The page with the GT title 'Museum store management' displays
