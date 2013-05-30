@@ -36,13 +36,20 @@ The page for 'Jean-Jacques Rousseau, politique et nation' should display
 Feature: **read-only clone url in README**
 
 * Reference: [Issue 215](https://github.com/gwu-libraries/launchpad/issues/215)
-* Test Case (live) [github] (https://github.com/gwu-libraries/launchpad)
+* Test Case (github) [github] (https://github.com/gwu-libraries/launchpad)
 
 There is a read-only clone option available in github.
 
 Feature: **ensure license matches approved language**
 
 * Reference: [Issue 214](https://github.com/gwu-libraries/launchpad/issues/214)
-* Test Case (live) [github] (https://github.com/gwu-libraries/launchpad/blob/master/LICENSE.txt)
+* Test Case (github) [github] (https://github.com/gwu-libraries/launchpad/blob/master/LICENSE.txt)
 
 The license says "Copyright (c) 2012, The George Washington University".
+
+Feature: **library code 'LL' in config**
+
+* Reference: [Issue 211](https://github.com/gwu-libraries/launchpad/issues/211)
+* Test Case (github) [github] (https://github.com/gwu-libraries/launchpad/commit/e7974c49bfef2a39811203df9cbad7e9f5dd9c87)
+
+There is one entry for LL in lp/lp/local_settings.py.template
