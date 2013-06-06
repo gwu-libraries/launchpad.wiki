@@ -242,6 +242,7 @@ Feature: **WRLC Center should have CLS link (unless perm loc is a restricted loc
 The page with title 'TESOL journal' displays. The AU copy at WRLC Center is status Off-site. There is a Request link.
 
 Feature: **If periodical holdings have no status, items display a CLS Request**
+
 Feature: **Handle periodical holdings with no items**
 
 * Reference: [Issue 170](https://github.com/gwu-libraries/launchpad/issues/170) Related 179, 170, 140, 137
@@ -252,3 +253,47 @@ Feature: **Handle periodical holdings with no items**
 
 On this page for 'Physics' the holding from UDC says Van Ness Periodicals. There is no call number, status, or CLS link. It should have a CLS link.
 
+Feature: **Display status as "Off site" for all items at location WRLC Center**
+
+* Reference: [Issue 137](https://github.com/gwu-libraries/launchpad/issues/179) Related 179, 170, 140, 137
+* Test Case (live): [2293458](http://findit.library.gwu.edu/item/2293458)
+* Test Case (gwfindit-test): [2293458](http://gwfindit-test.wrlc.org/item/2293458)
+
+On this page for 'Environmental chemistry' the holding from GW location WRLC Center says Off-site.
+
+Feature: **exclude AU's location containing 'Ereader' from CLS eligible items**
+
+* Reference: [Issue 175](https://github.com/gwu-libraries/launchpad/issues/175) 
+* Test Case (live): [7594399](http://findit.library.gwu.edu/item/7594399)
+* Test Case (gwfindit-test): [7594399](http://gwfindit-test.wrlc.org/item/7594399)
+
+On this page for 'The Hunger Games' the holdings from AU location Ereader do have a Request link.
+
+Feature: **change the addition of items to dataset list in try/except block**
+
+* Reference: [Issue 173](https://github.com/gwu-libraries/launchpad/issues/173)
+There are no examples in the issue on which to base a test.
+
+Feature: **search ArticlesPlus from the "item not found" page (not Surveyor)**
+
+* Reference: [Issue 171](https://github.com/gwu-libraries/launchpad/issues/171) 
+* Test Case (live): [item/0](http://findit.library.gwu.edu/item/0)
+* Test Case (gwfindit-test): [item/0](http://gwfindit-test.wrlc.org/item/0)
+
+The item not found page displays. Perform a search, it should direct you to ArticlesPlus.
+
+Feature: **if more than one result for an item, keep only the most recent item status**
+
+* Reference: [Issue 169](https://github.com/gwu-libraries/launchpad/issues/169) 
+* Test Case (live): [6290520](http://findit.library.gwu.edu/item/6290520)
+* Test Case (gwfindit-test): [6290520](http://gwfindit-test.wrlc.org/item/6290520)
+
+The page with the title 'Philosophers explore The Matrix' displays. The GW item status is Lost--Library Applied. There is not another item with the same call number at Gelman stacks having a different status.
+
+Feature: **Holdings with no data (HU) should be omitted**
+
+* Reference: [Issue 168](https://github.com/gwu-libraries/launchpad/issues/168) 
+* Test Case (live): [2240320](http://findit.library.gwu.edu/item/2240320)
+* Test Case (gwfindit-test): [2240320](http://gwfindit-test.wrlc.org/item/2240320)
+
+The page with the title 'JAMA : the journal of the American Medical Association' displays. The HU item list contains two entries.
