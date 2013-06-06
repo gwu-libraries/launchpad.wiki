@@ -245,8 +245,8 @@ Feature: **If periodical holdings have no status, items display a CLS Request**
 Feature: **Handle periodical holdings with no items**
 
 * Reference: [Issue 170](https://github.com/gwu-libraries/launchpad/issues/170) Related 179, 170, 140, 137
-
 * Reference: [Issue 140](https://github.com/gwu-libraries/launchpad/issues/140) Related 179, 170, 140, 137
+
 * Test Case (live): [405374](http://findit.library.gwu.edu/item/405374)
 * Test Case (gwfindit-test): [405374](http://gwfindit-test.wrlc.org/item/405374)
 
