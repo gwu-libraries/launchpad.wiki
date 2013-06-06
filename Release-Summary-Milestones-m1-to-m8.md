@@ -119,7 +119,7 @@ Feature: **consider converting buttons to a button class**
 
 The page with title 'Expanding the frontiers of visual analytics   ...' displays. It has an online button for GW and online link for GA. When you mouseover the button you can see the button URL in the tool tip.
 
-Feature: **isbns appear in rendered pages with trailing "%20"**
+Feature: **fix: ISBNs appear in rendered pages with trailing "%20"**
 
 * Reference: [Issue 203](https://github.com/gwu-libraries/launchpad/issues/203)
 * Test Case (live): [isbn/9781608053162](http://findit.library.gwu.edu/isbn/9781608053162)
@@ -127,13 +127,13 @@ Feature: **isbns appear in rendered pages with trailing "%20"**
 
 The page with title 'The Role of New Technologies...' displays. The ISBN's do not have %20. 
 
-Feature: **gw online resource link appears twice**
+Feature: **fix: GW online resource link appears twice**
 
 * Reference: [Issue 197](https://github.com/gwu-libraries/launchpad/issues/197)
 
 No test required / non-issue.
 
-Feature: **oclc search in url doesn't work**
+Feature: **fix: OCLC search in url doesn't work**
 
 * Reference: [Issue 174](https://github.com/gwu-libraries/launchpad/issues/174)
 * Test Case (live): [oclc/(OCoLC)10745101](http://findit.library.gwu.edu/oclc/(OCoLC)10745101)
@@ -141,5 +141,12 @@ Feature: **oclc search in url doesn't work**
 
 The page with title 'El Rodeo' displays.
 
+Feature: **We should sort items within holdings**
+ 
+* Reference: [Issue 136](https://github.com/gwu-libraries/launchpad/issues/136)
+* Test Case (live): [item/3838536](http://findit.library.gwu.edu/item/3838536)
+* Test Case (gwfindit-test): [item/3838536](http://gwfindit-test.wrlc.org/item/3838536)
+
+The page with title 'Freedom, power, and political morality' displays. Within a holding location, the Available items are listed first. We do not sort the schools by whether or not they have available items. So American Washington Law is listed before other libraries even though the item statuses are not indicated. (Note: The status is blank because we do not have items in Voyager for AU-WCL holdings, nor do we have access to the AU-WCL catalog.)
 
 
