@@ -233,3 +233,21 @@ Feature: **add the NOTE field to dictionary in try/except clause for z3950**
 * Reference: [Issue 184](https://github.com/gwu-libraries/launchpad/issues/184)
 There are no examples in the issue on which to base a test.
 
+Feature: **WRLC Center should have CLS link (unless perm loc is a restricted location)**
+
+* Reference: [Issue 179](https://github.com/gwu-libraries/launchpad/issues/179) Related 179, 170, 140, 137
+* Test Case (live): [3033416](http://findit.library.gwu.edu/item/3033416)
+* Test Case (gwfindit-test): [3033416](http://gwfindit-test.wrlc.org/item/3033416)
+
+The page with title 'TESOL journal' displays. The AU copy at WRLC Center is status Off-site. There is a Request link.
+
+Feature: **If periodical holdings have no status, items display a CLS Request**
+Feature: **Handle periodical holdings with no items**
+
+* Reference: [Issue 170](https://github.com/gwu-libraries/launchpad/issues/170) Related 179, 170, 140, 137
+* Reference: [Issue 140](https://github.com/gwu-libraries/launchpad/issues/140) Related 179, 170, 140, 137
+* Test Case (live): [405374](http://findit.library.gwu.edu/item/405374)
+* Test Case (gwfindit-test): [405374](http://gwfindit-test.wrlc.org/item/405374)
+
+On this page for 'Physics' the holding from UDC says Van Ness Periodicals. There is no call number, status, or CLS link. It should have a CLS link.
+
