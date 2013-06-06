@@ -149,4 +149,30 @@ Feature: **We should sort items within holdings**
 
 The page with title 'Freedom, power, and political morality' displays. Within a holding location, the Available items are listed first. We do not sort the schools by whether or not they have available items. So American Washington Law is listed before other libraries even though the item statuses are not indicated. (Note: The status is blank because we do not have items in Voyager for AU-WCL holdings, nor do we have access to the AU-WCL catalog.)
 
+## Release m7_002
 
+Feature: **fix SQL in related bibid lookup**
+
+* Reference: [Issue 200](https://github.com/gwu-libraries/launchpad/issues/200)
+There are no examples in the issue on which to base a test.
+
+Feature: **fix: email/text on some holdings**
+
+* Reference: [Issue 196](https://github.com/gwu-libraries/launchpad/issues/196)
+* Test Case (live): [item/2240327](http://findit.library.gwu.edu/item/2240327)
+* Test Case (gwfindit-test): [item/2240327)10745101](http://gwfindit-test.wrlc.org/item/2240327)
+
+The page with title 'On the Christian faith' displays; the email/text link on Gallaudet holding works.
+
+Feature: **fix: ISSN not in ILL form**
+
+* Reference: [Issue 195](https://github.com/gwu-libraries/launchpad/issues/195)
+* Test Case (live): [item/2707713](http://findit.library.gwu.edu/item/2707713)
+* Test Case (gwfindit-test): [item/2707713)10745101](http://gwfindit-test.wrlc.org/item/2707713)
+
+The page with title 'Pacific-Basin finance journal' displays with an ILL link at the bottom. Click through to the ILL form, the ISSN 0927-538X should be displayed.
+
+Feature: **consider dumping /bib+canonical crawl strategy**
+
+* Reference: [Issue 153](https://github.com/gwu-libraries/launchpad/issues/153)
+There are no examples in the issue on which to base a test.
