@@ -160,7 +160,7 @@ Feature: **fix: email/text on some holdings**
 
 * Reference: [Issue 196](https://github.com/gwu-libraries/launchpad/issues/196)
 * Test Case (live): [item/2240327](http://findit.library.gwu.edu/item/2240327)
-* Test Case (gwfindit-test): [item/2240327)10745101](http://gwfindit-test.wrlc.org/item/2240327)
+* Test Case (gwfindit-test): [item/2240327](http://gwfindit-test.wrlc.org/item/2240327)
 
 The page with title 'On the Christian faith' displays; the email/text link on Gallaudet holding works.
 
@@ -168,7 +168,7 @@ Feature: **fix: ISSN not in ILL form**
 
 * Reference: [Issue 195](https://github.com/gwu-libraries/launchpad/issues/195)
 * Test Case (live): [item/2707713](http://findit.library.gwu.edu/item/2707713)
-* Test Case (gwfindit-test): [item/2707713)10745101](http://gwfindit-test.wrlc.org/item/2707713)
+* Test Case (gwfindit-test): [item/2707713](http://gwfindit-test.wrlc.org/item/2707713)
 
 The page with title 'Pacific-Basin finance journal' displays with an ILL link at the bottom. Click through to the ILL form, the ISSN 0927-538X should be displayed.
 
@@ -176,3 +176,60 @@ Feature: **consider dumping /bib+canonical crawl strategy**
 
 * Reference: [Issue 153](https://github.com/gwu-libraries/launchpad/issues/153)
 There are no examples in the issue on which to base a test.
+
+## Release m7
+
+Feature: **fix: marc856list KeyError**
+
+* Reference: [Issue 194](https://github.com/gwu-libraries/launchpad/issues/194)
+* Test Case (live): [2514834](http://findit.library.gwu.edu/item/2514834)
+* Test Case (gwfindit-test): [2514834](http://gwfindit-test.wrlc.org/item/2514834)
+
+The page with title 'New directions for child development' displays. Although the GW title has not holding/item, it is displayed. 
+
+Features: **fix: DatabaseError not defined; 3am database shutdown errors**
+
+* Reference: [Issue 193](https://github.com/gwu-libraries/launchpad/issues/193)
+* Reference: [Issue 192](https://github.com/gwu-libraries/launchpad/issues/192)
+
+There are no examples in the issue on which to base a test.
+
+Feature: **don't display 852message notes**
+
+* Reference: [Issue 191](https://github.com/gwu-libraries/launchpad/issues/191)
+* Test Case (live): [3033416](http://findit.library.gwu.edu/item/3033416)
+* Test Case (gwfindit-test): [3033416](http://gwfindit-test.wrlc.org/item/3033416)
+
+The page with title 'TESOL journal' displays. There are messages re v6 and v7, but not the message 'SUBSCRIPTION CANCELLED FOR 2007' (that message is stored in 852 subfield x).
+
+Feature: **if one bib in result is 'suppressed in opac', still show others, if any**
+
+* Reference: [Issue 188](https://github.com/gwu-libraries/launchpad/issues/188)
+* Test Case (live): [3154812](http://findit.library.gwu.edu/item/3154812)
+* Test Case (gwfindit-test): [3154812](http://gwfindit-test.wrlc.org/item/3154812)
+
+The page with title 'Steichen : a biography' displays.
+
+Feature: **Filter out empty GM and GT records if z3950 connection is down**
+
+* Reference: [Issue 187](https://github.com/gwu-libraries/launchpad/issues/187)
+There are no examples in the issue on which to base a test.
+
+Feature: **fix: get related bibs should not include suppress_from_opac bibs**
+
+* Reference: [Issue 185](https://github.com/gwu-libraries/launchpad/issues/185)
+* Test Case (live): [11150253](http://findit.library.gwu.edu/item/11150253)
+* Test Case (gwfindit-test): [11150253](http://gwfindit-test.wrlc.org/item/11150253)
+
+The page 'We're sorry, but we cannot find anything for 11150253' displays.
+
+* Test Case (live): [2502026](http://findit.library.gwu.edu/item/2502026)
+* Test Case (gwfindit-test): [2502026](http://gwfindit-test.wrlc.org/item/2502026)
+
+The page with title 'Later works. Selected and with introductions by John Burnaby' displays.
+
+Feature: **add the NOTE field to dictionary in try/except clause for z3950**
+
+* Reference: [Issue 184](https://github.com/gwu-libraries/launchpad/issues/184)
+There are no examples in the issue on which to base a test.
+
