@@ -349,3 +349,14 @@ Feature: **add ISSN stored in bib_index 022Y field**
 * Reference: [Issue 143](https://github.com/gwu-libraries/launchpad/issues/143) 
 
 We later determined that 022Y should NOT be used to expand ISSN search, and decided to remove 022Y from local_settings ISSN list. (Issue 305, m12).
+
+Feature: **Handle periodical holdings with no items**
+Feature: **Display status as "Off site" for all items at location WRLC Center**
+* Reference: [Issue 140](https://github.com/gwu-libraries/launchpad/issues/140) 
+
+* Reference: [Issue 137](https://github.com/gwu-libraries/launchpad/issues/137) 
+* Test Case (live): [405374](http://findit.library.gwu.edu/item/405374)
+* Test Case (gwfindit-test): [405374](http://gwfindit-test.wrlc.org/item/405374)
+
+The page with the title 'Physics' displays. There is a GW Online holding, and a GW Gelman Periodicals holding with a note says all volumes located at WRLC Center. Status says Off-site.
+
