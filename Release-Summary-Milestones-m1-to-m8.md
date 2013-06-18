@@ -360,3 +360,18 @@ Feature: **Display status as "Off site" for all items at location WRLC Center**
 
 The page with the title 'Physics' displays. There is a GW Online holding, and a GW Gelman Periodicals holding with a note says all volumes located at WRLC Center. Status says Off-site.
 
+Feature: **accept ISBN copy/pasted which may include extra text**
+
+* Reference: [Issue 129](https://github.com/gwu-libraries/launchpad/issues/129) 
+* Test Case (live): [0978846095](http://findit.library.gwu.edu/isbn/0978846095 (cloth : alk.paper))
+* Test Case (gwfindit-test): [0978846095](http://gwfindit-test.wrlc.org/isbn/0978846095 (cloth : alk.paper))
+
+The page with the title 'Calder's portraits' displays. (item 884709)
+
+Feature: **Add labels for library_has and recent issues**
+
+* Reference: [Issue 116](https://github.com/gwu-libraries/launchpad/issues/116) 
+* Test Case (live): [2262184](http://findit.library.gwu.edu/item/2262184)
+* Test Case (gwfindit-test): [2262184](http://gwfindit-test.wrlc.org/item/2262184)
+
+The page with the title 'Asian survey' displays. We decided to eliminate the labels, but we show the library has information and notes for periodicals.
