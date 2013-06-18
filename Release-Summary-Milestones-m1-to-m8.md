@@ -304,3 +304,48 @@ Feature: **reconcile noitem / 404 templates**
 
 There is a no items found (404.html error) page. Example http://findit.library.gwu.edu/item/a
 Nothing else to test.
+
+Feature: **remove 880-xx prefix shown when there is a non-roman title**
+
+* Reference: [Issue 154](https://github.com/gwu-libraries/launchpad/issues/154) 
+* Test Case (live): [2647510](http://findit.library.gwu.edu/item/2647510)
+* Test Case (gwfindit-test): [2647510](http://gwfindit-test.wrlc.org/item/2647510)
+
+The page with the arabic title 'al-Ḥikmah al-khālidah' displays. There are no 8xx labels prefixing the arabic text.
+
+
+Feature: **tweaks for isbn noitem display**
+
+* Reference: [Issue 150](https://github.com/gwu-libraries/launchpad/issues/150) 
+* Test Case (live): [isbn/0914004506](http://findit.library.gwu.edu/isbn/0914004506)
+* Test Case (gwfindit-test): [isbn/0914004506](http://gwfindit-test.wrlc.org/isbn/0914004506)
+
+The page with the title 'Cognition & Environment' displays. There are no holdings, just brief titles information and an Interlibrary Loan link.
+
+Feature: **exclude AU's location containing 'Campus Use' from CLS eligible items**
+
+* Reference: [Issue 148](https://github.com/gwu-libraries/launchpad/issues/148) 
+* Test Case (live): [207002](http://findit.library.gwu.edu/item/207002)
+* Test Case (gwfindit-test): [207002](http://gwfindit-test.wrlc.org/item/207002)
+
+The page with the title 'Ambrosianischer Choral. Ambrosian chant' displays. There should not be a Consortium Loan Request.
+
+Feature: **Don't display items from GT with a location of INTERNET**
+
+* Reference: [Issue 147](https://github.com/gwu-libraries/launchpad/issues/147) 
+* Test Case (live): [2262190](http://findit.library.gwu.edu/item/2262190)
+* Test Case (gwfindit-test): [2262190](http://gwfindit-test.wrlc.org/item/2262190)
+
+The page with the title 'Communications of the ACM' displays. There should not a long list of holdings. There is a Georgetown holding, location GT with a link to the GT library.
+
+Feature: **move hardcoded API baseurl to settings**
+
+* Reference: [Issue 146](https://github.com/gwu-libraries/launchpad/issues/146) 
+
+Nothing to test
+
+Feature: **add ISSN stored in bib_index 022Y field**
+
+* Reference: [Issue 143](https://github.com/gwu-libraries/launchpad/issues/143) 
+
+We later determined that 022Y should NOT be used to expand ISSN search, and decided to remove 022Y from local_settings ISSN list. (Issue 305, m12).
