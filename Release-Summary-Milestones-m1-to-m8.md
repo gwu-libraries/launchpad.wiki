@@ -297,3 +297,10 @@ Feature: **Holdings with no data (HU) should be omitted**
 * Test Case (gwfindit-test): [2240320](http://gwfindit-test.wrlc.org/item/2240320)
 
 The page with the title 'JAMA : the journal of the American Medical Association' displays. The HU item list contains two entries.
+
+Feature: **reconcile noitem / 404 templates**
+
+* Reference: [Issue 155](https://github.com/gwu-libraries/launchpad/issues/155) 
+
+There is a no items found (404.html error) page. Example http://findit.library.gwu.edu/item/a
+Nothing else to test.
