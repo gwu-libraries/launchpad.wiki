@@ -375,3 +375,44 @@ Feature: **Add labels for library_has and recent issues**
 * Test Case (gwfindit-test): [2262184](http://gwfindit-test.wrlc.org/item/2262184)
 
 The page with the title 'Asian survey' displays. We decided to eliminate the labels, but we show the library has information and notes for periodicals.
+
+## Release m6_003
+
+Feature: **clean up citation generated from unavailable openurl values**
+
+* Reference: [Issue 183](https://github.com/gwu-libraries/launchpad/issues/183)
+
+No examples available for testing. This was superceded by openurl handling in later milestones anyway.
+
+Feature: **change "Available through ILL" text near ILL links**
+
+* Reference: [Issue 181](https://github.com/gwu-libraries/launchpad/issues/181) 
+* Test Case (live): [4158261](http://findit.library.gwu.edu/item/4158261)
+* Test Case (gwfindit-test): [4158261](http://gwfindit-test.wrlc.org/item/4158261)
+
+The page with the title 'Biennial exhibition' displays. The Interlibrary loan section on the bottom of the page reads 'Not available anywhere?' and there is a link with this text: 'Request a copy from another library'
+
+Feature: **fix: compensate for bad data: 'OCOLC' is the value**
+
+* Reference: [Issue 177](https://github.com/gwu-libraries/launchpad/issues/177) 
+* Test Case (live): [3688067](http://findit.library.gwu.edu/item/3688067)
+* Test Case (gwfindit-test): [3688067](http://gwfindit-test.wrlc.org/item/3688067)
+
+The page with the title 'Pontius Pilate' displays. All holdings have call numbers beginning with 'BS2520.P55 W76'. Bad data was cleaned up, so this is not a great test. To really test, we would have to create a catalog record that has the problem.
+
+Feature: **fix: CLS rules are not working now**
+
+* Reference: [Issue 176](https://github.com/gwu-libraries/launchpad/issues/176) 
+* Test Case (live): [6939030 ](http://findit.library.gwu.edu/item/6939030 )
+* Test Case (gwfindit-test): [6939030 ](http://gwfindit-test.wrlc.org/item/6939030 )
+
+The page with the title 'Harry Potter and the deathly hallows' displays. Any holding charged, renewed, lost, due, recalled should not have a Request link for Consortium Loan.
+
+Feature: **fix: remove two-char library prefix from GW temp location names**
+
+* Reference: [Issue 135](https://github.com/gwu-libraries/launchpad/issues/135) 
+* Test Case (live): [3181428 ](http://findit.library.gwu.edu/item/3181428 )
+* Test Case (gwfindit-test): [3181428 ](http://gwfindit-test.wrlc.org/item/3181428 )
+
+The page with the title 'The choice for Europe' displays. Holdings in GW Gelman Reserves do not have a prefix 'GW:'.
+
