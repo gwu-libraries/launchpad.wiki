@@ -434,3 +434,42 @@ Feature: **bad matches on ISSN = '1'**
 
 The page with the title 'Federal Register' displays. Only one holding has a Full text online button.
 Otherwise this is moot, as the data has been cleaned up.
+
+Feature: **710 marc tag showing in results**
+
+* Reference: [Issue 164](https://github.com/gwu-libraries/launchpad/issues/164) 
+
+_Code revision adjusted use of WorlCat API for added entry names. No examples given for testing._
+
+Feature: **check if AUTHORS list is string**
+
+* Reference: [Issue 163](https://github.com/gwu-libraries/launchpad/issues/163) 
+
+_Code revision added a conditional for verifying if AUTHORS[0] is a string. No examples given for testing._
+
+Feature: **check for index out of range errors**
+
+* Reference: [Issue 162](https://github.com/gwu-libraries/launchpad/issues/162) 
+
+_Code revision used conditionals to handle index out of range errors. No examples given for testing._
+
+Feature: **Don't display Consortium loan available link for GM and GT electronic records**
+
+* Reference: [Issue 161](https://github.com/gwu-libraries/launchpad/issues/161) 
+* Test Case (live): [2274727](http://findit.library.gwu.edu/item/2274727)
+* Test Case (gwfindit-test): [2274727](http://gwfindit-test.wrlc.org/item/2274727)
+
+The page with the title 'Federal Register' displays. The GT online holding does not have a Request link for Consortium Loan.
+
+Feature: **add 'LI' to library names**
+
+* Reference: [Issue 160](https://github.com/gwu-libraries/launchpad/issues/160) 
+
+_Code revision updated local settings. No examples given for testing._
+
+Feature: **Handle the case when A single voyager GM holding maps into multiple GM z3950 holdings**
+
+* Reference: [Issue 159](https://github.com/gwu-libraries/launchpad/issues/159) 
+_Code revision updated single voyager holdings is expanded to accomodate multiple z3950 holdings. No examples given for testing._
+
+
