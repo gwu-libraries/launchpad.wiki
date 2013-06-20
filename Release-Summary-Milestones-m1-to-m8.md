@@ -472,4 +472,22 @@ Feature: **Handle the case when A single voyager GM holding maps into multiple G
 * Reference: [Issue 159](https://github.com/gwu-libraries/launchpad/issues/159) 
 _Code revision updated single voyager holdings is expanded to accomodate multiple z3950 holdings. No examples given for testing._
 
+Feature: **Don't filter records with no items**
 
+* Reference: [Issue 158](https://github.com/gwu-libraries/launchpad/issues/158) 
+_Code revision records with no status, no call number, no link and no recent issues are displayed. No examples given for testing._
+
+Feature: **GM records are displayed with no status and call number**
+
+* Reference: [Issue 157](https://github.com/gwu-libraries/launchpad/issues/157) 
+_Code revision. No examples given for testing._
+
+Feature: **Resolve the UnboundLocalError: local variable 'ind1' referenced before assignment**
+
+* Reference: [Issue 156](https://github.com/gwu-libraries/launchpad/issues/156) 
+_Code revision. No examples given for testing._
+
+Feature: **Resolve unicode handling in urlencoding for ill link**
+
+* Reference: [Issue 151](https://github.com/gwu-libraries/launchpad/issues/151) 
+_Code revision. No examples given for testing. A unicode list of parameters is in the issue comments._
