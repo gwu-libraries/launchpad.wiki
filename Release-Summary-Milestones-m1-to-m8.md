@@ -395,10 +395,10 @@ The page with the title 'Biennial exhibition' displays. The Interlibrary loan se
 Feature: **fix: compensate for bad data: 'OCOLC' is the value**
 
 * Reference: [Issue 177](https://github.com/gwu-libraries/launchpad/issues/177) 
-* Test Case (live): [3688067](http://findit.library.gwu.edu/item/3688067)
-* Test Case (gwfindit-test): [3688067](http://gwfindit-test.wrlc.org/item/3688067)
+* Test Case (live): [3899803](http://findit.library.gwu.edu/item/3899803)
+* Test Case (gwfindit-test): [3899803](http://gwfindit-test.wrlc.org/item/3899803)
 
-The page with the title 'Pontius Pilate' displays. All holdings have call numbers beginning with 'BS2520.P55 W76'. Bad data was cleaned up, so this is not a great test. To really test, we would have to create a catalog record that has the problem.
+There are almost 400 bad data records but only the page with the title 'The faculty in higher education ' displays. The only holding is from UDC Van Ness stacks. (If you click through to Aladin and view the MARC record, there is an 035 tag with the value '(OCoLC)') 
 
 Feature: **fix: CLS rules are not working now**
 
@@ -416,3 +416,21 @@ Feature: **fix: remove two-char library prefix from GW temp location names**
 
 The page with the title 'The choice for Europe' displays. Holdings in GW Gelman Reserves do not have a prefix 'GW:'.
 
+## Release m6_002
+
+Feature: **empty full text links**
+
+* Reference: [Issue 167](https://github.com/gwu-libraries/launchpad/issues/167) 
+* Test Case (live): [2246483](http://findit.library.gwu.edu/item/2246483)
+* Test Case (gwfindit-test): [2246483](http://gwfindit-test.wrlc.org/item/2246483)
+
+The page with the title 'Encyclopedia of associations.' displays. Only one holding has a Full text online button.
+
+Feature: **bad matches on ISSN = '1'**
+
+* Reference: [Issue 165](https://github.com/gwu-libraries/launchpad/issues/165) 
+* Test Case (live): [2274727](http://findit.library.gwu.edu/item/2274727)
+* Test Case (gwfindit-test): [2274727](http://gwfindit-test.wrlc.org/item/2274727)
+
+The page with the title 'Federal Register' displays. Only one holding has a Full text online button.
+Otherwise this is moot, as the data has been cleaned up.
