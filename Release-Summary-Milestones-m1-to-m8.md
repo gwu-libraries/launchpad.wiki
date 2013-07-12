@@ -509,7 +509,41 @@ Feature: **collect and pass openurl data through**
 * Reference: [Issue 141](https://github.com/gwu-libraries/launchpad/issues/141)
 _No examples to test._
 
-* Test Case (live): [2246483](http://findit.library.gwu.edu/item/2246483)
-* Test Case (gwfindit-test): [2246483](http://gwfindit-test.wrlc.org/item/2246483)
+Feature: **360 link / findit url is hard-coded in item template**
 
-The page with the title 'Encyclopedia of associations.' displays. Only one holding has a Full text online button.
+* Reference: [Issue 138](https://github.com/gwu-libraries/launchpad/issues/138)
+_No examples to test. hard-coded URL path removed_
+
+Feature: **Don't show staff note from subfield x**
+
+* Reference: [Issue 132](https://github.com/gwu-libraries/launchpad/issues/132)
+* Test Case (live): [2523102](http://findit.library.gwu.edu/item/2523102)
+* Test Case (gwfindit-test): [2523102](http://gwfindit-test.wrlc.org/item/2523102)
+
+The page with the title 'The Radio and electronic engineer.' displays. For GW Gelman Periodicals it will say 'v.47 (1977)-v.54 (1984)' but the subfield x note, 'OK' is not shown.
+
+Feature: **differentiate display of library name from holdings**
+
+* Reference: [Issue 130](https://github.com/gwu-libraries/launchpad/issues/130)
+* Test Case (live): [8874709](http://findit.library.gwu.edu/item/8874709)
+* Test Case (gwfindit-test): [8874709](http://gwfindit-test.wrlc.org/item/8874709)
+
+The page with the title 'Calder's portraits : a new language.' displays. The font on the institution is bold compared to the font for the location in each institution.
+
+Feature: **update robots.txt to exclude resolver paths**
+
+* Reference: [Issue 125](https://github.com/gwu-libraries/launchpad/issues/125)
+_No examples to test. sitemaps_dir added to local_settings template_
+
+Feature: **check for missing/broken image**
+
+* Reference: [Issue 124](https://github.com/gwu-libraries/launchpad/issues/124)
+_No examples to test. may have been a browser caching issue. closed as won't fix_
+
+Feature: **add ILL links**
+
+* Reference: [Issue 123](https://github.com/gwu-libraries/launchpad/issues/123)
+* Test Case (live): [2260377](http://findit.library.gwu.edu/item/2260377)
+* Test Case (gwfindit-test): [2260377](http://gwfindit-test.wrlc.org/item/2260377)
+
+The page with the title 'Annales Islandici posteriorum saeculorum..' displays. The title is a serial, and an ILL request link will be at the bottom of the page. An ILL request link should be displayed when all copies of a monograph are checked out. To test, you have to find a book that has all copies checked out.
