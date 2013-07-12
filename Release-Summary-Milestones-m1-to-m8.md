@@ -491,3 +491,25 @@ Feature: **Resolve unicode handling in urlencoding for ill link**
 
 * Reference: [Issue 151](https://github.com/gwu-libraries/launchpad/issues/151) 
 _Code revision. No examples given for testing. A unicode list of parameters is in the issue comments._
+
+## Release m6_000 (or simply m6)
+
+Feature: **move hardcoded illiad link url to settings**
+
+* Reference: [Issue 152](https://github.com/gwu-libraries/launchpad/issues/152) 
+Nothing to test, but the Illiad URL should be in ui.voyager.get_illiad_link
+
+Feature: **list/dict index error**
+
+* Reference: [Issue 149](https://github.com/gwu-libraries/launchpad/issues/149) 
+Nothing to test, this was a temporary configuration error.
+
+Feature: **collect and pass openurl data through**
+
+* Reference: [Issue 141](https://github.com/gwu-libraries/launchpad/issues/141)
+_No examples to test._
+
+* Test Case (live): [2246483](http://findit.library.gwu.edu/item/2246483)
+* Test Case (gwfindit-test): [2246483](http://gwfindit-test.wrlc.org/item/2246483)
+
+The page with the title 'Encyclopedia of associations.' displays. Only one holding has a Full text online button.
