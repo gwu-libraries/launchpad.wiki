@@ -31,7 +31,7 @@ Feature: **write up release / testing notes for m14**
 Reference: [Issue 346](https://github.com/gwu-libraries/launchpad/issues/346)
 _Nothing to test_. Ticket resolved by the file you are reading now.
 
-Feature: **write up release / testing notes for m14** 
+Feature: **code cleanup** 
 
 Reference: [Issue 343](https://github.com/gwu-libraries/launchpad/issues/343)
 _Nothing to test_. Multiple code changes including new z3950 class, key name changes for z3950 server setting, etc.
