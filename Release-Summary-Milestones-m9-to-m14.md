@@ -21,6 +21,24 @@ Feature: **Launchpad displays non-Roman character sets**.
 * **09_002** = 226 . 242 . 245 . 246 
 * **09_001** = 134 . 166 . 178 . 210 . 216 . 218 . 221 . 223 . 231 . 235
 
+## Release: m14_001 
+Release Date: August 6, 2013
+
+Summary: Behind the scenes code cleanup. Revisions include match on LCCN, alternate ISBN, other minor cosmetic changes.
+
+Feature: **write up release / testing notes for m14** 
+
+Reference: [Issue 346](https://github.com/gwu-libraries/launchpad/issues/346)
+Nothing to test. Ticket resolved by the file you are reading now.
+
+Feature: **Change link text to WRLC Catalog**
+
+* Reference: [Issue 344](https://github.com/gwu-libraries/launchpad/issues/344)
+* Test Case (live): [11880965](http://findit.library.gwu.edu/item/11880965)
+* Test Case (gwfindit-test): [11880965](http://gwfindit-test.wrlc.org/item/11880965)
+
+After the change is applied, the wording 'View detailed description of this title in the Aladin Catalog' will change to 'View detailed description of this title in the WRLC Catalog'
+
 ## Release: m13_001 
 Release Date: May 21, 2013
 
