@@ -29,7 +29,12 @@ Summary: Behind the scenes code cleanup. Revisions include match on LCCN, altern
 Feature: **write up release / testing notes for m14** 
 
 Reference: [Issue 346](https://github.com/gwu-libraries/launchpad/issues/346)
-Nothing to test. Ticket resolved by the file you are reading now.
+_Nothing to test_. Ticket resolved by the file you are reading now.
+
+Feature: **write up release / testing notes for m14** 
+
+Reference: [Issue 343](https://github.com/gwu-libraries/launchpad/issues/343)
+_Nothing to test_. Multiple code changes including new z3950 class, key name changes for z3950 server setting, etc.
 
 Feature: **Change link text to WRLC Catalog**
 
@@ -38,6 +43,11 @@ Feature: **Change link text to WRLC Catalog**
 * Test Case (gwfindit-test): [11880965](http://gwfindit-test.wrlc.org/item/11880965)
 
 After the change is applied, the wording 'View detailed description of this title in the Aladin Catalog' will change to 'View detailed description of this title in the WRLC Catalog'
+
+* Test Case (live):  [OpenURL Request](http://findit.library.gwu.edu/item/4020662?url_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.atitle=Computer%20simulations%20of%20water%20flux%20and%20salt%20permeability%20of%20the%20reverse%20osmosis%20FT-30%20aromatic%20polyamide%20membrane&rft.aufirst=Yun&rft.aulast=Luo&rft.date=2011&rft.epage=9&rft.genre=article&rft.issn=0376-7388&rft.issue=1-2&rft.jtitle=JOURNAL%20OF%20MEMBRANE%20SCIENCE&rft.pages=1-9&rft.spage=1&rft.stitle=J%20MEMBRANE%20SCI&rft.volume=384&rfr_id=info:sid/www.isinet.com:WoK:WOS&rft.au=Harder,%20Edward&rft.au=Faibish,%20Ron%20S.&rft.au=Roux,%20Benoit&rft_id=info:doi/10.1016/j.memsci.2011.08.057) 
+* Test Case (test):  [OpenURL Request](http://gwfindit-test.wrlc.org/item/4020662?url_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.atitle=Computer%20simulations%20of%20water%20flux%20and%20salt%20permeability%20of%20the%20reverse%20osmosis%20FT-30%20aromatic%20polyamide%20membrane&rft.aufirst=Yun&rft.aulast=Luo&rft.date=2011&rft.epage=9&rft.genre=article&rft.issn=0376-7388&rft.issue=1-2&rft.jtitle=JOURNAL%20OF%20MEMBRANE%20SCIENCE&rft.pages=1-9&rft.spage=1&rft.stitle=J%20MEMBRANE%20SCI&rft.volume=384&rfr_id=info:sid/www.isinet.com:WoK:WOS&rft.au=Harder,%20Edward&rft.au=Faibish,%20Ron%20S.&rft.au=Roux,%20Benoit&rft_id=info:doi/10.1016/j.memsci.2011.08.057)
+
+The title 'Journal of membrane science [electronic resource]' will display. Click the ILL request link at the bottom of the page, 'Request a copy from another Library'. Login if necessary. The ILL form will appear. Near the end of the request form, a field will contain a slightly shorter string, 'www.isinet.com:WoK:WOS:GWLP', instead of 'www.isinet.com:WoK:WOS:GWLaunchpad'.
 
 ## Release: m13_001 
 Release Date: May 21, 2013
