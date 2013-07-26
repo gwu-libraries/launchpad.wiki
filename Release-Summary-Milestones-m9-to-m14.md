@@ -57,6 +57,13 @@ Feature: **shorten ILLiad/OCLC source ID field**
 
 The title 'Journal of membrane science [electronic resource]' will display. Click the ILL request link at the bottom of the page, 'Request a copy from another Library'. Login if necessary. The ILL form will appear. Near the end of the request form, a field will contain a slightly shorter string for isinet ending, '...WOS:GWLP', instead of '...WOS:GWLaunchpad'.
 
+Feature: **CLS should be false when "Law Library" is contained in holding location**
+
+* Reference: [Issue 328](https://github.com/gwu-libraries/launchpad/issues/328)
+* Test Case (live):  [5720976](http://findit.library.gwu.edu/item/5720976) 
+* Test Case (test):  [5720976](http://gwfindit-test.wrlc.org/item/5720976)
+
+The title 'The law as it could be' will display. The holding at George Mason, Law Library - 3rd Floor should not have a Consortium Loan Request link.
 
 ## Release: m13_001 
 Release Date: May 21, 2013
