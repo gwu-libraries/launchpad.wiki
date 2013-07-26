@@ -39,7 +39,7 @@ _Nothing to test_. Multiple code changes including new z3950 class, key name cha
 Feature: **update Readme instructions for new GW VMs, Python 2.7**
 
 * Reference: [Issue 339](https://github.com/gwu-libraries/launchpad/issues/339)
-The Readme file should now refer to ENV/lib/python**2.7**
+The Readme file should now refer to ENV/lib/python **2.7**
 
 Feature: **Change link text to WRLC Catalog**
 
