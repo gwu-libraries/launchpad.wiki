@@ -1,4 +1,4 @@
-> This page status is: **Complete**. It covers m9 through m13.
+> This page status is: **Complete**. It covers m9 through m14.
 
 ## Release: All
 Feature: **Launchpad displays non-Roman character sets**. 
@@ -9,6 +9,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
 ### m#	Issues
+* **14_001** = 346 . 344 . 343 . 340 . 339 . 338 . 329 . 328 . 327 . 286 . 248
 * **13_001** = 273 . 279 . 302 . 316 . 320 . 321 . 322 . 323 . 324 
 * **12_001** = 230 . 264 . 291 . 296 . 297 . 298 . 299 . 301 . 305 . 308 . 314 . 317
 * **11_002** = 238 . 265 . 277 . 292 . 294
