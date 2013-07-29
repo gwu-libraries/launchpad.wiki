@@ -4,8 +4,9 @@ Visit the auto-generated index on the [Pages] (https://github.com/gwu-libraries/
 
 Histogram - most recent first
 
-[m9-13](https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestones-m9-to-m13)
+[m9-14](https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestones-m9-to-m14)
 
+* **14_001** = 346 . 344 . 343 . 340 . 339 . 338 . 329 . 328 . 327 . 286 . 248
 * **13_001** = 273 . 279 . 302 . 316 . 320 . 321 . 322 . 323 . 324 
 * **12_001** = 230 . 264 . 291 . 296 . 297 . 298 . 299 . 301 . 305 . 308 . 314 . 317
 * **11_002** = 238 . 265 . 277 . 292 . 294
