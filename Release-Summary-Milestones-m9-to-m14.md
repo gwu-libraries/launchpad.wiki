@@ -70,20 +70,19 @@ Feature: **CLS should be false when "Law Library" is contained in holding locati
 
 The title 'The law as it could be' will display. The holding at George Mason, Law Library - 3rd Floor should not have a Consortium Loan Request link.
 
-Feature: **Change link text to WRLC Catalog**
-
-* Reference: [Issue 344](https://github.com/gwu-libraries/launchpad/issues/344)
-* Test Case (live): [11880965](http://findit.library.gwu.edu/item/11880965)
-* Test Case (gwfindit-test): [11880965](http://gwfindit-test.wrlc.org/item/11880965)
-
-After the change is applied, the wording 'View detailed description of this title in the Aladin Catalog' will change to 'View detailed description of this title in the WRLC Catalog'
-
 Feature: **consider adding 020Z to local_settings ISBN lookup index list** 
 * Reference: [Issue 327](https://github.com/gwu-libraries/launchpad/issues/327) 
 * Test Case (live): [5906202](http://findit.library.gwu.edu/item/5906202) 
 * Test Case (gwfindit-test): [5906202](http://gwfindit-test.wrlc.org/item/5906202) 
 
 The page with the title 'The Mexico City reader' will be displayed. In addition to print copies at GW, AU, GM, and GT, a WRLC Shared Electronic Book should be included in the holdings.
+
+Feature: **replace availability status 'Discharged' with 'Recently Returned'**
+
+* Reference: [Issue 286](https://github.com/gwu-libraries/launchpad/issues/286)
+The issue contains an SQL query that can be run to identify some Discharged items. The following bibids were Discharged as of July 29, 2013. They might be in a new status by the time this ticket is being tested. 
+After the change is applied, the wording 'Recently Returned' will be displayed.
+12228983, 12214603, 12030799, 12732812, 12895142, 12905305, 12907606, 12920152, 12227824
 
 ## Release: m13_001 
 Release Date: May 21, 2013
