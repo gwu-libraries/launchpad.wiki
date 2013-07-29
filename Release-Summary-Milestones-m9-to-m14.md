@@ -261,6 +261,8 @@ Feature: **Append ":GWLaunchPad" to source id for ILL**
 
 Click the ILL link; authenticate with Aladin. The ILL form field labelled "Where did you find this item cited?" should contain "EBSCO:Academic Search Complete:GWLaunchpad", not just "GWLaunchpad". Two other examples are on the comments for the ticket.
 
+This issue superceded by #340. Instead of GWLaunchpad expect shorter form, GWLP.
+
 Feature: **Consider both 0.1 and 1.0 identifiers in query string related to ILL link**
 
 * Reference: [Issue 308](https://github.com/gwu-libraries/launchpad/issues/308). 
@@ -300,6 +302,7 @@ Feature: **Change the ILLIAD sid to say GWLaunchpad**
 * Test Case (gwfindit-test): [[12222222](http://gwfindit-test.wrlc.org/item/12222222)]
 Retrieve the title; click the link 'Request a copy from another library"; logon to MyAladin if not already logged on; notice the following value should be contained in the URL string "sid=GWLaunchpad" instead of "GWfindit"
 
+This issue superceded by #340. Instead of GWLaunchpad expect shorter form, GWLP.
 
 ## Release: m11_001
 Release Date: 01/23/2013 
