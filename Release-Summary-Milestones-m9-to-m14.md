@@ -62,6 +62,20 @@ Feature: **static file jExpand.js missing**
 * Reference: [Issue 338](https://github.com/gwu-libraries/launchpad/issues/338)
 Google analytics indicated the file was missing. It appears to be in the correct directory. _Nothing to test._
 
+Feature: **Fix GT/HU bib-holding error and electronic record link**
+
+* Reference: [Issue 329](https://github.com/gwu-libraries/launchpad/issues/329)
+* Test Case (live): [10252886](http://findit.library.gwu.edu/item/10252886)
+* Test Case (gwfindit-test): [10252886](http://gwfindit-test.wrlc.org/item/10252886)
+
+The page with the title 'Their eyes were watching God' will display. There should not be a holding at Georgetown.
+
+* Test Case2 (live): [2345905](http://findit.library.gwu.edu/item/2345905)
+* Test Case2 (gwfindit-test): [2345905](http://gwfindit-test.wrlc.org/item/2345905)
+
+The page with the title 'Hatchet' will display. There should only be one holding at Georgetown.
+The link on the holding goes the [GT Journal finder](http://xr8el9yb8v.search.serialssolutions.com/?V=1.0&L=XR8EL9YB8V&S=JCs&C=HATC&T=marc).
+
 Feature: **CLS should be false when "Law Library" is contained in holding location**
 
 * Reference: [Issue 328](https://github.com/gwu-libraries/launchpad/issues/328)
