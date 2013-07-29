@@ -36,11 +36,6 @@ Feature: **code cleanup**
 Reference: [Issue 343](https://github.com/gwu-libraries/launchpad/issues/343)
 _Nothing to test_. Multiple code changes including new z3950 class, key name changes for z3950 server setting, etc.
 
-Feature: **update Readme instructions for new GW VMs, Python 2.7**
-
-* Reference: [Issue 339](https://github.com/gwu-libraries/launchpad/issues/339)
-The Readme file should now refer to ENV/lib/python **2.7**
-
 Feature: **Change link text to WRLC Catalog**
 
 * Reference: [Issue 344](https://github.com/gwu-libraries/launchpad/issues/344)
@@ -56,6 +51,16 @@ Feature: **shorten ILLiad/OCLC source ID field**
 * Test Case (test):  [OpenURL Request](http://gwfindit-test.wrlc.org/item/4020662?url_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.atitle=Computer%20simulations%20of%20water%20flux%20and%20salt%20permeability%20of%20the%20reverse%20osmosis%20FT-30%20aromatic%20polyamide%20membrane&rft.aufirst=Yun&rft.aulast=Luo&rft.date=2011&rft.epage=9&rft.genre=article&rft.issn=0376-7388&rft.issue=1-2&rft.jtitle=JOURNAL%20OF%20MEMBRANE%20SCIENCE&rft.pages=1-9&rft.spage=1&rft.stitle=J%20MEMBRANE%20SCI&rft.volume=384&rfr_id=info:sid/www.isinet.com:WoK:WOS&rft.au=Harder,%20Edward&rft.au=Faibish,%20Ron%20S.&rft.au=Roux,%20Benoit&rft_id=info:doi/10.1016/j.memsci.2011.08.057)
 
 The title 'Journal of membrane science [electronic resource]' will display. Click the ILL request link at the bottom of the page, 'Request a copy from another Library'. Login if necessary. The ILL form will appear. Near the end of the request form, a field will contain a slightly shorter string for isinet ending, '...WOS:GWLP', instead of '...WOS:GWLaunchpad'.
+
+Feature: **update Readme instructions for new GW VMs, Python 2.7**
+
+* Reference: [Issue 339](https://github.com/gwu-libraries/launchpad/issues/339)
+The Readme file should now refer to ENV/lib/python **2.7**
+
+Feature: **static file jExpand.js missing**
+
+* Reference: [Issue 338](https://github.com/gwu-libraries/launchpad/issues/338)
+Google analytics indicated the file was missing. It appears to be in the correct directory. _Nothing to test._
 
 Feature: **CLS should be false when "Law Library" is contained in holding location**
 
