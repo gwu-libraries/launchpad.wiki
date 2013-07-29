@@ -85,6 +85,15 @@ The following bibids were Discharged as of July 29, 2013. _They might be in a ne
 
 The issue contains an SQL query that can be run to identify some Discharged items.
 
+Feature: **use the LCCN to find related bibs**
+
+* Reference: [Issue 248](https://github.com/gwu-libraries/launchpad/issues/248)
+* Test Case (live): [823422](http://findit.library.gwu.edu/item/823422 )
+* Test Case (gwfindit-test): [823422](http://gwfindit-test.wrlc.org/item/823422 )
+
+Example of two bibids, same title, with a common LCCN value of 47005000: 823422 and 4407272
+The page with the title 'The love of the Sacred Heart.' should display. There should be a holding from Catholic (mouseover the Request, it should show bibid=823422 on the status bar); the other holding will be from Georgetown (mouseover the Request, it should show bibid=4407272 on the status bar).
+
 ## Release: m13_001 
 Release Date: May 21, 2013
 
