@@ -95,7 +95,7 @@ Feature: **replace availability status 'Discharged' with 'Recently Returned'**
 
 * Reference: [Issue 286](https://github.com/gwu-libraries/launchpad/issues/286)
 The following bibids were Discharged as of July 29, 2013. _They might be in a new status by the time this ticket is being tested_. After the change is applied, the wording 'Recently Returned' will be displayed.
-12026415, 12018656, 12881682, 12886766, 12886774,12894358.
+12026415, 12018656, 12881682, 12886766.
 
 The issue contains an SQL query that can be run to identify some Discharged items.
 
