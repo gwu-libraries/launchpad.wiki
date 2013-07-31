@@ -47,7 +47,7 @@ After the change is applied, the wording 'View detailed description of this titl
 Feature: **shorten ILLiad/OCLC source ID field**
 
 * Reference: [Issue 340](https://github.com/gwu-libraries/launchpad/issues/340)
-* Test Case (live):  [OpenURL Request](http://findit.library.gwu.edu/item/3284365?genre=article&issn=01644297&title=Arizona+State+Law+Journal&volume=1974&issue=&date=19740101&atitle=Closing+the+gap%3a+protection+for+mobile+home+owners.&spage=101&pages=101-127&sid=EBSCO:Index+to+Legal+Periodicals+Retrospective%3a+1908-1981+(H.W.+Wilson)&aulast=#) 
+* Test Case (live):  [OpenURL Request](http://findit.library.gwu.edu/item/3284365?genre=article&issn=01644297&title=Arizona+State+Law+Journal&volume=1974&issue=&date=19740101&atitle=Closing+the+gap%3a+protection+for+mobile+home+owners.&spage=101&pages=101-127&sid=EBSCO:Index+to+Legal+Periodicals+Retrospective%3a+1908-1981+&#40;H.W.+Wilson&#41;&aulast=#) 
 * Test Case (test):  [OpenURL Request](http://gwfindit-test.wrlc.org/item/3284365?genre=article&issn=01644297&title=Arizona+State+Law+Journal&volume=1974&issue=&date=19740101&atitle=Closing+the+gap%3a+protection+for+mobile+home+owners.&spage=101&pages=101-127&sid=EBSCO:Index+to+Legal+Periodicals+Retrospective%3a+1908-1981+(H.W.+Wilson)&aulast=#)
 
 The title 'Arizona State law journal' will display. Click the ILL request link at the bottom of the page, 'Request a copy from another Library'. Login if necessary. The ILL form will appear. Near the end of the request form, a field will contain a shorter string for EBSCO, instead of 'EBSCO:Index to Legal Periodicals Retrospective: 1908-1981 (H.W. Wilson):GWLaunchpad'.
