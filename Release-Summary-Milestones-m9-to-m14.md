@@ -9,7 +9,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
 ### m#	Issues
-* **14_001** = 346 . 344 . 343 . 340 . 339 . 338 . 329 . 328 . 327 . 286 . 248
+* **14_001** = 346 . 344 . 343 . 340 . 339 . 338 . 337 . 329 . 328 . 327 . 286 . 248
 * **13_001** = 273 . 279 . 302 . 316 . 320 . 321 . 322 . 323 . 324 
 * **12_001** = 230 . 264 . 291 . 296 . 297 . 298 . 299 . 301 . 305 . 308 . 314 . 317
 * **11_002** = 238 . 265 . 277 . 292 . 294
@@ -24,7 +24,15 @@ Feature: **Launchpad displays non-Roman character sets**.
 ## Release: m14_001 
 Release Date: August 6, 2013
 
-Summary: Behind the scenes code cleanup. Revisions include match on LCCN, alternate ISBN, other minor cosmetic changes.
+Summary: Behind the scenes code cleanup. Revisions include match on LCCN and match alternate ISBN. This brings Launchpad merge criteria in line with Summon. Code revised to handle new name of WRLC Shared Collection Facility. Other minor cosmetic changes.
+
+Feature: **Update code re WRLC Center**
+
+* Reference: [Issue 337](https://github.com/gwu-libraries/launchpad/issues/337)
+* Test Case (live): [2344942](http://findit.library.gwu.edu/item/2344942)
+* Test Case (gwfindit-test): [2344942](http://gwfindit-test.wrlc.org/item/2344942)
+
+The title 'Process, architecture.' will display. The status of the items should say 'Off site' instead of 'Checked out', and there should be a Request link in the Consortium Loan column. Other bibids to check 2275455, 2275395 (this one has an item in permanent location WRLC).
 
 Feature: **write up release / testing notes for m14** 
 
