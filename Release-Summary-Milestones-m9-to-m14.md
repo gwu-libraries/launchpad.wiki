@@ -95,7 +95,9 @@ The title 'The law as it could be' will display. The holding at George Mason, La
 Feature: **CLS should be false when item is in permanent location Gelman Media Lab**
 
 * Reference: [Issue 348](https://github.com/gwu-libraries/launchpad/issues/348)
-_No test items available yet._
+
+_As of 8/6 no items have actually been associated with the Media Lab location yet._
+
 The title '_to be determined_' will display. The holding at Gelman Media Lab should not have a Consortium Loan Request link.
 
 Feature: **consider adding 020Z to local_settings ISBN lookup index list** 
