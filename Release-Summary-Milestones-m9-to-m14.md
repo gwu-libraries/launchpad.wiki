@@ -9,7 +9,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
 ### m#	Issues
-* **14_001** = 346 . 344 . 343 . 340 . 339 . 338 . 337 . 329 . 328 . 327 . 286 . 248
+* **14_001** = 348 . 347 . 346 . 344 . 343 . 340 . 339 . 338 . 329 . 328 . 327 . 286 . 248
 * **13_001** = 273 . 279 . 302 . 316 . 320 . 321 . 322 . 323 . 324 
 * **12_001** = 230 . 264 . 291 . 296 . 297 . 298 . 299 . 301 . 305 . 308 . 314 . 317
 * **11_002** = 238 . 265 . 277 . 292 . 294
@@ -54,7 +54,7 @@ After the change is applied, the wording 'View detailed description of this titl
 
 Feature: **shorten ILLiad/OCLC source ID field**
 
-* Reference: [Issue 340](https://github.com/gwu-libraries/launchpad/issues/340)
+* Reference: [Issue 340](https://github.com/gwu-libraries/launchpad/issues/340) and 347
 * Test Case (live):  [OpenURL Request](http://findit.library.gwu.edu/item/3284365?genre=article&issn=01644297&title=Arizona+State+Law+Journal&volume=1974&issue=&date=19740101&atitle=Closing+the+gap%3a+protection+for+mobile+home+owners.&spage=101&pages=101-127&sid=EBSCO:Index+to+Legal+Periodicals+Retrospective%3a+1908-1981+&#40;H.W.+Wilson&#41;&aulast=#) 
 * Test Case (test):  [OpenURL Request](http://gwfindit-test.wrlc.org/item/3284365?genre=article&issn=01644297&title=Arizona+State+Law+Journal&volume=1974&issue=&date=19740101&atitle=Closing+the+gap%3a+protection+for+mobile+home+owners.&spage=101&pages=101-127&sid=EBSCO:Index+to+Legal+Periodicals+Retrospective%3a+1908-1981+&#40;H.W.+Wilson&#41;&aulast=#)
 
@@ -91,6 +91,12 @@ Feature: **CLS should be false when "Law Library" is contained in holding locati
 * Test Case (test):  [5720976](http://gwfindit-test.wrlc.org/item/5720976)
 
 The title 'The law as it could be' will display. The holding at George Mason, Law Library - 3rd Floor should not have a Consortium Loan Request link.
+
+Feature: **CLS should be false when item is in permanent location Gelman Media Lab**
+
+* Reference: [Issue 348](https://github.com/gwu-libraries/launchpad/issues/348)
+_No test items available yet._
+The title '_to be determined_' will display. The holding at Gelman Media Lab should not have a Consortium Loan Request link.
 
 Feature: **consider adding 020Z to local_settings ISBN lookup index list** 
 * Reference: [Issue 327](https://github.com/gwu-libraries/launchpad/issues/327) 
