@@ -22,7 +22,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * **09_001** = 134 . 166 . 178 . 210 . 216 . 218 . 221 . 223 . 231 . 235
 
 ## Release: m14_001 
-Release Date: August 16, 2013
+Release Date: August 23, 2013
 
 Summary: Behind the scenes code cleanup. Revisions include match on LCCN and match alternate ISBN. This brings Launchpad merge criteria in line with Summon. Code revised to handle new name of WRLC Shared Collection Facility. Other minor cosmetic changes.
 
