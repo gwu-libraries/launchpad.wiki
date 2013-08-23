@@ -114,15 +114,8 @@ Feature: **CLS should be false when "Law Library" is contained in holding locati
 
 The title 'The law as it could be' will display. The holding at George Mason, Law Library - 3rd Floor should not have a Consortium Loan Request link.
 
-Feature: **CLS should be false when item is in permanent location Gelman Media Lab**
-
-* Reference: [Issue 348](https://github.com/gwu-libraries/launchpad/issues/348)
-
-_As of 8/6 no items have actually been associated with the Media Lab location yet._
-
-The title '_to be determined_' will display. The holding at Gelman Media Lab should not have a Consortium Loan Request link.
-
 Feature: **consider adding 020Z to local_settings ISBN lookup index list** 
+
 * Reference: [Issue 327](https://github.com/gwu-libraries/launchpad/issues/327) and 362
 * Test Case (live): [5906202](http://findit.library.gwu.edu/item/5906202) 
 * Test Case (gwfindit-test): [5906202](http://gwfindit-test.wrlc.org/item/5906202) 
