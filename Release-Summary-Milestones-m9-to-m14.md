@@ -9,7 +9,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
 ### m#	Issues
-* **14_001** = 363 . 362 . 360 . 354 . 353 . 350 . 348 . 347 . 346 . 344 . 343 . 340 . 339 . 338 . 329 . 328 . 327 . 286 . 248
+* **14_001** = 363 . 362 . 360 . 354 . 353 . 350 . 348 . 347 . 346 . 344 . 343 . 340 . 339 . 338 . 337 . 329 . 328 . 327 . 286 . 248
 * **13_001** = 273 . 279 . 302 . 316 . 320 . 321 . 322 . 323 . 324 
 * **12_001** = 230 . 264 . 291 . 296 . 297 . 298 . 299 . 301 . 305 . 308 . 314 . 317
 * **11_002** = 238 . 265 . 277 . 292 . 294
@@ -26,13 +26,27 @@ Release Date: August 23, 2013
 
 Summary: Behind the scenes code cleanup. Revisions include match on LCCN and match alternate ISBN. This brings Launchpad merge criteria in line with Summon. Code revised to handle new name of WRLC Shared Collection Facility. Other minor cosmetic changes.
 
-Feature: **Update code re WRLC Center**
 
-* Reference: [Issue 347](https://github.com/gwu-libraries/launchpad/issues/347)
-* Test Case (live): [2344942](http://findit.library.gwu.edu/item/2344942)
-* Test Case (gwfindit-test): [2344942](http://gwfindit-test.wrlc.org/item/2344942)
+Feature: **add google analytics to track clicks on cls and ill links**
 
-The title 'Process, architecture.' will display. The status of the items should say 'Off site' instead of 'Checked out', and there should be a Request link in the Consortium Loan column. Other bibids to check 2275455, 2275395 (this one has an item in permanent location WRLC).
+* Reference: [Issue 360](https://github.com/gwu-libraries/launchpad/issues/360) and 363
+* Test Case (live): [2275276](http://findit.library.gwu.edu/item/2275276.json)
+* Test Case (gwfindit-test): [2275276](http://gwfindit-test.wrlc.org/item/2275276.json)
+
+The title "Mathematics international" will display. The google analytic tracking method will appear in the JSON view, on the ILL link. It will include "['Document Delivery', 'Interlibrary Loan', 'as']
+
+Feature: **bug fix: not found in link to GT-held online text**
+
+* Reference: [Issue 350](https://github.com/gwu-libraries/launchpad/issues/350)
+* Test Case (live): [2472439](http://findit.library.gwu.edu/item/2472439)
+* Test Case (gwfindit-test): [2472439](http://gwfindit-test.wrlc.org/item/2472439)
+
+After the change is applied, the title "Paul Theroux" will display. If GT is listed at all,  there will not be a link to full text online that says NOT FOUND.
+
+Feature: **CLS should be false when permanent location contains MEDIA LAB**
+
+* Reference: [Issue 348](https://github.com/gwu-libraries/launchpad/issues/348)
+_Nothing to test_. No data associated with the new location yet.
 
 Feature: **write up release / testing notes for m14** 
 
@@ -46,7 +60,7 @@ _Nothing to test_. Multiple code changes including new z3950 class, key name cha
 
 Feature: **Change link text to WRLC Catalog**
 
-* Reference: [Issue 344](https://github.com/gwu-libraries/launchpad/issues/344)
+* Reference: [Issue 344](https://github.com/gwu-libraries/launchpad/issues/344) and 353
 * Test Case (live): [11880965](http://findit.library.gwu.edu/item/11880965)
 * Test Case (gwfindit-test): [11880965](http://gwfindit-test.wrlc.org/item/11880965)
 
@@ -62,13 +76,21 @@ The title 'Arizona State law journal' will display. Click the ILL request link a
 
 Feature: **update Readme instructions for new GW VMs, Python 2.7**
 
-* Reference: [Issue 339](https://github.com/gwu-libraries/launchpad/issues/339)
+* Reference: [Issue 339](https://github.com/gwu-libraries/launchpad/issues/339) and 354
 The Readme file should now refer to ENV/lib/python **2.7**
 
 Feature: **static file jExpand.js missing**
 
 * Reference: [Issue 338](https://github.com/gwu-libraries/launchpad/issues/338)
 Google analytics indicated the file was missing. It appears to be in the correct directory. _Nothing to test._
+
+Feature: **Update code re WRLC Center**
+
+* Reference: [Issue 337](https://github.com/gwu-libraries/launchpad/issues/337)
+* Test Case (live): [2344942](http://findit.library.gwu.edu/item/2344942)
+* Test Case (gwfindit-test): [2344942](http://gwfindit-test.wrlc.org/item/2344942)
+
+The title 'Process, architecture.' will display. The status of the items should say 'Off site' instead of 'Checked out', and there should be a Request link in the Consortium Loan column. Other bibids to check 2275455, 2275395 (this one has an item in permanent location WRLC).
 
 Feature: **Fix GT/HU bib-holding error and electronic record link**
 
@@ -101,7 +123,7 @@ _As of 8/6 no items have actually been associated with the Media Lab location ye
 The title '_to be determined_' will display. The holding at Gelman Media Lab should not have a Consortium Loan Request link.
 
 Feature: **consider adding 020Z to local_settings ISBN lookup index list** 
-* Reference: [Issue 327](https://github.com/gwu-libraries/launchpad/issues/327) 
+* Reference: [Issue 327](https://github.com/gwu-libraries/launchpad/issues/327) and 362
 * Test Case (live): [5906202](http://findit.library.gwu.edu/item/5906202) 
 * Test Case (gwfindit-test): [5906202](http://gwfindit-test.wrlc.org/item/5906202) 
 
