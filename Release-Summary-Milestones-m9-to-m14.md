@@ -28,7 +28,7 @@ Summary: Behind the scenes code cleanup. Revisions include match on LCCN and mat
 
 Feature: **Update code re WRLC Center**
 
-* Reference: [Issue 337](https://github.com/gwu-libraries/launchpad/issues/337)
+* Reference: [Issue 347](https://github.com/gwu-libraries/launchpad/issues/347)
 * Test Case (live): [2344942](http://findit.library.gwu.edu/item/2344942)
 * Test Case (gwfindit-test): [2344942](http://gwfindit-test.wrlc.org/item/2344942)
 
