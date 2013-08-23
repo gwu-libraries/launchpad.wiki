@@ -24,10 +24,11 @@ Feature: **Launchpad displays non-Roman character sets**.
 ## Release: m14_001 
 Release Date: August 23, 2013
 
-Summary: Behind the scenes code cleanup. Revisions include match on LCCN and match alternate ISBN. This brings Launchpad merge criteria in line with Summon. Code revised to handle new name of WRLC Shared Collection Facility. Other minor cosmetic changes.
+Summary: Behind the scenes code cleanup. Revisions include matching on LCCNs and matching alternate ISBNs. This brings Launchpad merge criteria in line with Summon. Code also revised to handle new name of "WRLC Shared Collection Facility" instead of "WRLC Center", and using "WRLC Catalog" instead of "Aladin Catalog". Other minor cosmetic changes. Patron use of CLS and ILL links on Launchpad will be tracked via Google Analytics. The item status 'Discharged' will be displayed as "Recently Returned".
 
+All the issues are listed here, some descriptions identify two issues.
 
-Feature: **add google analytics to track clicks on cls and ill links**
+Feature: **Add google analytics to track clicks on the CLS and ILL links**
 
 * Reference: [Issue 360](https://github.com/gwu-libraries/launchpad/issues/360) and 363
 * Test Case (live): [2275276](http://findit.library.gwu.edu/item/2275276.json)
@@ -35,7 +36,7 @@ Feature: **add google analytics to track clicks on cls and ill links**
 
 The title "Mathematics international" will display. The google analytic tracking method will appear in the JSON view, on the ILL link. It will include "['Document Delivery', 'Interlibrary Loan', 'as']
 
-Feature: **bug fix: not found in link to GT-held online text**
+Feature: **Bug fix: not found in link to GT-held online text**
 
 * Reference: [Issue 350](https://github.com/gwu-libraries/launchpad/issues/350)
 * Test Case (live): [2472439](http://findit.library.gwu.edu/item/2472439)
