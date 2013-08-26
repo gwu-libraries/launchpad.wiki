@@ -31,10 +31,10 @@ All the issues are listed here, some descriptions identify two issues.
 Feature: **Add google analytics to track clicks on the CLS and ILL links**
 
 * Reference: [Issue 360](https://github.com/gwu-libraries/launchpad/issues/360) and 363
-* Test Case (live): [2275276](http://findit.library.gwu.edu/item/2275276.json)
-* Test Case (gwfindit-test): [2275276](http://gwfindit-test.wrlc.org/item/2275276.json)
+* Test Case (live): [2275276](http://findit.library.gwu.edu/item/2275276
+* Test Case (gwfindit-test): [2275276](http://gwfindit-test.wrlc.org/item/2275276)
 
-The title "Mathematics international" will display. The google analytic tracking method will appear in the JSON view, on the ILL link. It will include "['Document Delivery', 'Interlibrary Loan', 'as']
+The title "Mathematics international" will display. The google analytic tracking method will appear in the html source view, on the ILL link. It will include "['Document Delivery', 'Interlibrary Loan', 'as']
 
 Feature: **Bug fix: not found in link to GT-held online text**
 
