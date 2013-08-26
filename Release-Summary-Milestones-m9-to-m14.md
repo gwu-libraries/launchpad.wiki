@@ -34,7 +34,7 @@ Feature: **Add google analytics to track clicks on the CLS and ILL links**
 * Test Case (live): [2275276](http://findit.library.gwu.edu/item/2275276
 * Test Case (gwfindit-test): [2275276](http://gwfindit-test.wrlc.org/item/2275276)
 
-The title "Mathematics international" will display. The google analytic tracking method will appear in the html source view, on the ILL link. It will include "['Document Delivery', 'Interlibrary Loan', 'as']
+The title "Mathematics international" will display. The google analytic tracking method will appear in the html source view, on the ILL link. It will include "['Document Delivery', 'Interlibrary Loan', 'as'] and on the CLS link it will include "['Document Delivery', 'CLS', 'as']
 
 Feature: **Bug fix: not found in link to GT-held online text**
 
