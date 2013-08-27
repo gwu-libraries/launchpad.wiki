@@ -643,9 +643,10 @@ Gelman Global Resources Center holdings are sorted by volume.
 Feature: **Many GT Dahlgren titles display title info but no library or holding line**
 
 Reference: [Issue 210](https://github.com/gwu-libraries/launchpad/issues/210)
-_no titles known for to test this_
+* Test Case (live): [.b24179062] http://findit.library.gwu.edu/item/.b24179062)
+* Test Case (gwfindit-test): [.b24179062](http://gwfindit-test.wrlc.org/item/.b24179062)
 
-GT's Dahlgren Medical holdings are displayed.
+GT's Dahlgren Medical book 'Tuberculosis' displays with holdings.
 
 Feature: **Long title More/Less toggle refinement**
 
