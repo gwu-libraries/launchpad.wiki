@@ -1,4 +1,4 @@
-> This page status is: **Complete**. It covers m9 through m14.
+> This page status is: **in progress**. It covers m9 through m14_001.
 
 ## Release: All
 Feature: **Launchpad displays non-Roman character sets**. 
@@ -20,6 +20,25 @@ Feature: **Launchpad displays non-Roman character sets**.
 * **09_003** = 255
 * **09_002** = 226 . 242 . 245 . 246 
 * **09_001** = 134 . 166 . 178 . 210 . 216 . 218 . 221 . 223 . 231 . 235
+
+## Release: m14_002 
+Release Date: October 1, 2013
+
+Issue: **README updates: proxy mods**
+
+* Reference: [Issue 376](https://github.com/gwu-libraries/launchpad/issues/376) 
+* This commit shows the [new lines](https://github.com/gwu-libraries/launchpad/commit/54a1a825accecca86652e3f9f76c31b15ce8659e) in Readme.md
+
+Issue: **clean up unquoted urls, not from future**
+
+* Reference: [Issue 377](https://github.com/gwu-libraries/launchpad/issues/77) 
+* There were 6 [changed files](https://github.com/gwu-libraries/launchpad/commit/9c173da4ac069e1921b56120260e86eca2904842) with 1 addition and 31 deletions. Nothing to test on the UI(?).
+
+Issue: **remove pytz from requirements.txt**
+
+* Reference: [Issue 378](https://github.com/gwu-libraries/launchpad/issues/378)
+* This can be verified by checking requirements.txt; pytz was deleted.
+
 
 ## Release: m14_001 
 Release Date: August 23, 2013
