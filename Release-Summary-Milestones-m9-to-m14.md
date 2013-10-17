@@ -48,6 +48,7 @@ Issue: **diacritics in title (re m14_001 / m11_002 #277)**
 * Test Case (live): [7765474](http://findit.library.gwu.edu/item/7765474)
 * Test Case (gwfindit-test): [7765474](http://gwfindit-test.wrlc.org/item/7765474)
 
+The page with the title "Image analysis and recognition" displays without problems re diacritics. 
 After double checking our code and examining catalog records we found that there are simply some catalog records uploaded from Springer that contained garbled diacritics. Nothing to test. The Resource Description Group is working to identify and fix the problematic catalog records.
 
 Issue: **Handle diacritic characters in ISBN values**
