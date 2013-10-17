@@ -23,6 +23,17 @@ Feature: **Launchpad displays non-Roman character sets**.
 * **09_002** = 226 . 242 . 245 . 246 
 * **09_001** = 134 . 166 . 178 . 210 . 216 . 218 . 221 . 223 . 231 . 235
 
+## Release: m14_003 
+Release Date: October 18, 2013
+
+Issue: **fix invalid matching on OCLC number (caused by 035A containing GM Voyager bibid)**
+
+* Reference: [Issue 374](https://github.com/gwu-libraries/launchpad/issues/374) and **358** and **390**
+* Test Case (live): [7239079](http://findit.library.gwu.edu/item/7239079
+* Test Case (gwfindit-test): [7239079](http://gwfindit-test.wrlc.org/item/7239079)
+
+When working correctly, the result set will display the title "Science and the university" with holdings only at GW and GM. Previously it incorrectly included a holding from AU having a call number beginning with AS4.
+
 ## Release: m14_002 
 Release Date: October 1, 2013
 
