@@ -30,7 +30,7 @@ Issue: **fix invalid matching on OCLC number (caused by 035A containing GM Voyag
 
 * Reference: [Issue 374](https://github.com/gwu-libraries/launchpad/issues/374) and **358** and **390**
 * Test Case (live): [7239079](http://findit.library.gwu.edu/item/7239079)
-* Test Case (gwfindit-test): [7239079](http://gwfindit-test.wrlc.org/item/7239079)
+* Test Case (gwfindit-test): [7239079](http://gwfindit-test.wrlc.org/item/7239079 target=9)
 
 When working correctly, the result set will display the title "Science and the university" with holdings only at GW and GM. Previously it incorrectly included a holding from AU having a call number beginning with AS4.
 
