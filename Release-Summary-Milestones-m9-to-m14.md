@@ -30,9 +30,43 @@ Issue: **fix invalid matching on OCLC number (caused by 035A containing GM Voyag
 
 * Reference: [Issue 374](https://github.com/gwu-libraries/launchpad/issues/374) and **358** and **390**
 * Test Case (live): [7239079](http://findit.library.gwu.edu/item/7239079)
-* Test Case (gwfindit-test): [7239079](http://gwfindit-test.wrlc.org/item/7239079 target=9)
+* Test Case (gwfindit-test): [7239079](http://gwfindit-test.wrlc.org/item/7239079)
 
 When working correctly, the result set will display the title "Science and the university" with holdings only at GW and GM. Previously it incorrectly included a holding from AU having a call number beginning with AS4.
+
+Issue: **fixed duplicate link but now CLS request shown for GT item that is status DUE(re m14_001 #350)**
+
+* Reference: [Issue 367](https://github.com/gwu-libraries/launchpad/issues/367) and **385**
+* Test Case (live): [11734014](http://findit.library.gwu.edu/item/11734014)
+* Test Case (gwfindit-test): [11734014](http://gwfindit-test.wrlc.org/item/11734014)
+
+The page displaying the title "Gone girl : a novel" will have a GT holding DUE 11-08-13. It should not have a Request link in the Consortium Loan column.
+
+Issue: **diacritics in title (re m14_001 / m11_002 #277)**
+
+* Reference: [Issue 368](https://github.com/gwu-libraries/launchpad/issues/368) and **369** and **370**
+* Test Case (live): [7765474](http://findit.library.gwu.edu/item/7765474)
+* Test Case (gwfindit-test): [7765474](http://gwfindit-test.wrlc.org/item/7765474)
+
+After double checking our code and examining catalog records we found that there are simply some catalog records uploaded from Springer that contained garbled diacritics. Nothing to test. The Resource Description Group is working to identify and fix the problematic catalog records.
+
+Issue: **Handle diacritic characters in ISBN values**
+
+* Reference: [Issue 371](https://github.com/gwu-libraries/launchpad/issues/371) and **372** 
+* Test Case (live): [12280154](http://findit.library.gwu.edu/item/12280154)
+* Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154)
+
+Another case of bad data, which has since been corrected in the catalog. flagged **won't fix**
+The page with the title "Des débuts qui comptent!" displays with no problem around the French diacritics.
+
+Issue: **truncation when db name includes '&' (re m14_001 #340)**
+
+* Reference: [Issue 373](https://github.com/gwu-libraries/launchpad/issues/373) and **380** 
+* Test Case (live): [EBSCO link](http://findit.library.gwu.edu/log?L=UZ4UG4LZ9G&D=TN5&J=IEEECOMMAG&P=Link&U=http%3A%2F%2Ffindit.library.gwu.edu%2Fitem%2F2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
+* Test Case (gwfindit-test): [EBSCO link](http://findit.library.gwu.edu/log?L=UZ4UG4LZ9G&D=TN5&J=IEEECOMMAG&P=Link&U=http%3A%2F%2Ffindit.library.gwu.edu%2Fitem%2F2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
+
+The page with the title "IEEE Communications Society " displays. Click the link at the bottom of the page that says 'Request a copy from another library'; login to WRLC; The field on the ILL form "Where did you find this item cited?" should end with ":GWLP"
+
 
 ## Release: m14_002 
 Release Date: October 1, 2013
