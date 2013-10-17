@@ -119,7 +119,10 @@ After the change is applied, the title "Paul Theroux" will display. If GT is lis
 Feature: **CLS should be false when permanent location contains MEDIA LAB**
 
 * Reference: [Issue 348](https://github.com/gwu-libraries/launchpad/issues/348)
-_Nothing to test_. No data associated with the new location yet.
+* Test case (live): [13237084] (http://findit.library.gwu.edu/item/13237084)
+* Test case (gwfindit-test): [13237084] (http://gwfindit-test.wrlc.org/item/13237084)
+
+A page displaying the equipment "Tripod" displays. There should not be a CLS Request link.
 
 Feature: **write up release / testing notes for m14** 
 
