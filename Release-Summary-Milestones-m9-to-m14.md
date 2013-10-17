@@ -9,6 +9,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
 ### m#	Issues
+* **13_002** = 380 . 379 . 378 . 377 . 376
 * **14_001** = 363 . 362 . 360 . 354 . 353 . 350 . 348 . 347 . 346 . 344 . 343 . 340 . 339 . 338 . 337 . 329 . 328 . 327 . 286 . 248
 * **13_001** = 273 . 279 . 302 . 316 . 320 . 321 . 322 . 323 . 324 
 * **12_001** = 230 . 264 . 291 . 296 . 297 . 298 . 299 . 301 . 305 . 308 . 314 . 317
@@ -39,6 +40,10 @@ Issue: **remove pytz from requirements.txt**
 * Reference: [Issue 378](https://github.com/gwu-libraries/launchpad/issues/378)
 * This can be verified by checking requirements.txt; pytz was deleted.
 
+Issue: **jExpand.js 404 under Apache**
+
+* Reference: [Issue 379](https://github.com/gwu-libraries/launchpad/issues/379) and 380
+* This issue was to fix. a 404 error for /static/js/jExpand.js File apache/lp was [changed](https://github.com/gwu-libraries/launchpad/commit/38c8ae648ecc33d281c4530f38fa075e74b2e855).
 
 ## Release: m14_001 
 Release Date: August 23, 2013
