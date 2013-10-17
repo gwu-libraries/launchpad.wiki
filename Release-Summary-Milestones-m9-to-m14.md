@@ -28,7 +28,7 @@ Release Date: October 18, 2013
 
 Issue: **fix invalid matching on OCLC number (caused by 035A containing GM Voyager bibid)**
 
-* Reference: [Issue 374](https://github.com/gwu-libraries/launchpad/issues/374) and **358** and **390**
+* References: [Issue 374](https://github.com/gwu-libraries/launchpad/issues/374) and **358** and **390**
 * Test Case (live): [7239079](http://findit.library.gwu.edu/item/7239079)
 * Test Case (gwfindit-test): [7239079](http://gwfindit-test.wrlc.org/item/7239079)
 
@@ -36,7 +36,7 @@ When working correctly, the result set will display the title "Science and the u
 
 Issue: **fixed duplicate link but now CLS request shown for GT item that is status DUE(re m14_001 #350)**
 
-* Reference: [Issue 367](https://github.com/gwu-libraries/launchpad/issues/367) and **385**
+* References: [Issue 367](https://github.com/gwu-libraries/launchpad/issues/367) and **385**
 * Test Case (live): [11734014](http://findit.library.gwu.edu/item/11734014)
 * Test Case (gwfindit-test): [11734014](http://gwfindit-test.wrlc.org/item/11734014)
 
@@ -44,7 +44,7 @@ The page displaying the title "Gone girl : a novel" will have a GT holding DUE 1
 
 Issue: **diacritics in title (re m14_001 / m11_002 #277)**
 
-* Reference: [Issue 368](https://github.com/gwu-libraries/launchpad/issues/368) and **369** and **370**
+* References: [Issue 368](https://github.com/gwu-libraries/launchpad/issues/368) and **369** and **370**
 * Test Case (live): [7765474](http://findit.library.gwu.edu/item/7765474)
 * Test Case (gwfindit-test): [7765474](http://gwfindit-test.wrlc.org/item/7765474)
 
@@ -52,7 +52,7 @@ After double checking our code and examining catalog records we found that there
 
 Issue: **Handle diacritic characters in ISBN values**
 
-* Reference: [Issue 371](https://github.com/gwu-libraries/launchpad/issues/371) and **372** 
+* References: [Issue 371](https://github.com/gwu-libraries/launchpad/issues/371) and **372** 
 * Test Case (live): [12280154](http://findit.library.gwu.edu/item/12280154)
 * Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154)
 
@@ -61,7 +61,7 @@ The page with the title "Des débuts qui comptent!" displays with no problem aro
 
 Issue: **truncation when db name includes '&' (re m14_001 #340)**
 
-* Reference: [Issue 373](https://github.com/gwu-libraries/launchpad/issues/373) and **388** 
+* References: [Issue 373](https://github.com/gwu-libraries/launchpad/issues/373) and **388** 
 * Test Case (live): [EBSCO link](http://findit.library.gwu.edu/log?L=UZ4UG4LZ9G&D=TN5&J=IEEECOMMAG&P=Link&U=http%3A%2F%2Ffindit.library.gwu.edu%2Fitem%2F2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
 * Test Case (gwfindit-test): [EBSCO link](http://findit.library.gwu.edu/log?L=UZ4UG4LZ9G&D=TN5&J=IEEECOMMAG&P=Link&U=http%3A%2F%2Ffindit.library.gwu.edu%2Fitem%2F2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
 
