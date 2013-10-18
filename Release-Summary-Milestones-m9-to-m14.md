@@ -35,7 +35,7 @@ Issue: **fix invalid matching on OCLC number (caused by 035A containing GM Voyag
 
 When working correctly, the result set will display the title "Science and the university" with holdings only at GW and GM. Previously it incorrectly included a holding from AU having a call number beginning with AS4.
 
-Issue: **fixed duplicate link but now CLS request shown for GT item that is status DUE(re m14_001 #350)**
+Issue: **No CLS request should be shown for GT item that is status DUE(re m14_001 #350)**
 
 * References: [Issue **367**](https://github.com/gwu-libraries/launchpad/issues/367) and **385** and **350**
 * Test Case (live): [11734014](http://findit.library.gwu.edu/item/11734014)
