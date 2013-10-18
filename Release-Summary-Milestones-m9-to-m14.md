@@ -25,6 +25,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 
 ## Release: m14_003 
 Release Date: October 18, 2013
+This release addresses problems found during testing after m13. Most issues have more than related issue from previous releases.
 
 Issue: **fix invalid matching on OCLC number (caused by 035A containing GM Voyager bibid)**
 
@@ -36,7 +37,7 @@ When working correctly, the result set will display the title "Science and the u
 
 Issue: **fixed duplicate link but now CLS request shown for GT item that is status DUE(re m14_001 #350)**
 
-* References: [Issue 367](https://github.com/gwu-libraries/launchpad/issues/367) and **385**
+* References: [Issue **367**](https://github.com/gwu-libraries/launchpad/issues/367) and **385** and **350**
 * Test Case (live): [11734014](http://findit.library.gwu.edu/item/11734014)
 * Test Case (gwfindit-test): [11734014](http://gwfindit-test.wrlc.org/item/11734014)
 
@@ -44,7 +45,7 @@ The page displaying the title "Gone girl : a novel" will have a GT holding DUE 1
 
 Issue: **diacritics in title (re m14_001 / m11_002 #277)**
 
-* References: [Issue 368](https://github.com/gwu-libraries/launchpad/issues/368) and **369** and **370**
+* References: [Issue **368**](https://github.com/gwu-libraries/launchpad/issues/368) and **369** and **370** and **277**
 * Test Case (live): [7765474](http://findit.library.gwu.edu/item/7765474)
 * Test Case (gwfindit-test): [7765474](http://gwfindit-test.wrlc.org/item/7765474)
 
@@ -53,7 +54,7 @@ After double checking our code and examining catalog records we found that there
 
 Issue: **Handle diacritic characters in ISBN values**
 
-* References: [Issue 371](https://github.com/gwu-libraries/launchpad/issues/371) and **372** 
+* References: [Issue **371**](https://github.com/gwu-libraries/launchpad/issues/371) and **372** 
 * Test Case (live): [12280154](http://findit.library.gwu.edu/item/12280154)
 * Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154)
 
@@ -62,7 +63,7 @@ The page with the title "Des débuts qui comptent!" displays with no problem aro
 
 Issue: **truncation when db name includes '&' (re m14_001 #340)**
 
-* References: [Issue 373](https://github.com/gwu-libraries/launchpad/issues/373) and **388** 
+* References: [Issue **373**](https://github.com/gwu-libraries/launchpad/issues/373) and **388** and **340**
 * Test Case (live): [EBSCO link](http://findit.library.gwu.edu/log?L=UZ4UG4LZ9G&D=TN5&J=IEEECOMMAG&P=Link&U=http%3A%2F%2Ffindit.library.gwu.edu%2Fitem%2F2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
 
 * Test Case (gwfindit-test): [EBSCO link](http://gwfindit-test.wrlc.org/item/2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
@@ -80,7 +81,7 @@ Issue: **README updates: proxy mods**
 
 Issue: **clean up unquoted urls, not from future**
 
-* Reference: [Issue 377](https://github.com/gwu-libraries/launchpad/issues/77) 
+* Reference: [Issue 377](https://github.com/gwu-libraries/launchpad/issues/377) 
 * There were 6 [changed files](https://github.com/gwu-libraries/launchpad/commit/9c173da4ac069e1921b56120260e86eca2904842) with 1 addition and 31 deletions. Nothing to test on the UI(?).
 
 Issue: **remove pytz from requirements.txt**
@@ -90,7 +91,7 @@ Issue: **remove pytz from requirements.txt**
 
 Issue: **jExpand.js 404 under Apache**
 
-* Reference: [Issue 379](https://github.com/gwu-libraries/launchpad/issues/379) and **380** and **338**
+* Reference: [Issue **379**](https://github.com/gwu-libraries/launchpad/issues/379) and **380** and **338**
 * This issue was to fix. a 404 error for /static/js/jExpand.js File apache/lp was [changed](https://github.com/gwu-libraries/launchpad/commit/38c8ae648ecc33d281c4530f38fa075e74b2e855).
 
 ## Release: m14_001 
@@ -102,7 +103,7 @@ All the issues are listed here, some descriptions identify two issues.
 
 Feature: **Add google analytics to track clicks on the CLS and ILL links**
 
-* Reference: [Issue 360](https://github.com/gwu-libraries/launchpad/issues/360) and 363
+* Reference: [Issue **360**](https://github.com/gwu-libraries/launchpad/issues/360) and **363**
 * Test Case (live): [2275276](http://findit.library.gwu.edu/item/2275276)
 * Test Case (gwfindit-test): [2275276](http://gwfindit-test.wrlc.org/item/2275276)
 
@@ -136,7 +137,7 @@ _Nothing to test_. Multiple code changes including new z3950 class, key name cha
 
 Feature: **Change link text to WRLC Catalog**
 
-* Reference: [Issue 344](https://github.com/gwu-libraries/launchpad/issues/344) and 353
+* Reference: [Issue **344**](https://github.com/gwu-libraries/launchpad/issues/344) and **353**
 * Test Case (live): [11880965](http://findit.library.gwu.edu/item/11880965)
 * Test Case (gwfindit-test): [11880965](http://gwfindit-test.wrlc.org/item/11880965)
 
@@ -144,7 +145,7 @@ After the change is applied, the wording 'View detailed description of this titl
 
 Feature: **shorten ILLiad/OCLC source ID field**
 
-* Reference: [Issue 340](https://github.com/gwu-libraries/launchpad/issues/340) and 347
+* Reference: [Issue **340**](https://github.com/gwu-libraries/launchpad/issues/340) and **347**
 * Test Case (live):  [OpenURL Request](http://findit.library.gwu.edu/item/3284365?genre=article&issn=01644297&title=Arizona+State+Law+Journal&volume=1974&issue=&date=19740101&atitle=Closing+the+gap%3a+protection+for+mobile+home+owners.&spage=101&pages=101-127&sid=EBSCO:Index+to+Legal+Periodicals+Retrospective%3a+1908-1981+&#40;H.W.+Wilson&#41;&aulast=#) 
 * Test Case (test):  [OpenURL Request](http://gwfindit-test.wrlc.org/item/3284365?genre=article&issn=01644297&title=Arizona+State+Law+Journal&volume=1974&issue=&date=19740101&atitle=Closing+the+gap%3a+protection+for+mobile+home+owners.&spage=101&pages=101-127&sid=EBSCO:Index+to+Legal+Periodicals+Retrospective%3a+1908-1981+&#40;H.W.+Wilson&#41;&aulast=#)
 
@@ -152,7 +153,7 @@ The title 'Arizona State law journal' will display. Click the ILL request link a
 
 Feature: **update Readme instructions for new GW VMs, Python 2.7**
 
-* Reference: [Issue 339](https://github.com/gwu-libraries/launchpad/issues/339) and 354
+* Reference: [Issue **339**](https://github.com/gwu-libraries/launchpad/issues/339) and **354**
 The Readme file should now refer to ENV/lib/python **2.7**
 
 Feature: **static file jExpand.js missing**
@@ -190,9 +191,9 @@ Feature: **CLS should be false when "Law Library" is contained in holding locati
 
 The title 'The law as it could be' will display. The holding at George Mason, Law Library - 3rd Floor should not have a Consortium Loan Request link.
 
-Feature: **consider adding 020Z to local_settings ISBN lookup index list** 
+Feature: **add 020Z to local_settings ISBN lookup index list** 
 
-* Reference: [Issue 327](https://github.com/gwu-libraries/launchpad/issues/327) and 362
+* Reference: [Issue **327**](https://github.com/gwu-libraries/launchpad/issues/327) and **362**
 * Test Case (live): [5906202](http://findit.library.gwu.edu/item/5906202) 
 * Test Case (gwfindit-test): [5906202](http://gwfindit-test.wrlc.org/item/5906202) 
 
