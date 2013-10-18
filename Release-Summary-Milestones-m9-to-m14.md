@@ -28,7 +28,7 @@ Release Date: October 18, 2013
 
 Issue: **fix invalid matching on OCLC number (caused by 035A containing GM Voyager bibid)**
 
-* References: [Issue 374](https://github.com/gwu-libraries/launchpad/issues/374) and **358** and **390**
+* References: [Issue **374**](https://github.com/gwu-libraries/launchpad/issues/374) and **358** and **390**
 * Test Case (live): [7239079](http://findit.library.gwu.edu/item/7239079)
 * Test Case (gwfindit-test): [7239079](http://gwfindit-test.wrlc.org/item/7239079)
 
