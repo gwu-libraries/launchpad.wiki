@@ -58,8 +58,7 @@ Issue: **Handle diacritic characters in ISBN values**
 * Test Case (live): [12280154](http://findit.library.gwu.edu/item/12280154)
 * Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154)
 
-Another case of bad data, which has since been corrected in the catalog. flagged **won't fix**
-The page with the title "Des débuts qui comptent!" displays with no problem around the French diacritics.
+Another case of bad data, After work-around is in place, the page with the title "Des débuts qui comptent!" displays with no problem around the French diacritics.
 
 Issue: **truncation when db name includes '&' (re m14_001 #340)**
 
