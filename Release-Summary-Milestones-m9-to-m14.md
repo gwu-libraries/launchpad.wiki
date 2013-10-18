@@ -90,7 +90,7 @@ Issue: **remove pytz from requirements.txt**
 
 Issue: **jExpand.js 404 under Apache**
 
-* Reference: [Issue 379](https://github.com/gwu-libraries/launchpad/issues/379) and 380
+* Reference: [Issue 379](https://github.com/gwu-libraries/launchpad/issues/379) and **380** and **338**
 * This issue was to fix. a 404 error for /static/js/jExpand.js File apache/lp was [changed](https://github.com/gwu-libraries/launchpad/commit/38c8ae648ecc33d281c4530f38fa075e74b2e855).
 
 ## Release: m14_001 
