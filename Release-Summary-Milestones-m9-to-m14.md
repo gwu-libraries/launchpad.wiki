@@ -289,9 +289,9 @@ Summary: 15 issues mostly around ILL and OpenURL
 Feature: **Bug Fix: Pass ILLIAD au parameter for authorized form of author, not aulast, aufirst**
 
 * Reference: [Issue 317](https://github.com/gwu-libraries/launchpad/issues/317)
-* Test Case (live): [11734014](http://findit.library.gwu.edu/item/11734014)
-* Test Case (gwfindit-test): [11734014](http://gwfindit-test.wrlc.org/item/11734014) 
-Click the Interlibrary Loan link; on the ILL form the author name should be displayed as "Flynn, Gillian, 1971-"
+* Test Case (live): [6835374](http://findit.library.gwu.edu/item/6835374)
+* Test Case (gwfindit-test): [6835374](http://gwfindit-test.wrlc.org/item/6835374) 
+Assuming the book is checked out, there will be an Interlibrary Loan link. Click the Interlibrary Loan link; on the ILL form the author name should be displayed as "Tufte, Edward R., 1942-"
 
 Feature: **Bug Fix: Do not use ISSN stored in 022Y field**
 
