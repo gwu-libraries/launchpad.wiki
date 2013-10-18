@@ -201,8 +201,8 @@ The page with the title 'The Mexico City reader' will be displayed. In addition 
 Feature: **replace availability status 'Discharged' with 'Recently Returned'**
 
 * Reference: [Issue 286](https://github.com/gwu-libraries/launchpad/issues/286)
-The following bibid  was Discharged as of August 26, 2013. _They might be in a new status by the time this ticket is being tested_. After the change is applied, the wording 'Recently Returned' will be displayed.
-6514748
+The following bibid  was Discharged as of October 18, 2013. _They might be in a new status by the time this ticket is being tested_. After the change is applied, the wording 'Recently Returned' will be displayed.
+12528446, 13207100, 13152106
 
 The issue contains an SQL query that can be run to identify some Discharged items.
 
