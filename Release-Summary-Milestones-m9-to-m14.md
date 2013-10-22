@@ -1,4 +1,4 @@
-> This page status is: **complete**. It covers m9 through m14_003.
+> This page status is: **work in progress**. It covers m9 through m14_003.
 
 ## Release: All
 Feature: **Launchpad displays non-Roman character sets**. 
@@ -9,6 +9,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
 ### m#	Issues
+* **14_004** = 248 . 278 . 372 . 388 . 393 . 394 . 395 . 396 . 397 
 * **14_003** = 358 . 367 . 369 . 370 . 371 . 372 . 373 . 374 . 385 . 388 . 390 
 * **14_002** = 380 . 379 . 378 . 377 . 376
 * **14_001** = 363 . 362 . 360 . 354 . 353 . 350 . 348 . 347 . 346 . 344 . 343 . 340 . 339 . 338 . 337 . 329 . 328 . 327 . 286 . 248
@@ -22,6 +23,35 @@ Feature: **Launchpad displays non-Roman character sets**.
 * **09_003** = 255
 * **09_002** = 226 . 242 . 245 . 246 
 * **09_001** = 134 . 166 . 178 . 210 . 216 . 218 . 221 . 223 . 231 . 235
+
+## Release: m14_004 
+Release Date: October 18, 2013
+This release continues to address problems found during testing after m13. Most issues have more than related issue from previous releases.
+
+Issue: **use the LCCN to find related bibs**
+
+* References: [Issue **248**](https://github.com/gwu-libraries/launchpad/issues/248) 
+* Test Case (gwfindit-prod): [823422](http://gwfindit-prod.wrlc.org/item/823422)
+* Test Case (gwfindit-test): [823422](http://gwfindit-test.wrlc.org/item/823422)
+
+The only thing that records 823422 and 4407272 have in common is an LCCN value. The page with the title "The love of the Sacred Heart" displays. There are holdings from Catholic and Georgetown.
+
+Issue: **JSON for some bibs is not displayed because of unicode decode errors**
+
+* References: [Issue **278**](https://github.com/gwu-libraries/launchpad/issues/278) 
+* Test Case (gwfindit-prod): [7765894](http://gwfindit-prod.wrlc.org/item/7765894.json)
+* Test Case (gwfindit-test): [7765894](http://gwfindit-test.wrlc.org/item/7765894.json)
+
+The page with the title "Arithmetic of finite fields" displays. 
+
+Issue: **Handle diacritic characters in ISBN values**
+
+* References: [Issue **372**](https://github.com/gwu-libraries/launchpad/issues/278) and **275**
+* Test Case (gwfindit-prod): [12280154](http://gwfindit-prod.wrlc.org/item/12280154)
+* Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154)
+
+The bib 12280154 had some garbled diacritics in the Voyager ISBN field. In spite of that
+the page with the title "Des débuts qui comptent!" displays. 
 
 ## Release: m14_003 
 Release Date: October 18, 2013
