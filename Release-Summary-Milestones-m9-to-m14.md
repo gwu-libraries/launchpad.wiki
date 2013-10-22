@@ -44,14 +44,16 @@ Issue: **JSON for some bibs is not displayed because of unicode decode errors**
 
 The page with the title "Arithmetic of finite fields" displays. 
 
-Issue: **Handle diacritic characters in ISBN values**
+Issue: **fix the sid truncation issue, added tests, fix 373**
 
-* References: [Issue **372**](https://github.com/gwu-libraries/launchpad/issues/278) and **275**
-* Test Case (gwfindit-prod): [12280154](http://gwfindit-prod.wrlc.org/item/12280154)
-* Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154)
+* References: [Issue **388**](https://github.com/gwu-libraries/launchpad/issues/388) and **373**
 
-The bib 12280154 had some garbled diacritics in the Voyager ISBN field. In spite of that
-the page with the title "Des débuts qui comptent!" displays. 
+* Test Case (live): [EBSCO link](http://findit.library.gwu.edu/log?L=UZ4UG4LZ9G&D=TN5&J=IEEECOMMAG&P=Link&U=http%3A%2F%2Ffindit.library.gwu.edu%2Fitem%2F2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
+
+* Test Case (gwfindit-test): [EBSCO link](http://gwfindit-test.wrlc.org/item/2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
+
+The page with the title "IEEE Communications Society " displays. Click the link at the bottom of the page that says 'Request a copy from another library'; login to WRLC; The field on the ILL form "Where did you find this item cited?" should end with ":GWLP"
+
 
 ## Release: m14_003 
 Release Date: October 18, 2013
