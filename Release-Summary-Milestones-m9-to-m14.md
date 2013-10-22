@@ -38,7 +38,7 @@ The only thing that records 823422 and 4407272 have in common is an LCCN value. 
 
 Issue: **JSON for some bibs is not displayed because of unicode decode errors**
 
-* References: [Issue **278**](https://github.com/gwu-libraries/launchpad/issues/278) 
+* References: [Issue **278**](https://github.com/gwu-libraries/launchpad/issues/278) and **395**
 * Test Case (gwfindit-prod): [7765894](http://gwfindit-prod.wrlc.org/item/7765894.json)
 * Test Case (gwfindit-test): [7765894](http://gwfindit-test.wrlc.org/item/7765894.json)
 
@@ -53,6 +53,25 @@ Issue: **fix the sid truncation issue, added tests, fix 373**
 * Test Case (gwfindit-test): [EBSCO link](http://gwfindit-test.wrlc.org/item/2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
 
 The page with the title "IEEE Communications Society " displays. Click the link at the bottom of the page that says 'Request a copy from another library'; login to WRLC; The field on the ILL form "Where did you find this item cited?" should end with ":GWLP"
+
+Issue: **handle errors better - log before redirect**
+
+* References: [Issue **393**](https://github.com/gwu-libraries/launchpad/issues/393) and **397**
+_Check with Dan C. regarding test cases._
+
+Issue: **fix related lccn bibs**
+
+* References: [Issue **394**](https://github.com/gwu-libraries/launchpad/issues/394) fixes **248**
+* Test Case (gwfindit-prod): [823422](http://gwfindit-prod.wrlc.org/item/823422)
+* Test Case (gwfindit-test): [823422](http://gwfindit-test.wrlc.org/item/823422)
+
+Issue: **fixed bad chars in isbn values using clean_isbn()** fixes 372 
+
+* References: [Issue **396**](https://github.com/gwu-libraries/launchpad/issues/396) fixes **372**
+* Test Case (live): [12280154](http://findit.library.gwu.edu/item/12280154)
+* Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154)
+
+Another case of bad data, After work-around is in place, the page with the title "Des débuts qui comptent!" displays with no problem around the French diacritics.
 
 
 ## Release: m14_003 
