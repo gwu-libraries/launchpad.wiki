@@ -39,8 +39,8 @@ The only thing that records 823422 and 4407272 have in common is an LCCN value. 
 Issue: **JSON for some bibs is not displayed because of unicode decode errors**
 
 * References: [Issue **278**](https://github.com/gwu-libraries/launchpad/issues/278) and **395**
-* Test Case (gwfindit-prod): [7765894](http://gwfindit-prod.wrlc.org/item/7765894.json)
-* Test Case (gwfindit-test): [7765894](http://gwfindit-test.wrlc.org/item/7765894.json)
+* Test Case (gwfindit-prod): [7765894.json](http://gwfindit-prod.wrlc.org/item/7765894.json)
+* Test Case (gwfindit-test): [7765894.json](http://gwfindit-test.wrlc.org/item/7765894.json)
 
 The page with the title "Arithmetic of finite fields" displays. 
 
