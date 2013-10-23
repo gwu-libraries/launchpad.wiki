@@ -7,3 +7,4 @@ This page describes how to create hypertext links on the Launchpad page that wou
 | ----------------- | ---------------------- |-------------------------------- | ---- |
 | Subject           | subjects:"string"      | subjects:"nuclear astrophysics" | [link](http://surveyor.gelman.gwu.edu/?q=subjects:"nuclear astrophysics") |
 | Title             | title:"string"         | title:"Theoretical nuclear physics" | [link](http://surveyor.gelman.gwu.edu/?q=title:"Theoretical nuclear physics") |
+| Author            | author:"string"        | author:"henriette avram" | [link](http://http://surveyor.gelman.gwu.edu/?q=author:"henriette avram") |
