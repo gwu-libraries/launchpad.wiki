@@ -22,3 +22,8 @@ Optionally, use these codes to represent certain characters:
 | Language    | language-id:"string"     | language-id:"rus" |[link](http://surveyor.gelman.gwu.edu/?q=language-id:"rus") |
 | Other     |      | but should not use call num on bib record   |  |
 | Call Number    | callnumber:"string"     | callnumber:"QA75.A3 v.72 2008" | [link](http://surveyor.gelman.gwu.edu/?q=callnumber:%22QA75.A3%20v.72%202008%22)|
+
+So, for example:
+| Label             | Value                                                           |
+| ----------------- | --------------------------------------------------------------- |
+| Authors:          | [link](http://surveyor.gelman.gwu.edu/?q=author:"Roth, Susan L.") |
