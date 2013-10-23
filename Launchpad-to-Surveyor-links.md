@@ -9,6 +9,7 @@ Optionally, use these codes to represent certain characters:
 | Type of search    | search syntax          | example                         | link |
 | ----------------- | ---------------------- |-------------------------------- | ---- |
 | Subject           | subjects:"string"      | subjects:"nuclear astrophysics" | [link](http://surveyor.gelman.gwu.edu/?q=subjects:"nuclear astrophysics") |
+| Subject           | subjects:"string"      | subjects:"Computer science -- Mathematics" | [link](http://surveyor.gelman.gwu.edu/?q=subjects:"Computer science -- Mathematics") |
 | Title             | title:"string"         | title:"Theoretical nuclear physics" | [link](http://surveyor.gelman.gwu.edu/?q=title:"Theoretical nuclear physics") |
 | Series Title      | series:"string"        | series:"SpringerBriefs in computer science" | [link](http://surveyor.gelman.gwu.edu/?q=series:"SpringerBriefs in computer science")
 | Author            | author:"string"        | author:"henriette avram" | [link](http://http://surveyor.gelman.gwu.edu/?q=author:"henriette avram") |
