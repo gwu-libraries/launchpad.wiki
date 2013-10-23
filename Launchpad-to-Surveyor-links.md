@@ -23,7 +23,7 @@ Optionally, use these codes to represent certain characters:
 | Other     |      | but should not use call num on bib record   |  |
 | Call Number    | callnumber:"string"     | callnumber:"QA75.A3 v.72 2008" | [link](http://surveyor.gelman.gwu.edu/?q=callnumber:%22QA75.A3%20v.72%202008%22)|
 
-Example page mockup:
+Example page mockup for **Marco Polo : his notebook / by Susan L. Roth**:
 
 | Label             | Value                                                           |
 | ----------------- | --------------------------------------------------------------- |
@@ -33,3 +33,5 @@ Example page mockup:
 | Edition:          | 1st ed. in USA. |
 | ISBN:             | [0385265557 (lib. bdg.)](http://surveyor.gelman.gwu.edu/?q=isbn:"0385265557%20%28lib. bdg.%29") |
 ||[038526495X] (http://surveyor.gelman.gwu.edu/?q=isbn:"038526495X") |
+| Subject:          | [Polo, Marco, 1254-1323?] (http://surveyor.gelman.gwu.edu/?q=subject:"Polo, Marco, 1254-1323?") | 
+| |[China -- Description and travel -- Juvenile literature.] (http://surveyor.gelman.gwu.edu/?q=subject:"China -- Description and travel -- Juvenile literature.") |
