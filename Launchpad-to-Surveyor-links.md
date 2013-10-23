@@ -28,3 +28,8 @@ Example page mockup:
 | Label             | Value                                                           |
 | ----------------- | --------------------------------------------------------------- |
 | Authors:          | [Roth, Susan L.](http://surveyor.gelman.gwu.edu/?q=author:"Roth, Susan L.")|
+| Other authors:    | [Joan G. Sugarman Outstanding Book Award Collection.] ((http://surveyor.gelman.gwu.edu/?q=author:"Joan G. Sugarman Outstanding Book Award Collection.")|
+| Imprint:          | New York : [Doubleday](http://surveyor.gelman.gwu.edu/?q=publisher:"Doubleday"), 1990. |
+| Edition:          | 1st ed. in USA. |
+| ISBN:             | [0385265557 (lib. bdg.)](http://surveyor.gelman.gwu.edu/?q=isbn:"0385265557%20%28lib. bdg.%29") |
+||[038526495X] (http://surveyor.gelman.gwu.edu/?q=isbn:"038526495X") |
