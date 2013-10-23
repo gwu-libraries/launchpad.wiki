@@ -38,4 +38,4 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Geographic Area           | 043                               |              |
 | OCLC Code                 | 049                               |              |
 | DDC                       | 082                               |              |
-| Local Cataloging Notes    | 9XX (unclear which ones) __do not use (mc)__         |              |
+| Local Cataloging Notes    | 9XX (unclear which ones) _do not use 9xx(mc) _        |              |
