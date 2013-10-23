@@ -1,6 +1,6 @@
 This page describes how to create hypertext links on the Launchpad page that would trigger a **search in Surveyor.** 
 
-The examples listed here would all be prefixed with
+The text in the "example" column of the following table would all be prefixed with
 
 > http://surveyor.gelman.gwu.edu/?q=
 
