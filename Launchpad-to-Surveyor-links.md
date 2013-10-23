@@ -18,5 +18,6 @@ Optionally, use these codes to represent certain characters:
 | Publisher         | publisher:"string"     | publisher:"random house" |[link](http://surveyor.gelman.gwu.edu/?q=publisher:"random house") |
 | Published year    | pubyear:"string"     | pubyear:"2012" |[link](http://surveyor.gelman.gwu.edu/?q=pubyear:"2012") |
 | ISBN    | isbn:"string"     | isbn:"1858941458" |[link](http://surveyor.gelman.gwu.edu/?q=isbn:"1858941458") |
+| ISSN    | issn:"string"     | issn:"0894-6159" |[link](http://surveyor.gelman.gwu.edu/?q=issn:"0894-6159") |
 | Other     |      |   |  |
 | Call Number    | callnumber:"string"     | callnumber:"QA75.A3 v.72 2008" | [link](http://surveyor.gelman.gwu.edu/?q=callnumber:%22QA75.A3%20v.72%202008%22)|
