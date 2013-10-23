@@ -29,7 +29,7 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Finding Aids              | 555                               |              | 
 | Title History             | 580                               |              |
 | Source of Description     | 588                               |              |
-| Notes                     | 500, 501, 504, 507, 530, 546, 547, 550, 586, 590) | 
+| Notes                     | 500, 501, 504, 507, 530, 546, 547, 550, 586, 590 | 
 | Manufacture Numbers       | 028                               |              |
 | Genre                     | 655$a 2nd indicator 4             |              |
 | Other Standard Identifier | 024                               |              |
