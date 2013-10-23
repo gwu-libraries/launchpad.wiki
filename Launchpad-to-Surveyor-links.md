@@ -26,4 +26,4 @@ Optionally, use these codes to represent certain characters:
 So, for example:
 | Label             | Value                                                           |
 | ----------------- | --------------------------------------------------------------- |
-| Authors:          | [link](http://surveyor.gelman.gwu.edu/?q=author:"Roth, Susan L.") |
+| Authors:          | [Roth, Susan L.](http://surveyor.gelman.gwu.edu/?q=author:"Roth, Susan L.")|
