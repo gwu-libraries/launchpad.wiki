@@ -12,4 +12,4 @@ Optionally, use these codes to represent certain characters:
 | Title             | title:"string"         | title:"Theoretical nuclear physics" | [link](http://surveyor.gelman.gwu.edu/?q=title:"Theoretical nuclear physics") |
 | Author            | author:"string"        | author:"henriette avram" | [link](http://http://surveyor.gelman.gwu.edu/?q=author:"henriette avram") |
 | Publisher         | publisher:"string"     | publisher:"random house" |[link](http://surveyor.gelman.gwu.edu/?q=publisher:"random house")
-| Published year    | pubyear:"string"     | pubyear:"random house" |[link](http://surveyor.gelman.gwu.edu/?q=pubyear:"2012")
+| Published year    | pubyear:"string"     | pubyear:"2012" |[link](http://surveyor.gelman.gwu.edu/?q=pubyear:"2012")
