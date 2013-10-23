@@ -6,3 +6,4 @@ This page describes how to create hypertext links on the Launchpad page that wou
 | Type of search    | search syntax          | example                         | link |
 | ----------------- | ---------------------- |-------------------------------- | ---- |
 | Subject           | subjects:"string"      | subjects:"nuclear astrophysics" | [link](http://surveyor.gelman.gwu.edu/?q=subjects:"nuclear astrophysics") |
+| Title             | title:"string"         | title:"Theoretical nuclear physics" | [link](http://surveyor.gelman.gwu.edu/?q=title:"Theoretical nuclear physics") |
