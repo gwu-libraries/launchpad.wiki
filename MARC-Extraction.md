@@ -14,7 +14,7 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Subjects                  | 650, 600, 610, 611, 630, 651, 655 |              |
 | Description               | 300, 516                          |              | 
 | In Collection             | 773                               |              |
-| Notes                     | 500, 501, 502, 504, 507, 508, 511*, 530, 533, 534, 538*, 540, 546, 547, 550, 555, 580, 586, 590) | | 
+| Notes                     | 500, 501, 502, 504, 507, 508, 511*, 530, 533, 534, 538*, 540, 546, 547, 550, 555, 580, 586, 590) | 
 | Summary                   | 520                               |              |
 | Contents                  | 505                               |              |
 | Performers                | 511                               |              |
