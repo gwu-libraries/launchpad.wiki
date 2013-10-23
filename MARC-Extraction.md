@@ -12,7 +12,7 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Publication History       | 362                               |              |
 | Series                    | 440, 800, 8a10, 811, 830          |              |
 | Subjects                  | 650, 600, 610, 611, 630, 651, 655 |              |
-| Description               | 300, 516                          |              | 
+| Description               | 300, 516, 344, 345, 346, 347      |              | 
 | In Collection             | 773                               |              |
 | Thesis/Dissertation       | 502                               |              |
 | Contents                  | 505                               |              |
