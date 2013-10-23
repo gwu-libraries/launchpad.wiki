@@ -92,7 +92,7 @@ Issue: **No CLS request should be shown for GT item that is status DUE(re m14_00
 * Test Case (live): [11734014](http://findit.library.gwu.edu/item/11734014)
 * Test Case (gwfindit-test): [11734014](http://gwfindit-test.wrlc.org/item/11734014)
 
-The page displaying the title "Gone girl : a novel" will have a GT holding DUE 11-08-13. It should not have a Request link in the Consortium Loan column.
+The page displaying the title "Gone girl : a novel" will display. If a GT holding is DUE, it should not have a Request link in the Consortium Loan column.
 
 Issue: **diacritics in title (re m14_001 / m11_002 #277)**
 
