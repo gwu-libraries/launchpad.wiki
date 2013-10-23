@@ -35,3 +35,5 @@ Example page mockup for **Marco Polo : his notebook / by Susan L. Roth**:
 ||[038526495X] (http://surveyor.gelman.gwu.edu/?q=isbn:"038526495X") |
 | Subject:          | [Polo, Marco, 1254-1323?] (http://surveyor.gelman.gwu.edu/?q=subject:"Polo, Marco, 1254-1323?") | 
 | |[China -- Description and travel -- Juvenile literature.] (http://surveyor.gelman.gwu.edu/?q=subject:"China -- Description and travel -- Juvenile literature.") |
+Description: | [32] p. : ill., maps ; 23 x 28 cm. |
+Summary: | Marco Polo's travels are recorded in an authentic looking diary and scrapbook such as the great explorer might have kept. |
