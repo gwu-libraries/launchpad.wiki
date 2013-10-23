@@ -29,13 +29,13 @@ Example page mockup for **Marco Polo : his notebook / by Susan L. Roth**:
 
 | Label             | Value                                                           |
 | ----------------- | --------------------------------------------------------------- |
-| Authors:          | [Roth, Susan L.](http://surveyor.gelman.gwu.edu/?q=author:"Roth, Susan L.")|
-| Other authors:    | [Joan G. Sugarman Outstanding Book Award Collection.] ((http://surveyor.gelman.gwu.edu/?q=author:"Joan G. Sugarman Outstanding Book Award Collection.")|
+| Author(s):          | [Roth, Susan L.](http://surveyor.gelman.gwu.edu/?q=author:"Roth, Susan L.")|
+|  | [Joan G. Sugarman Outstanding Book Award Collection.] ((http://surveyor.gelman.gwu.edu/?q=author:"Joan G. Sugarman Outstanding Book Award Collection.")|
 | Imprint:          | New York : [Doubleday](http://surveyor.gelman.gwu.edu/?q=publisher:"Doubleday"), 1990. |
 | Edition:          | 1st ed. in USA. |
 | ISBN:             | [0385265557 (lib. bdg.)](http://surveyor.gelman.gwu.edu/?q=isbn:"0385265557%20%28lib. bdg.%29") |
 ||[038526495X] (http://surveyor.gelman.gwu.edu/?q=isbn:"038526495X") |
-| Subject:          | [Polo, Marco, 1254-1323?] (http://surveyor.gelman.gwu.edu/?q=subject:"Polo, Marco, 1254-1323?") | 
+| Subject(s):          | [Polo, Marco, 1254-1323?] (http://surveyor.gelman.gwu.edu/?q=subject:"Polo, Marco, 1254-1323?") | 
 | |[China -- Description and travel -- Juvenile literature.] (http://surveyor.gelman.gwu.edu/?q=subject:"China -- Description and travel -- Juvenile literature.") |
 Description: | [32] p. : ill., maps ; 23 x 28 cm. |
 Summary: | Marco Polo's travels are recorded in an authentic looking diary and scrapbook such as the great explorer might have kept. |
