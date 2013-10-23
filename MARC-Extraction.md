@@ -14,11 +14,22 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Subjects                  | 650, 600, 610, 611, 630, 651, 655 |              |
 | Description               | 300, 516                          |              | 
 | In Collection             | 773                               |              |
-| Notes                     | 500, 501, 502, 504, 507, 508, 511*, 530, 533, 534, 538*, 540, 546, 547, 550, 555, 580, 586, 590) | 
-| Summary                   | 520                               |              |
+| Thesis/Dissertation       | 502                               |              |
 | Contents                  | 505                               |              |
+| Production Credits        | 508                               |              |
+| Citation                  | 510                               |              |
 | Performers                | 511                               |              |
+| Summary                   | 520                               |              |
+| Reproduction              | 533                               |              |
+| Original Version          | 534                               |              |
+| Funding / Sponsors        | 536                               |              |
 | System Requirements       | 538                               |              |
+| Terms of Usage            | 540                               |              |
+| Copyright Information     | 542                               |              |
+| Finding Aids              | 555                               |              | 
+| Title History             | 580                               |              |
+| Source of Description     | 588                               |              |
+| Notes                     | 500, 501, 504, 507, 530, 546, 547, 550, 586, 590) | 
 | Manufacture Numbers       | 028                               |              |
 | Genre                     | 655$a 2nd indicator 4             |              |
 | Other Standard Identifier | 024                               |              |
