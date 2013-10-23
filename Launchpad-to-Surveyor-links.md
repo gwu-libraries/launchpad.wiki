@@ -30,7 +30,7 @@ Example page mockup for **Marco Polo : his notebook / by Susan L. Roth**:
 | Label             | Value                                                           |
 | ----------------- | --------------------------------------------------------------- |
 | Author(s):          | [Roth, Susan L.](http://surveyor.gelman.gwu.edu/?q=author:"Roth, Susan L.")|
-|  | [Joan G. Sugarman Outstanding Book Award Collection.] ((http://surveyor.gelman.gwu.edu/?q=author:"Joan G. Sugarman Outstanding Book Award Collection.")|
+|  | [Joan G. Sugarman Outstanding Book Award Collection.] (http://surveyor.gelman.gwu.edu/?q=author:"Joan G. Sugarman Outstanding Book Award Collection.")|
 | Imprint:          | New York : [Doubleday](http://surveyor.gelman.gwu.edu/?q=publisher:"Doubleday"), 1990. |
 | Edition:          | 1st ed. in USA. |
 | ISBN:             | [0385265557 (lib. bdg.)](http://surveyor.gelman.gwu.edu/?q=isbn:"0385265557%20%28lib. bdg.%29") |
