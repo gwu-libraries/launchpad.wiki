@@ -23,7 +23,8 @@ Optionally, use these codes to represent certain characters:
 | Other     |      | but should not use call num on bib record   |  |
 | Call Number    | callnumber:"string"     | callnumber:"QA75.A3 v.72 2008" | [link](http://surveyor.gelman.gwu.edu/?q=callnumber:%22QA75.A3%20v.72%202008%22)|
 
-So, for example:
+Example page mockup:
+
 | Label             | Value                                                           |
 | ----------------- | --------------------------------------------------------------- |
 | Authors:          | [Roth, Susan L.](http://surveyor.gelman.gwu.edu/?q=author:"Roth, Susan L.")|
