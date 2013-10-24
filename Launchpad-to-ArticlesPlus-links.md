@@ -15,4 +15,5 @@ Optionally, use these codes to represent certain characters:
 | Type of search    | search syntax          | example                         | link |
 | ----------------- | ---------------------- |-------------------------------- | ---- |
 | Title             | title:"term1+term2"   | title:"envisioning+information" | [link](http://gw.summon.serialssolutions.com/search?s.fvf%5B%5D=ContentType%2CNewspaper+Article%2Ct&s.q=title%3A%22envisioning+information%22) |
+| Author             | author:"name1+name2" | author:"tufte, edward r., 1942" | [link](http://gw.summon.serialssolutions.com/search?s.dym=false&s.q=Author:"Tufte+Edward+R.+1942") |
 | Subject            | SubjectTerms:"term1+term2" | SubjectTerms:"visual+communication" | [link](http://gw.summon.serialssolutions.com/search?s.q=SubjectTerms%3A%22visual+communication%22)
