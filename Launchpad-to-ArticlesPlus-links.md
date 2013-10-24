@@ -9,8 +9,9 @@ Use a plus symbol (+) to represent spacing between search terms.
 Optionally, use these codes to represent certain characters:
 * %20 space characters
 * %22 quote
+* %3A colon
 
 
 | Type of search    | search syntax          | example                         | link |
 | ----------------- | ---------------------- |-------------------------------- | ---- |
-| Title             | title=%3A%22title%22   | envisioning information         | [link](http://gw.summon.serialssolutions.com/search?s.fvf%5B%5D=ContentType%2CNewspaper+Article%2Ct&s.q=title%3A%22envisioning+information%22) |
+| Title             | title:"term1+term2"   | title:"envisioning+information" | [link](http://gw.summon.serialssolutions.com/search?s.fvf%5B%5D=ContentType%2CNewspaper+Article%2Ct&s.q=title%3A%22envisioning+information%22) |
