@@ -36,6 +36,6 @@ Example page mockup for **Marco Polo : his notebook / by Susan L. Roth**:
 | ISBN:             | [0385265557](http://gw.summon.serialssolutions.com/search?s.q=isbn:"0385265557")(lib. bdg.) |
 ||[038526495X] (http://gw.summon.serialssolutions.com/search?s.q=isbn:"038526495X")  |
 | Subject(s):          | [Polo, Marco, 1254-1323?] (http://gw.summon.serialssolutions.com/search?s.q=subjectterms:"Polo,+Marco,+1254-1323?") | 
-| |[China -- Description and travel -- Juvenile literature.] (http://gw.summon.serialssolutions.com/search?s.q=subjectterm:"China+--+Description+and+travel+--+Juvenile+literature.") |
+| |[China -- Description and travel -- Juvenile literature.] (http://gw.summon.serialssolutions.com/search?s.q=subjectterms:"China+--+Description+and+travel+--+Juvenile+literature.") |
 Description: | [32] p. : ill., maps ; 23 x 28 cm. |
 Summary: | Marco Polo's travels are recorded in an authentic looking diary and scrapbook such as the great explorer might have kept. |
