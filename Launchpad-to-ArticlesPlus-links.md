@@ -1,6 +1,6 @@
 This page describes how to create hypertext links on the Launchpad page that would trigger a **search in ArticlesPlus (Summon).** 
 
-The text in the "example" column of the following table the URL prefix is
+The text in the "example" column of the following table has the URL prefix 
 
 > http://gw.summon.serialssolutions.com/search?s.q=
 
