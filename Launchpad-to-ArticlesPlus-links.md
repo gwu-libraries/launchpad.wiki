@@ -30,10 +30,9 @@ Example page mockup for **Marco Polo : his notebook / by Susan L. Roth**:
 | Label             | Value                                                           |
 | ----------------- | --------------------------------------------------------------- |
 | Author(s):          | [Roth, Susan L.](http://gw.summon.serialssolutions.com/search?s.q=Author:"Roth,+Susan")|
-|  | [Joan G. Sugarman Outstanding Book Award Collection.] (http://gw.summon.serialssolutions.com/search?s.q=author:"Joan+G.+Sugarman+Outstanding+Book+Award+Collection.")|
-| Imprint:          | New York : [Doubleday](http://surveyor.gelman.gwu.edu/?q=publisher:"Doubleday"), 1990. |
+| Imprint:          | New York : Doubleday, 1990. |
 | Edition:          | 1st ed. in USA. |
-| ISBN:             | [0385265557 (lib. bdg.)](http://surveyor.gelman.gwu.edu/?q=isbn:"0385265557%20%28lib. bdg.%29") |
+| ISBN:             | [0385265557 (lib. bdg.)](http://gw.summon.serialssolutions.com/search?s.q=isbn:"0385265557%20%28lib. bdg.%29") |
 ||[038526495X] (http://surveyor.gelman.gwu.edu/?q=isbn:"038526495X") |
 | Subject(s):          | [Polo, Marco, 1254-1323?] (http://surveyor.gelman.gwu.edu/?q=subject:"Polo, Marco, 1254-1323?") | 
 | |[China -- Description and travel -- Juvenile literature.] (http://surveyor.gelman.gwu.edu/?q=subject:"China -- Description and travel -- Juvenile literature.") |
