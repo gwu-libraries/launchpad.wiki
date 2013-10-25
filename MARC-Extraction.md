@@ -10,7 +10,7 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Copyright Date            | 264$c with 2nd indicator 4        |              |
 | Current Frequency         | 310, 321, 362                     |              |
 | Publication History       | 362                               |              |
-| Series                    | 440, 800, 8a10, 811, 830          |              |
+| Series                    | 440, 800, 810, 811, 830           |              |
 | Subjects                  | 650, 600, 610, 611, 630, 651, 655 |              |
 | Description               | 300, 516, 344, 345, 346, 347      |              | 
 | In Collection             | 773                               |              |
