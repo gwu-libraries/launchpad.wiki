@@ -21,7 +21,7 @@ Optionally, use these codes to represent certain characters:
 | Title             | title:"term1+term2"   | title:"envisioning+information" | [link](http://gw.summon.serialssolutions.com/search?s.q=title:"envisioning+information") |
 | Author             | author:"name1+name2" | author:"tufte,+edward+r.,+1942" | [link](http://gw.summon.serialssolutions.com/search?s.q=Author:"Tufte+Edward+R.+1942") |
 | Subject            | SubjectTerms:"term1+term2" | SubjectTerms:"visual+communication" | [link](http://gw.summon.serialssolutions.com/search?s.q=SubjectTerms:"visual+communication") |
-| Subject            | When "--" are included, use AND | subjectterms:"china" AND subjectterms:"description and travel" AND subjectterms:"juvenile literature" |[link](http://gw.summon.serialssolutions.com/search?s.q=subjectterms%3A%22china%22+AND+subjectterms%3A%22description+and+travel%22+AND+subjectterms%3A%22juvenile+literature%22) |
+| Subject            | When "--" are included, use AND subjectterms: | subjectterms:"china" AND subjectterms:"description and travel" AND subjectterms:"juvenile literature" |[link](http://gw.summon.serialssolutions.com/search?s.q=subjectterms%3A%22china%22+AND+subjectterms%3A%22description+and+travel%22+AND+subjectterms%3A%22juvenile+literature%22) |
 | ISBN               | isbn:"isbnvalue" | isbn:"0961392126" | [link](http://gw.summon.serialssolutions.com/search?s.q=isbn:"0961392126") |
 | | just the number | | |
 | ISSN               | issn:"issnvalue" | issn:"0004-3249" | [link](http://gw.summon.serialssolutions.com/search?s.q=issn%3A%220004-3249%22) |
