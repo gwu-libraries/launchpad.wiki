@@ -1,4 +1,4 @@
-This page describes how to create hypertext links on the Launchpad page that would trigger a **search in Surveyor.** 
+This page describes how to create hypertext links on the Launchpad page that would trigger a **search in Surveyor.** The links would be included on some parts of the full bibliographic record display.
 
 The text in the "example" column of the following table would all be prefixed with
 
