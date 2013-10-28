@@ -1,4 +1,5 @@
 > This page status is: **complete**. It covers m9 through m14_004.
+> Issue numbers enclosed in square brackets [ ] can be tested using an automated tool.
 
 ## Release: All
 Feature: **Launchpad displays non-Roman character sets**. 
@@ -9,7 +10,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
 ### m#	Issues
-* **14_004** = [248] . [278] . [372] . 388 . 393 . [394] . [395] . [396] . 397 
+* **14_004** = [248] . [278] . [372] . [394] . [395] . [396] . 397 . 388 . 393
 * **14_003** = 358 . 367 . 369 . 370 . [371] . [372] . 373 . [374] . 385 . 388 . 390 
 * **14_002** = 380 . 379 . 378 . 377 . 376
 * **14_001** = 363 . 362 . 360 . 354 . 353 . 350 . 348 . 347 . 346 . [344] . 343 . 340 . 339 . 338 . 337 . 329 . 328 . 327 . 286 . 248
