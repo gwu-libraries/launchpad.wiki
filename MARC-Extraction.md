@@ -7,11 +7,11 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Other Authors             | [700](http://gwdev-edsu.wrlc.org/item/62111),  [710](http://gwdev-edsu.wrlc.org/item/62114),  [711](http://gwdev-edsu.wrlc.org/item/62790) |
 | Earlier Title             | [247](http://gwdev-edsu.wrlc.org/item/211111),  [780](http://gwdev-edsu.wrlc.org/item/82003) |
 | Title Changed To          | [785](http://gwdev-edsu.wrlc.org/item/158066), 
-| Copyright Date            | 264$c ~~with 2nd indicator 4~~|
+| Copyright Date            | 264$c ~~with 2nd indicator 4~~(MC)|
 | Current Frequency         | [310](http://gwdev-edsu.wrlc.org/item/65535),  [321](http://gwdev-edsu.wrlc.org/item/65535),  [362](http://gwdev-edsu.wrlc.org/item/65535) |
 | Publication History       | [362](http://gwdev-edsu.wrlc.org/item/65535) |
 | Series                    | [440](http://gwdev-edsu.wrlc.org/item/62463),  [800](http://gwdev-edsu.wrlc.org/item/62133),  [810](http://gwdev-edsu.wrlc.org/item/62168),  [811](http://gwdev-edsu.wrlc.org/item/62774),  [830](http://gwdev-edsu.wrlc.org/item/62111) |
-| Subjects                  | [650](http://gwdev-edsu.wrlc.org/item/62111),  [600](http://gwdev-edsu.wrlc.org/item/62115),  [610](http://gwdev-edsu.wrlc.org/item/62115),  [630](http://gwdev-edsu.wrlc.org/item/62247),  [651](http://gwdev-edsu.wrlc.org/item/62111),  655 |
+| Subjects                  | [650](http://gwdev-edsu.wrlc.org/item/62111),  [600](http://gwdev-edsu.wrlc.org/item/62115),  [610](http://gwdev-edsu.wrlc.org/item/62115),  [630](http://gwdev-edsu.wrlc.org/item/62247),  [651](http://gwdev-edsu.wrlc.org/item/62111),  ~~655~~(MC) |
 | Description               | [300](http://gwdev-edsu.wrlc.org/item/62111), [516](http://gwdev-edsu.wrlc.org/item/403890), [344](http://gwdev-edsu.wrlc.org/item/13307050), 345, [346](http://gwdev-edsu.wrlc.org/item/13307050),  [347](http://gwdev-edsu.wrlc.org/item/13307896) |
 | In Collection             | [773](http://gwdev-edsu.wrlc.org/item/206538), 
 | Thesis/Dissertation       | [502](http://gwdev-edsu.wrlc.org/item/63568) |
@@ -31,10 +31,10 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Source of Description     | [588](http://gwdev-edsu.wrlc.org/item/78827) |
 | Notes                     | [500](http://gwdev-edsu.wrlc.org/item/62112),  [501](http://gwdev-edsu.wrlc.org/item/78474),  [504](http://gwdev-edsu.wrlc.org/item/62111),  [507](http://gwdev-edsu.wrlc.org/item/211752),  [530](http://gwdev-edsu.wrlc.org/item/62354),  [546](http://gwdev-edsu.wrlc.org/item/67469),  [547](http://gwdev-edsu.wrlc.org/item/437869),  [550](http://gwdev-edsu.wrlc.org/item/158066),  [586](http://gwdev-edsu.wrlc.org/item/85470) |
 | Manufacture Numbers       | [028](http://gwdev-edsu.wrlc.org/item/101713) |
-| Genre                     | 655$a 2nd indicator 4 |
+| Genre                     | 655$a ~~2nd indicator 4~~(MC) |
 | Other Standard Identifier | [024](http://gwdev-edsu.wrlc.org/item/63021) |
 | Publisher Number          | [028](http://gwdev-edsu.wrlc.org/item/101713) |
-| Cataloging Source         | [040](http://gwdev-edsu.wrlc.org/item/62111) |
+| ~~Cataloging Source~~(MC)         | [040](http://gwdev-edsu.wrlc.org/item/62111) |
 | Geographic Area           | [043](http://gwdev-edsu.wrlc.org/item/62117) |
 | OCLC Code                 | [049](http://gwdev-edsu.wrlc.org/item/62111) |
 | DDC                       | [082](http://gwdev-edsu.wrlc.org/item/62112) |
