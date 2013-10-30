@@ -12,7 +12,8 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Publication History       | [362](http://findit.library.gwu.edu/item/65535) |
 | Series                    | [440](http://findit.library.gwu.edu/item/62463),  [800](http://findit.library.gwu.edu/item/62133),  [810](http://findit.library.gwu.edu/item/62168),  [811](http://findit.library.gwu.edu/item/62774),  [830](http://findit.library.gwu.edu/item/62111) |
 | Subjects                  | [650](http://findit.library.gwu.edu/item/62111),  [600](http://findit.library.gwu.edu/item/62115),  [610](http://findit.library.gwu.edu/item/62115),  [630](http://findit.library.gwu.edu/item/62247),  [651](http://findit.library.gwu.edu/item/62111),  655 |
-| Description               | [300](http://findit.library.gwu.edu/item/62111),  [516](http://findit.library.gwu.edu/item/403890),  [344](http://findit.library.gwu.edu/item/13307050),  345 [346](http://findit.library.gwu.edu/item/13307050),  [347](http://findit.library.gwu.edu/item/13307896) |
+| Description               | [300](http://findit.library.gwu.edu/item/62111),
+[516](http://findit.library.gwu.edu/item/403890), [344](http://findit.library.gwu.edu/item/13307050), 345, [346](http://findit.library.gwu.edu/item/13307050),  [347](http://findit.library.gwu.edu/item/13307896) |
 | In Collection             | [773](http://findit.library.gwu.edu/item/206538), 
 | Thesis/Dissertation       | [502](http://findit.library.gwu.edu/item/63568) |
 | Contents                  | [505](http://findit.library.gwu.edu/item/62139) |
