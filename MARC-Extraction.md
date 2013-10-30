@@ -7,7 +7,7 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Other Authors             | [700](http://gwdev-edsu.wrlc.org/item/62111),  [710](http://gwdev-edsu.wrlc.org/item/62114),  [711](http://gwdev-edsu.wrlc.org/item/62790) |
 | Earlier Title             | [247](http://gwdev-edsu.wrlc.org/item/211111),  [780](http://gwdev-edsu.wrlc.org/item/82003) |
 | Title Changed To          | [785](http://gwdev-edsu.wrlc.org/item/158066), 
-| Copyright Date            | 264$c ~~with 2nd indicator 4 ~~|
+| Copyright Date            | 264$c ~~with 2nd indicator 4~~|
 | Current Frequency         | [310](http://gwdev-edsu.wrlc.org/item/65535),  [321](http://gwdev-edsu.wrlc.org/item/65535),  [362](http://gwdev-edsu.wrlc.org/item/65535) |
 | Publication History       | [362](http://gwdev-edsu.wrlc.org/item/65535) |
 | Series                    | [440](http://gwdev-edsu.wrlc.org/item/62463),  [800](http://gwdev-edsu.wrlc.org/item/62133),  [810](http://gwdev-edsu.wrlc.org/item/62168),  [811](http://gwdev-edsu.wrlc.org/item/62774),  [830](http://gwdev-edsu.wrlc.org/item/62111) |
