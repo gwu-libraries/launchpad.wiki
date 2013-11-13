@@ -29,6 +29,16 @@ Feature: **Launchpad displays non-Roman character sets**.
 ## Release: m14_004 
 Release Date: October 18, 2013
 This release continues to address problems found during testing after m13. Most issues have more than related issue from previous releases.
+Issue: **fix the sid truncation issue, added tests, fix 373**
+
+* References: [Issue **388**](https://github.com/gwu-libraries/launchpad/issues/388) and **373**
+
+* Test Case (live): [EBSCO link](http://findit.library.gwu.edu/log?L=UZ4UG4LZ9G&D=TN5&J=IEEECOMMAG&P=Link&U=http%3A%2F%2Ffindit.library.gwu.edu%2Fitem%2F2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
+
+* Test Case (gwfindit-test): [EBSCO link](http://gwfindit-test.wrlc.org/item/2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
+
+The page with the title "IEEE Communications Society " displays. Click the link at the bottom of the page that says 'Request a copy from another library'; login to WRLC; The field on the ILL form "Where did you find this item cited?" should end with ":GWLP"
+
 
 #### The following m14_004 tests can be done with the launchpad-autotest scripts. 
 It is not necessary to perform these tests from here.
@@ -49,15 +59,7 @@ Issue: **JSON for some bibs is not displayed because of unicode decode errors**
 
 The page with the title "Arithmetic of finite fields" displays. 
 
-Issue: **fix the sid truncation issue, added tests, fix 373**
 
-* References: [Issue **388**](https://github.com/gwu-libraries/launchpad/issues/388) and **373**
-
-* Test Case (live): [EBSCO link](http://findit.library.gwu.edu/log?L=UZ4UG4LZ9G&D=TN5&J=IEEECOMMAG&P=Link&U=http%3A%2F%2Ffindit.library.gwu.edu%2Fitem%2F2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
-
-* Test Case (gwfindit-test): [EBSCO link](http://gwfindit-test.wrlc.org/item/2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
-
-The page with the title "IEEE Communications Society " displays. Click the link at the bottom of the page that says 'Request a copy from another library'; login to WRLC; The field on the ILL form "Where did you find this item cited?" should end with ":GWLP"
 
 Issue: **handle errors better - log before redirect**
 
