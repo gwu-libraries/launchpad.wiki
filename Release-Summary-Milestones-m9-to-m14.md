@@ -29,6 +29,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 ## Release: m14_004 
 Release Date: October 18, 2013
 This release continues to address problems found during testing after m13. Most issues have more than related issue from previous releases.
+
 Issue: **fix the sid truncation issue, added tests, fix 373**
 
 * References: [Issue **388**](https://github.com/gwu-libraries/launchpad/issues/388) and **373**
@@ -39,6 +40,10 @@ Issue: **fix the sid truncation issue, added tests, fix 373**
 
 The page with the title "IEEE Communications Society " displays. Click the link at the bottom of the page that says 'Request a copy from another library'; login to WRLC; The field on the ILL form "Where did you find this item cited?" should end with ":GWLP"
 
+Issue: **handle errors better - log before redirect**
+
+* References: [Issue **393**](https://github.com/gwu-libraries/launchpad/issues/393) and **397**
+_Check with Dan C. regarding test cases._
 
 #### The following m14_004 tests can be done with the launchpad-autotest scripts. 
 It is not necessary to perform these tests from here.
@@ -58,13 +63,6 @@ Issue: **JSON for some bibs is not displayed because of unicode decode errors**
 * Test Case (gwfindit-test): [7765894.json](http://gwfindit-test.wrlc.org/item/7765894.json)
 
 The page with the title "Arithmetic of finite fields" displays. 
-
-
-
-Issue: **handle errors better - log before redirect**
-
-* References: [Issue **393**](https://github.com/gwu-libraries/launchpad/issues/393) and **397**
-_Check with Dan C. regarding test cases._
 
 Issue: **fix related lccn bibs**
 
