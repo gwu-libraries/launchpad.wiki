@@ -167,7 +167,36 @@ Feature: **Add google analytics to track clicks on the CLS and ILL links**
 
 The title "Mathematics international" will display. The google analytic tracking method will appear in the html source view, on the ILL link. It will include "['Document Delivery', 'Interlibrary Loan', 'as'] and on the CLS link it will include "['Document Delivery', 'CLS', 'as']
 
+Feature: **write up release / testing notes for m14** 
+
+Reference: [Issue 346](https://github.com/gwu-libraries/launchpad/issues/346)
+_Nothing to test_. Ticket resolved by the file you are reading now.
+
+Feature: **code cleanup** 
+
+Reference: [Issue 343](https://github.com/gwu-libraries/launchpad/issues/343)
+_Nothing to test_. Multiple code changes including new z3950 class, key name changes for z3950 server setting, etc.
+
+Feature: **shorten ILLiad/OCLC source ID field**
+
+* Reference: [Issue **340**](https://github.com/gwu-libraries/launchpad/issues/340) and **347**
+* Test Case (live):  [OpenURL Request](http://findit.library.gwu.edu/item/3284365?genre=article&issn=01644297&title=Arizona+State+Law+Journal&volume=1974&issue=&date=19740101&atitle=Closing+the+gap%3a+protection+for+mobile+home+owners.&spage=101&pages=101-127&sid=EBSCO:Index+to+Legal+Periodicals+Retrospective%3a+1908-1981+&#40;H.W.+Wilson&#41;&aulast=#) 
+* Test Case (test):  [OpenURL Request](http://gwfindit-test.wrlc.org/item/3284365?genre=article&issn=01644297&title=Arizona+State+Law+Journal&volume=1974&issue=&date=19740101&atitle=Closing+the+gap%3a+protection+for+mobile+home+owners.&spage=101&pages=101-127&sid=EBSCO:Index+to+Legal+Periodicals+Retrospective%3a+1908-1981+&#40;H.W.+Wilson&#41;&aulast=#)
+
+The title 'Arizona State law journal' will display. Click the ILL request link at the bottom of the page, 'Request a copy from another Library'. Login if necessary. The ILL form will appear. Near the end of the request form, a field will contain a shorter string for EBSCO, instead of 'EBSCO:Index to Legal Periodicals Retrospective: 1908-1981 (H.W. Wilson):GWLaunchpad'.
+
+Feature: **replace availability status 'Discharged' with 'Recently Returned'**
+
+* Reference: [Issue 286](https://github.com/gwu-libraries/launchpad/issues/286)
+The following bibid  was Discharged as of October 18, 2013. _They might be in a new status by the time this ticket is being tested_. After the change is applied, the wording 'Recently Returned' will be displayed.
+12528446, 13207100, 13152106
+
+The issue contains an SQL query that can be run to identify some Discharged items.
+
 Feature: **Bug fix: not found in link to GT-held online text**
+
+#### The following m14_001 tests can be done with the launchpad-autotest scripts. 
+It is not necessary to perform these tests from here.
 
 * Reference: [Issue 350](https://github.com/gwu-libraries/launchpad/issues/350)
 * Test Case (live): [2472439](http://findit.library.gwu.edu/item/2472439)
@@ -183,16 +212,6 @@ Feature: **CLS should be false when permanent location contains MEDIA LAB**
 
 A page displaying the equipment "Tripod" displays. There should not be a CLS Request link.
 
-Feature: **write up release / testing notes for m14** 
-
-Reference: [Issue 346](https://github.com/gwu-libraries/launchpad/issues/346)
-_Nothing to test_. Ticket resolved by the file you are reading now.
-
-Feature: **code cleanup** 
-
-Reference: [Issue 343](https://github.com/gwu-libraries/launchpad/issues/343)
-_Nothing to test_. Multiple code changes including new z3950 class, key name changes for z3950 server setting, etc.
-
 Feature: **Change link text to WRLC Catalog**
 
 * Reference: [Issue **344**](https://github.com/gwu-libraries/launchpad/issues/344) and **353**
@@ -200,14 +219,6 @@ Feature: **Change link text to WRLC Catalog**
 * Test Case (gwfindit-test): [11880965](http://gwfindit-test.wrlc.org/item/11880965)
 
 After the change is applied, the wording 'View detailed description of this title in the Aladin Catalog' will change to 'View detailed description of this title in the WRLC Catalog'
-
-Feature: **shorten ILLiad/OCLC source ID field**
-
-* Reference: [Issue **340**](https://github.com/gwu-libraries/launchpad/issues/340) and **347**
-* Test Case (live):  [OpenURL Request](http://findit.library.gwu.edu/item/3284365?genre=article&issn=01644297&title=Arizona+State+Law+Journal&volume=1974&issue=&date=19740101&atitle=Closing+the+gap%3a+protection+for+mobile+home+owners.&spage=101&pages=101-127&sid=EBSCO:Index+to+Legal+Periodicals+Retrospective%3a+1908-1981+&#40;H.W.+Wilson&#41;&aulast=#) 
-* Test Case (test):  [OpenURL Request](http://gwfindit-test.wrlc.org/item/3284365?genre=article&issn=01644297&title=Arizona+State+Law+Journal&volume=1974&issue=&date=19740101&atitle=Closing+the+gap%3a+protection+for+mobile+home+owners.&spage=101&pages=101-127&sid=EBSCO:Index+to+Legal+Periodicals+Retrospective%3a+1908-1981+&#40;H.W.+Wilson&#41;&aulast=#)
-
-The title 'Arizona State law journal' will display. Click the ILL request link at the bottom of the page, 'Request a copy from another Library'. Login if necessary. The ILL form will appear. Near the end of the request form, a field will contain a shorter string for EBSCO, instead of 'EBSCO:Index to Legal Periodicals Retrospective: 1908-1981 (H.W. Wilson):GWLaunchpad'.
 
 Feature: **update Readme instructions for new GW VMs, Python 2.7**
 
@@ -256,14 +267,6 @@ Feature: **add 020Z to local_settings ISBN lookup index list**
 * Test Case (gwfindit-test): [5906202](http://gwfindit-test.wrlc.org/item/5906202) 
 
 The page with the title 'The Mexico City reader' will be displayed. In addition to print copies at GW, AU, GM, and GT, a WRLC Shared Electronic Book should be included in the holdings.
-
-Feature: **replace availability status 'Discharged' with 'Recently Returned'**
-
-* Reference: [Issue 286](https://github.com/gwu-libraries/launchpad/issues/286)
-The following bibid  was Discharged as of October 18, 2013. _They might be in a new status by the time this ticket is being tested_. After the change is applied, the wording 'Recently Returned' will be displayed.
-12528446, 13207100, 13152106
-
-The issue contains an SQL query that can be run to identify some Discharged items.
 
 Feature: **use the LCCN to find related bibs**
 
