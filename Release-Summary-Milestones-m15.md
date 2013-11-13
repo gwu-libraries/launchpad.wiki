@@ -2,7 +2,7 @@
 Release Date: November xx, 2013
 This release primarily focused on adding the bibliographic details
 
-* **15_001** = 365 . 403 . 415 . 389 . 180 . 409 . 416 . 400 . 
+* **15_001** = 389 . 365 . 403 . 413 . 180 . 409 . 416 . 400 . 
 
 Issue: **improve print view**
 * References: [Issue **389**](https://github.com/gwu-libraries/launchpad/issues/389)
