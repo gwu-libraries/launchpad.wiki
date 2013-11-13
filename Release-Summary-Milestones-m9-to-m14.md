@@ -56,27 +56,28 @@ It is not necessary to perform these tests from here.
 
 >The only thing that records 823422 and 4407272 have in common is an LCCN value. The page with the title >"The love of the Sacred Heart" displays. There are holdings from Catholic and Georgetown.
 
-Issue: **JSON for some bibs is not displayed because of unicode decode errors**
+>Issue: **JSON for some bibs is not displayed because of unicode decode errors**
 
-* References: [Issue **278**](https://github.com/gwu-libraries/launchpad/issues/278) and **395**
-* Test Case (gwfindit-prod): [7765894.json](http://gwfindit-prod.wrlc.org/item/7765894.json)
-* Test Case (gwfindit-test): [7765894.json](http://gwfindit-test.wrlc.org/item/7765894.json)
+>* References: [Issue **278**](https://github.com/gwu-libraries/launchpad/issues/278) and **395**
+>* Test Case (gwfindit-prod): [7765894.json](http://gwfindit-prod.wrlc.org/item/7765894.json)
+>* Test Case (gwfindit-test): [7765894.json](http://gwfindit-test.wrlc.org/item/7765894.json)
 
-The page with the title "Arithmetic of finite fields" displays. 
+>The page with the title "Arithmetic of finite fields" displays. 
 
-Issue: **fix related lccn bibs**
+>Issue: **fix related lccn bibs**
 
-* References: [Issue **394**](https://github.com/gwu-libraries/launchpad/issues/394) fixes **248**
-* Test Case (gwfindit-prod): [823422](http://gwfindit-prod.wrlc.org/item/823422)
-* Test Case (gwfindit-test): [823422](http://gwfindit-test.wrlc.org/item/823422)
+>* References: [Issue **394**](https://github.com/gwu-libraries/launchpad/issues/394) fixes **248**
+>* Test Case (gwfindit-prod): [823422](http://gwfindit-prod.wrlc.org/item/823422)
+>* Test Case (gwfindit-test): [823422](http://gwfindit-test.wrlc.org/item/823422)
 
-Issue: **fixed bad chars in isbn values using clean_isbn()** fixes 372 
+>Issue: **fixed bad chars in isbn values using clean_isbn()** fixes 372 
 
-* References: [Issue **396**](https://github.com/gwu-libraries/launchpad/issues/396) fixes **372**
-* Test Case (live): [12280154](http://findit.library.gwu.edu/item/12280154)
-* Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154)
+>* References: [Issue **396**](https://github.com/gwu-libraries/launchpad/issues/396) fixes **372**
+>* Test Case (live): [12280154](http://findit.library.gwu.edu/item/12280154)
+>* Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154)
 
-Another case of bad data, After work-around is in place, the page with the title "Des débuts qui comptent!" displays with no problem around the French diacritics.
+>Another case of bad data, After work-around is in place, the page with the title "Des débuts qui 
+>comptent!" displays with no problem around the French diacritics.
 
 
 ## Release: m14_003 
@@ -95,38 +96,43 @@ The page with the title "IEEE Communications Society " displays. Click the link 
 #### The following m14_003 tests can be done with the launchpad-autotest scripts. 
 It is not necessary to perform these tests from here.
 
-Issue: **fix invalid matching on OCLC number (caused by 035A containing GM Voyager bibid)**
+>Issue: **fix invalid matching on OCLC number (caused by 035A containing GM Voyager bibid)**
 
-* References: [Issue **374**](https://github.com/gwu-libraries/launchpad/issues/374) and **358** and **390**
-* Test Case (live): [7239079](http://findit.library.gwu.edu/item/7239079)
-* Test Case (gwfindit-test): [7239079](http://gwfindit-test.wrlc.org/item/7239079)
+>* References: [Issue **374**](https://github.com/gwu-libraries/launchpad/issues/374) and **358** and **390**
+>* Test Case (live): [7239079](http://findit.library.gwu.edu/item/7239079)
+>* Test Case (gwfindit-test): [7239079](http://gwfindit-test.wrlc.org/item/7239079)
 
-When working correctly, the result set will display the title "Science and the university" with holdings only at GW and GM. Previously it incorrectly included a holding from AU having a call number beginning with AS4.
+>When working correctly, the result set will display the title "Science and the university" with holdings 
+>only at GW and GM. Previously it incorrectly included a holding from AU having a call number beginning 
+>with AS4.
 
-Issue: **No CLS request should be shown for GT item that is status DUE(re m14_001 #350)**
+>Issue: **No CLS request should be shown for GT item that is status DUE(re m14_001 #350)**
 
-* References: [Issue **367**](https://github.com/gwu-libraries/launchpad/issues/367) and **385** and **350**
-* Test Case (live): [11734014](http://findit.library.gwu.edu/item/11734014)
-* Test Case (gwfindit-test): [11734014](http://gwfindit-test.wrlc.org/item/11734014)
+>* References: [Issue **367**](https://github.com/gwu-libraries/launchpad/issues/367) and **385** and **350**
+>* Test Case (live): [11734014](http://findit.library.gwu.edu/item/11734014)
+>* Test Case (gwfindit-test): [11734014](http://gwfindit-test.wrlc.org/item/11734014)
 
-The page displaying the title "Gone girl : a novel" will display. If a GT holding is DUE, it should not have a Request link in the Consortium Loan column.
+>The page displaying the title "Gone girl : a novel" will display. If a GT holding is DUE, it should not >have a Request link in the Consortium Loan column.
 
-Issue: **diacritics in title (re m14_001 / m11_002 #277)**
+>Issue: **diacritics in title (re m14_001 / m11_002 #277)**
 
-* References: [Issue **368**](https://github.com/gwu-libraries/launchpad/issues/368) and **369** and **370** and **277**
-* Test Case (live): [7765474](http://findit.library.gwu.edu/item/7765474)
-* Test Case (gwfindit-test): [7765474](http://gwfindit-test.wrlc.org/item/7765474)
+>* References: [Issue **368**](https://github.com/gwu-libraries/launchpad/issues/368) and **369** and **370** and **277**
+>* Test Case (live): [7765474](http://findit.library.gwu.edu/item/7765474)
+>* Test Case (gwfindit-test): [7765474](http://gwfindit-test.wrlc.org/item/7765474)
 
-The page with the title "Image analysis and recognition" displays without problems re diacritics. 
-After double checking our code and examining catalog records we found that there are simply some catalog records uploaded from Springer that contained garbled diacritics. Nothing to test. The Resource Description Group is working to identify and fix the problematic catalog records.
+>The page with the title "Image analysis and recognition" displays without problems re diacritics. 
+>After double checking our code and examining catalog records we found that there are simply some catalog 
+>records uploaded from Springer that contained garbled diacritics. Nothing to test. The Resource 
+>Description Group is working to identify and fix the problematic catalog records.
 
-Issue: **Handle diacritic characters in ISBN values**
+>Issue: **Handle diacritic characters in ISBN values**
 
-* References: [Issue **371**](https://github.com/gwu-libraries/launchpad/issues/371) and **372** 
-* Test Case (live): [12280154](http://findit.library.gwu.edu/item/12280154)
-* Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154)
+>* References: [Issue **371**](https://github.com/gwu-libraries/launchpad/issues/371) and **372** 
+>* Test Case (live): [12280154](http://findit.library.gwu.edu/item/12280154)
+>* Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154)
 
-Another case of bad data, After work-around is in place, the page with the title "Des débuts qui comptent!" displays with no problem around the French diacritics.
+>Another case of bad data, After work-around is in place, the page with the title "Des débuts qui 
+>comptent!" displays with no problem around the French diacritics.
 
 
 ## Release: m14_002 
