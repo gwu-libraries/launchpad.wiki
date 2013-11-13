@@ -47,7 +47,7 @@ _Check with Dan C. regarding test cases._
 
 #### The following m14_004 tests can be done with the launchpad-autotest scripts. 
 It is not necessary to perform these tests from here.
-
+```
 Issue: **use the LCCN to find related bibs**
 
 * References: [Issue **248**](https://github.com/gwu-libraries/launchpad/issues/248) 
@@ -55,7 +55,7 @@ Issue: **use the LCCN to find related bibs**
 * Test Case (gwfindit-test): [823422](http://gwfindit-test.wrlc.org/item/823422)
 
 The only thing that records 823422 and 4407272 have in common is an LCCN value. The page with the title "The love of the Sacred Heart" displays. There are holdings from Catholic and Georgetown.
-
+```
 Issue: **JSON for some bibs is not displayed because of unicode decode errors**
 
 * References: [Issue **278**](https://github.com/gwu-libraries/launchpad/issues/278) and **395**
