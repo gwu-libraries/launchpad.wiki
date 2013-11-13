@@ -9,7 +9,7 @@ Issue: **improve print view**
 * Test Case (live): [2355382](http://gwfindit-test.wrlc.org/item/2355382)
 * Test Case (gwfindit-test): [2355382](http://gwfindit-prod.wrlc.org/item/2355382)
 
-The page with the title "Frank Lloyd Wright's Hanna House" displays. Use the browser print command.
+The page with the title "Frank Lloyd Wright's Hanna House" displays. Use the browser print command. The title font should not be larger than the font for the library names.
 
 Issue: **handle pytz install issue; doesn't load in as egg with pip**
 * References: [Issue **365**](https://github.com/gwu-libraries/launchpad/issues/365)
