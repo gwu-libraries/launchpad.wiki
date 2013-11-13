@@ -202,86 +202,96 @@ The issue contains an SQL query that can be run to identify some Discharged item
 #### The following m14_001 tests can be done with the launchpad-autotest scripts. 
 It is not necessary to perform these tests from here.
 
-Feature: **Bug fix: not found in link to GT-held online text**
+>Feature: **Bug fix: not found in link to GT-held online text**
 
-* Reference: [Issue 350](https://github.com/gwu-libraries/launchpad/issues/350)
-* Test Case (live): [2472439](http://findit.library.gwu.edu/item/2472439)
-* Test Case (gwfindit-test): [2472439](http://gwfindit-test.wrlc.org/item/2472439)
+>* Reference: [Issue 350](https://github.com/gwu-libraries/launchpad/issues/350)
+>* Test Case (live): [2472439](http://findit.library.gwu.edu/item/2472439)
+>* Test Case (gwfindit-test): [2472439](http://gwfindit-test.wrlc.org/item/2472439)
 
-After the change is applied, the title "Paul Theroux" will display. If GT is listed at all,  there will not be a link to full text online that says NOT FOUND.
+>After the change is applied, the title "Paul Theroux" will display. If GT is listed at all,  there will 
+>not be a link to full text online that says NOT FOUND.
 
-Feature: **CLS should be false when permanent location contains MEDIA LAB**
+>Feature: **CLS should be false when permanent location contains MEDIA LAB**
 
-* Reference: [Issue 348](https://github.com/gwu-libraries/launchpad/issues/348)
-* Test case (live): [13237084] (http://findit.library.gwu.edu/item/13237084)
-* Test case (gwfindit-test): [13237084] (http://gwfindit-test.wrlc.org/item/13237084)
+>* Reference: [Issue 348](https://github.com/gwu-libraries/launchpad/issues/348)
+>* Test case (live): [13237084] (http://findit.library.gwu.edu/item/13237084)
+>* Test case (gwfindit-test): [13237084] (http://gwfindit-test.wrlc.org/item/13237084)
 
-A page displaying the equipment "Tripod" displays. There should not be a CLS Request link.
+>A page displaying the equipment "Tripod" displays. There should not be a CLS Request link.
 
-Feature: **Change link text to WRLC Catalog**
+>Feature: **Change link text to WRLC Catalog**
 
-* Reference: [Issue **344**](https://github.com/gwu-libraries/launchpad/issues/344) and **353**
-* Test Case (live): [11880965](http://findit.library.gwu.edu/item/11880965)
-* Test Case (gwfindit-test): [11880965](http://gwfindit-test.wrlc.org/item/11880965)
+>* Reference: [Issue **344**](https://github.com/gwu-libraries/launchpad/issues/344) and **353**
+>* Test Case (live): [11880965](http://findit.library.gwu.edu/item/11880965)
+>* Test Case (gwfindit-test): [11880965](http://gwfindit-test.wrlc.org/item/11880965)
 
-After the change is applied, the wording 'View detailed description of this title in the Aladin Catalog' will change to 'View detailed description of this title in the WRLC Catalog'
+>After the change is applied, the wording 'View detailed description of this title in the Aladin Catalog' 
+>will change to 'View detailed description of this title in the WRLC Catalog'
 
-Feature: **update Readme instructions for new GW VMs, Python 2.7**
+>Feature: **update Readme instructions for new GW VMs, Python 2.7**
 
-* Reference: [Issue **339**](https://github.com/gwu-libraries/launchpad/issues/339) and **354**
-The Readme file should now refer to ENV/lib/python **2.7**
+>* Reference: [Issue **339**](https://github.com/gwu-libraries/launchpad/issues/339) and **354**
+>The Readme file should now refer to ENV/lib/python **2.7**
 
-Feature: **static file jExpand.js missing**
+>Feature: **static file jExpand.js missing**
 
-* Reference: [Issue 338](https://github.com/gwu-libraries/launchpad/issues/338)
-Google analytics indicated the file was missing. It appears to be in the correct directory. _Nothing to test._
+>* Reference: [Issue 338](https://github.com/gwu-libraries/launchpad/issues/338)
+>Google analytics indicated the file was missing. It appears to be in the correct directory. 
+>_Nothing to test._
 
-Feature: **Update code re WRLC Center**
+>Feature: **Update code re WRLC Center**
 
-* Reference: [Issue 337](https://github.com/gwu-libraries/launchpad/issues/337)
-* Test Case (live): [2344942](http://findit.library.gwu.edu/item/2344942)
-* Test Case (gwfindit-test): [2344942](http://gwfindit-test.wrlc.org/item/2344942)
+>* Reference: [Issue 337](https://github.com/gwu-libraries/launchpad/issues/337)
+>* Test Case (live): [2344942](http://findit.library.gwu.edu/item/2344942)
+>* Test Case (gwfindit-test): [2344942](http://gwfindit-test.wrlc.org/item/2344942)
 
-The title 'Process, architecture.' will display. The status of the items should say 'Off site' instead of 'Checked out', and there should be a Request link in the Consortium Loan column. Other bibids to check 2275455, 2275395 (this one has an item in permanent location WRLC).
+>The title 'Process, architecture.' will display. The status of the items should say 'Off site' instead of 
+>'Checked out', and there should be a Request link in the Consortium Loan column. Other bibids to check 
+>2275455, 2275395 (this one has an item in permanent location WRLC).
 
-Feature: **Fix GT/HU bib-holding error and electronic record link**
+>Feature: **Fix GT/HU bib-holding error and electronic record link**
 
-* Reference: [Issue 329](https://github.com/gwu-libraries/launchpad/issues/329)
-* Test Case (live): [10252886](http://findit.library.gwu.edu/item/10252886)
-* Test Case (gwfindit-test): [10252886](http://gwfindit-test.wrlc.org/item/10252886)
+>* Reference: [Issue 329](https://github.com/gwu-libraries/launchpad/issues/329)
+>* Test Case (live): [10252886](http://findit.library.gwu.edu/item/10252886)
+>* Test Case (gwfindit-test): [10252886](http://gwfindit-test.wrlc.org/item/10252886)
 
-The page with the title 'Their eyes were watching God' will display. There should not be a holding at Georgetown.
+>The page with the title 'Their eyes were watching God' will display. There should not be a holding at 
+>Georgetown.
 
-* Test Case2 (live): [2345905](http://findit.library.gwu.edu/item/2345905)
-* Test Case2 (gwfindit-test): [2345905](http://gwfindit-test.wrlc.org/item/2345905)
+>* Test Case2 (live): [2345905](http://findit.library.gwu.edu/item/2345905)
+>* Test Case2 (gwfindit-test): [2345905](http://gwfindit-test.wrlc.org/item/2345905)
 
-The page with the title 'Hatchet' will display. There should only be one holding at Georgetown.
-The link on the holding goes the [GT Journal finder](http://xr8el9yb8v.search.serialssolutions.com/?V=1.0&L=XR8EL9YB8V&S=JCs&C=HATC&T=marc).
+>The page with the title 'Hatchet' will display. There should only be one holding at Georgetown.
+>The link on the holding goes the [GT Journal finder](http://xr8el9yb8v.search.serialssolutions.com/?V=1.0&L=XR8EL9YB8V&S=JCs&C=HATC&T=marc).
 
-Feature: **CLS should be false when "Law Library" is contained in holding location**
+>Feature: **CLS should be false when "Law Library" is contained in holding location**
 
-* Reference: [Issue 328](https://github.com/gwu-libraries/launchpad/issues/328)
-* Test Case (live):  [5720976](http://findit.library.gwu.edu/item/5720976) 
-* Test Case (test):  [5720976](http://gwfindit-test.wrlc.org/item/5720976)
+>* Reference: [Issue 328](https://github.com/gwu-libraries/launchpad/issues/328)
+>* Test Case (live):  [5720976](http://findit.library.gwu.edu/item/5720976) 
+>* Test Case (test):  [5720976](http://gwfindit-test.wrlc.org/item/5720976)
 
-The title 'The law as it could be' will display. The holding at George Mason, Law Library - 3rd Floor should not have a Consortium Loan Request link.
+>The title 'The law as it could be' will display. The holding at George Mason, Law Library - 3rd Floor 
+>should not have a Consortium Loan Request link.
 
-Feature: **add 020Z to local_settings ISBN lookup index list** 
+>Feature: **add 020Z to local_settings ISBN lookup index list** 
 
-* Reference: [Issue **327**](https://github.com/gwu-libraries/launchpad/issues/327) and **362**
-* Test Case (live): [5906202](http://findit.library.gwu.edu/item/5906202) 
-* Test Case (gwfindit-test): [5906202](http://gwfindit-test.wrlc.org/item/5906202) 
+>* Reference: [Issue **327**](https://github.com/gwu-libraries/launchpad/issues/327) and **362**
+>* Test Case (live): [5906202](http://findit.library.gwu.edu/item/5906202) 
+>* Test Case (gwfindit-test): [5906202](http://gwfindit-test.wrlc.org/item/5906202) 
 
-The page with the title 'The Mexico City reader' will be displayed. In addition to print copies at GW, AU, GM, and GT, a WRLC Shared Electronic Book should be included in the holdings.
+>The page with the title 'The Mexico City reader' will be displayed. In addition to print copies at GW, 
+>AU, GM, and GT, a WRLC Shared Electronic Book should be included in the holdings.
 
-Feature: **use the LCCN to find related bibs**
+>Feature: **use the LCCN to find related bibs**
 
-* Reference: [Issue 248](https://github.com/gwu-libraries/launchpad/issues/248)
-* Test Case (live): [823422](http://findit.library.gwu.edu/item/823422 )
-* Test Case (gwfindit-test): [823422](http://gwfindit-test.wrlc.org/item/823422 )
+>* Reference: [Issue 248](https://github.com/gwu-libraries/launchpad/issues/248)
+>* Test Case (live): [823422](http://findit.library.gwu.edu/item/823422 )
+>* Test Case (gwfindit-test): [823422](http://gwfindit-test.wrlc.org/item/823422 )
 
-Example of two bibids, same title, with a common LCCN value of 47005000: 823422 and 4407272
-The page with the title 'The love of the Sacred Heart.' should display. There should be a holding from Catholic (mouseover the Request, it should show bibid=823422 on the status bar); the other holding will be from Georgetown (mouseover the Request, it should show bibid=4407272 on the status bar).
+>Example of two bibids, same title, with a common LCCN value of 47005000: 823422 and 4407272
+>The page with the title 'The love of the Sacred Heart.' should display. There should be a holding from 
+>Catholic (mouseover the Request, it should show bibid=823422 on the status bar); the other holding will 
+>be from Georgetown (mouseover the Request, it should show bibid=4407272 on the status bar).
 
 ## Release: m13_001 
 Release Date: May 21, 2013
