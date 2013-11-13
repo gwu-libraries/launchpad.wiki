@@ -2,7 +2,7 @@
 Release Date: November xx, 2013
 This release primarily focused on adding the bibliographic details
 
-* **15_001** = 389 . 365 . 403 . 413 . 180 . 409 . 416 . 400 . 
+* **15_001** = 389 . 365 . 403 . 180 . 409 . 416 . 413. 400 
 
 Issue: **improve print view**
 * References: [Issue **389**](https://github.com/gwu-libraries/launchpad/issues/389)
@@ -17,10 +17,49 @@ _nothing to test in ui_
 
 Issue: **certain records are causing maximum open cursors to be exceeded**
 
-Issue: **fixed the infinite recursion in ge_tbib_data, fixes #403**
+Issue: **fixed the infinite recursion in get_bib_data, fixes #403**
 
 * References: [Issue **403**](https://github.com/gwu-libraries/launchpad/issues/403) and **415**
 * Test Case (live): [12627688](http://gwfindit-test.wrlc.org/item/12627688)
 * Test Case (gwfindit-test): [12627688](http://gwfindit-prod.wrlc.org/item/12627688)
 
 Some GT records with Arabic script that were imported into Voyager from GT's ILS had garbled unicode that caused launchpad to error-out. The page with the title "al-ʻAwlamah wa-atharuhā fī al-fikr al-mālī wa-al-naqdī" displays.
+
+Issue: **display more bibinfo from marc record to complete metadata view**
+
+* References: [Issue **180**](https://github.com/gwu-libraries/launchpad/issues/180) and **409** and **416**
+
+(Issues 409 and 416 are branch merges)
+
+* Test Case (live): [119119](http://gwfindit-test.wrlc.org/item/119119)
+* Test Case (gwfindit-test): [119119](http://gwfindit-prod.wrlc.org/item/119119)
+
+The page with the title "Indian culture and European trade goods" displays. There is a tab labelled 'Details'. Clicking the Details tab displays values from the bibliographic record: Subjects, Description, Notes, OCLC Code.
+
+Further testing to ensure all MARC fields we specified to include can be done from the [MARC Extraction](https://github.com/gwu-libraries/launchpad/wiki/MARC-Extraction) page. Click any MARC tag to see a page that has the tag. 
+
+Issue: **reconsider "holdings" vs "location" tab text and header**
+
+* References: [Issue **413**](https://github.com/gwu-libraries/launchpad/issues/413) 
+
+* Test Case (live): [119119](http://gwfindit-test.wrlc.org/item/119119)
+* Test Case (gwfindit-test): [119119](http://gwfindit-prod.wrlc.org/item/119119)
+
+The page with the title "Indian culture and European trade goods" displays. There is a tab labelled 'Details' and a tab labelled 'Availability'.
+
+Issue: **link out to surveyor for subjects, authors**
+
+* References: [Issue **400**](https://github.com/gwu-libraries/launchpad/issues/400) 
+
+* Test Case (live): [119119](http://gwfindit-test.wrlc.org/item/119119)
+* Test Case (gwfindit-test): [119119](http://gwfindit-prod.wrlc.org/item/119119)
+
+The page with the title "Indian culture and European trade goods" displays. 
+There is a link on the author name, 'Quimby, George Irving, 1913- '
+Click the link to verify it opens Surveyor with a search by the author name.
+Click the Details tab; there are links on the Subjects.
+Click a subject link to verify it opens Surveyor with a search by the subject.
+
+
+
+
