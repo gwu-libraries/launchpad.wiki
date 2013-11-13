@@ -16,6 +16,7 @@ Issue: **handle pytz install issue; doesn't load in as egg with pip**
 _nothing to test in ui_
 
 Issue: **certain records are causing maximum open cursors to be exceeded**
+
 Issue: **fixed the infinite recursion in ge_tbib_data, fixes #403**
 
 * References: [Issue **403**](https://github.com/gwu-libraries/launchpad/issues/403) and **415**
