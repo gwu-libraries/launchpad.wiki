@@ -30,6 +30,9 @@ Feature: **Launchpad displays non-Roman character sets**.
 Release Date: October 18, 2013
 This release continues to address problems found during testing after m13. Most issues have more than related issue from previous releases.
 
+# The following m14_004 tests can be done with the launchpad-autotest scripts. 
+It is not necessary to perform these tests from here.
+
 Issue: **use the LCCN to find related bibs**
 
 * References: [Issue **248**](https://github.com/gwu-libraries/launchpad/issues/248) 
