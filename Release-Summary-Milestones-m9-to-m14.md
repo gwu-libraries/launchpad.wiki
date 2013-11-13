@@ -83,6 +83,18 @@ Another case of bad data, After work-around is in place, the page with the title
 Release Date: October 18, 2013
 This release addresses problems found during testing after m13. Most issues have more than related issue from previous releases.
 
+Issue: **truncation when db name includes '&' (re m14_001 #340)**
+
+* References: [Issue **373**](https://github.com/gwu-libraries/launchpad/issues/373) and **388** and **340**
+* Test Case (live): [EBSCO link](http://findit.library.gwu.edu/log?L=UZ4UG4LZ9G&D=TN5&J=IEEECOMMAG&P=Link&U=http%3A%2F%2Ffindit.library.gwu.edu%2Fitem%2F2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
+
+* Test Case (gwfindit-test): [EBSCO link](http://gwfindit-test.wrlc.org/item/2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
+
+The page with the title "IEEE Communications Society " displays. Click the link at the bottom of the page that says 'Request a copy from another library'; login to WRLC; The field on the ILL form "Where did you find this item cited?" should end with ":GWLP"
+
+#### The following m14_003 tests can be done with the launchpad-autotest scripts. 
+It is not necessary to perform these tests from here.
+
 Issue: **fix invalid matching on OCLC number (caused by 035A containing GM Voyager bibid)**
 
 * References: [Issue **374**](https://github.com/gwu-libraries/launchpad/issues/374) and **358** and **390**
@@ -115,15 +127,6 @@ Issue: **Handle diacritic characters in ISBN values**
 * Test Case (gwfindit-test): [12280154](http://gwfindit-test.wrlc.org/item/12280154)
 
 Another case of bad data, After work-around is in place, the page with the title "Des débuts qui comptent!" displays with no problem around the French diacritics.
-
-Issue: **truncation when db name includes '&' (re m14_001 #340)**
-
-* References: [Issue **373**](https://github.com/gwu-libraries/launchpad/issues/373) and **388** and **340**
-* Test Case (live): [EBSCO link](http://findit.library.gwu.edu/log?L=UZ4UG4LZ9G&D=TN5&J=IEEECOMMAG&P=Link&U=http%3A%2F%2Ffindit.library.gwu.edu%2Fitem%2F2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
-
-* Test Case (gwfindit-test): [EBSCO link](http://gwfindit-test.wrlc.org/item/2503524?genre=article&issn=01636804&title=IEEE+Communications+Magazine&volume=42&issue=7&date=20040701&atitle=XML-Based+Configuration+Management+for+IP+Network+Devices.&spage=84&pages=84-91&sid=EBSCO:Communication+%26+Mass+Media+Complete&aulast=Choi%2c+Mi-Jung)
-
-The page with the title "IEEE Communications Society " displays. Click the link at the bottom of the page that says 'Request a copy from another library'; login to WRLC; The field on the ILL form "Where did you find this item cited?" should end with ":GWLP"
 
 
 ## Release: m14_002 
