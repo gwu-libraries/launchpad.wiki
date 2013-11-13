@@ -3,6 +3,7 @@ Visit the auto-generated index on the [Pages] (https://github.com/gwu-libraries/
 ### m#	Issues
 
 Histogram - most recent first
+
 [m15] (https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestones-m15)
 * **m15** = 365 . 389 . 180 . 409 . 416 . 400 . 403 . 415
 
