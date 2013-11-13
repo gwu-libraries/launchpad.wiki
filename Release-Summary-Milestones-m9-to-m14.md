@@ -193,10 +193,10 @@ The following bibid  was Discharged as of October 18, 2013. _They might be in a 
 
 The issue contains an SQL query that can be run to identify some Discharged items.
 
-Feature: **Bug fix: not found in link to GT-held online text**
-
 #### The following m14_001 tests can be done with the launchpad-autotest scripts. 
 It is not necessary to perform these tests from here.
+
+Feature: **Bug fix: not found in link to GT-held online text**
 
 * Reference: [Issue 350](https://github.com/gwu-libraries/launchpad/issues/350)
 * Test Case (live): [2472439](http://findit.library.gwu.edu/item/2472439)
