@@ -15,26 +15,33 @@ Issue: **handle pytz install issue; doesn't load in as egg with pip**
 * References: [Issue **365**](https://github.com/gwu-libraries/launchpad/issues/365)
 _nothing to test in ui_
 
-Issue: **certain records are causing maximum open cursors to be exceeded**
-and
-Issue: **fixed the infinite recursion in get_bib_data, fixes #403**
+#### The following m15_001 tests can be done with the launchpad-autotest scripts. 
+It is not necessary to perform these tests from here.
 
-* References: [Issue **403**](https://github.com/gwu-libraries/launchpad/issues/403) and **415**
-* Test Case (live): [12627688](http://gwfindit-test.wrlc.org/item/12627688)
-* Test Case (gwfindit-test): [12627688](http://gwfindit-prod.wrlc.org/item/12627688)
+>Issue: **certain records are causing maximum open cursors to be exceeded**
+>and
+>Issue: **fixed the infinite recursion in get_bib_data, fixes #403**
 
-Some GT records with Arabic script that were imported into Voyager from GT's ILS had garbled unicode that caused launchpad to error-out. The page with the title "al-ʻAwlamah wa-atharuhā fī al-fikr al-mālī wa-al-naqdī" displays.
+>* References: [Issue **403**](https://github.com/gwu-libraries/launchpad/issues/403) and **415**
+>* Test Case (live): [12627688](http://gwfindit-test.wrlc.org/item/12627688)
+>* Test Case (gwfindit-test): [12627688](http://gwfindit-prod.wrlc.org/item/12627688)
 
-Issue: **display more bibinfo from marc record to complete metadata view**
+>Some GT records with Arabic script that were imported into Voyager from GT's ILS had garbled unicode that 
+>caused launchpad to error-out. The page with the title "al-ʻAwlamah wa-atharuhā fī al-fikr al-mālī wa-al-
+>naqdī" displays.
 
-* References: [Issue **180**](https://github.com/gwu-libraries/launchpad/issues/180) and **409** and **416**
+>Issue: **display more bibinfo from marc record to complete metadata view**
 
-(Issues 409 and 416 are branch merges)
+>* References: [Issue **180**](https://github.com/gwu-libraries/launchpad/issues/180) and **409** and **416**
 
-* Test Case (live): [119119](http://gwfindit-test.wrlc.org/item/119119)
-* Test Case (gwfindit-test): [119119](http://gwfindit-prod.wrlc.org/item/119119)
+>(Issues 409 and 416 are branch merges)
 
-The page with the title "Indian culture and European trade goods" displays. There is a tab labelled 'Details'. Clicking the Details tab displays values from the bibliographic record: Subjects, Description, Notes, OCLC Code.
+>* Test Case (live): [119119](http://gwfindit-test.wrlc.org/item/119119)
+>* Test Case (gwfindit-test): [119119](http://gwfindit-prod.wrlc.org/item/119119)
+
+>The page with the title "Indian culture and European trade goods" displays. There is a tab labelled 
+>'Details'. Clicking the Details tab displays values from the bibliographic record: Subjects, Description,
+> Notes, OCLC Code.
 
 Further testing to ensure all MARC fields we specified to include can be done from the [MARC Extraction](https://github.com/gwu-libraries/launchpad/wiki/MARC-Extraction) page. Click any MARC tag to see a page that has the tag. 
 
@@ -74,4 +81,3 @@ The page with the title "Model and data engineering" displays.
 Click the Details tab; there are links on Other Authors.
 Click an Other Author  link to verify it opens Surveyor with a search by the author.
 Click on a Series link to verify it opens Surveyor with a search by the Series.
-
