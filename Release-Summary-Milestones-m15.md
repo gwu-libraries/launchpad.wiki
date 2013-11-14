@@ -19,11 +19,12 @@ _nothing to test in ui_
 Developers may run tests using launchpad/lp/ui/tests/marc_test.py
 Further testing to ensure all MARC fields we specified to include can be done from the [MARC Extraction](https://github.com/gwu-libraries/launchpad/wiki/MARC-Extraction) page. Click any MARC tag to see a page that has the tag.
 
-* **MARC json**
-JSON format output of the MARC data is available by appending **/marc.json** to the URL.
 
 #### The following m15_001 tests can be done with the launchpad-autotest scripts. 
 It is not necessary to perform these tests from here.
+
+>>* **MARC json** (feature added, not related to an issue)
+>>JSON format output of the MARC data is available by appending **/marc.json** to the URL.
 
 >Issue: **certain records are causing maximum open cursors to be exceeded**
 >and
