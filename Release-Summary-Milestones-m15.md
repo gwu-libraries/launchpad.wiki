@@ -61,24 +61,24 @@ Developers may run tests using launchpad/lp/ui/tests/marc_test.py
 >The page with the title "Indian culture and European trade goods" displays. There is a tab labelled 
 >'Details' and a tab labelled 'Availability'.
 
-Issue: **link out to surveyor for subjects, authors**
+>Issue: **link out to surveyor for subjects, authors**
 
-* References: [Issue **400**](https://github.com/gwu-libraries/launchpad/issues/400) 
+>* References: [Issue **400**](https://github.com/gwu-libraries/launchpad/issues/400) 
 
-* Test Case (live): [119119](http://gwfindit-test.wrlc.org/item/119119)
-* Test Case (gwfindit-test): [119119](http://gwfindit-prod.wrlc.org/item/119119)
+>* Test Case (live): [119119](http://gwfindit-test.wrlc.org/item/119119)
+>* Test Case (gwfindit-test): [119119](http://gwfindit-prod.wrlc.org/item/119119)
 
-The page with the title "Indian culture and European trade goods" displays. 
-There is a link on the author name, 'Quimby, George Irving, 1913- '
-Click the link to verify it opens Surveyor with a search by the author name.
-Click the Details tab; there are links on the Subjects.
-Click a subject link to verify it opens Surveyor with a search by the subject.
+>The page with the title "Indian culture and European trade goods" displays. 
+>There is a link on the author name, 'Quimby, George Irving, 1913- '
+>Click the link to verify it opens Surveyor with a search by the author name.
+>Click the Details tab; there are links on the Subjects.
+>Click a subject link to verify it opens Surveyor with a search by the subject.
 
-Links will also be provided for **Other Authors** and **Series**
-* Test Case (live): [119119](http://gwfindit-test.wrlc.org/isbn/3642413668)
-* Test Case (gwfindit-test): [119119](http://gwfindit-prod.wrlc.org/isbn/3642413668)
+>Links will also be provided for **Other Authors** and **Series**
+>* Test Case (live): [9292523](http://gwfindit-test.wrlc.org/item/9292523)
+>* Test Case (gwfindit-test): [9292523](http://gwfindit-prod.wrlc.org/item/9292523)
 
-The page with the title "Model and data engineering" displays.
-Click the Details tab; there are links on Other Authors.
-Click an Other Author  link to verify it opens Surveyor with a search by the author.
-Click on a Series link to verify it opens Surveyor with a search by the Series.
+>The page with the title "Model and data engineering" displays.
+>Click the Details tab; there are links on Other Authors.
+>Click an Other Author  link to verify it opens Surveyor with a search by the author.
+>Click on a Series link to verify it opens Surveyor with a search by the Series.
