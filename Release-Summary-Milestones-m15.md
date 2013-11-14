@@ -51,14 +51,15 @@ JSON format output of the MARC data is available by appending **/marc.json** to 
 * **marc_test.py**
 Developers may run tests using launchpad/lp/ui/tests/marc_test.py
 
-Issue: **reconsider "holdings" vs "location" tab text and header**
+>Issue: **reconsider "holdings" vs "location" tab text and header**
 
-* References: [Issue **413**](https://github.com/gwu-libraries/launchpad/issues/413) 
+>* References: [Issue **413**](https://github.com/gwu-libraries/launchpad/issues/413) 
 
-* Test Case (live): [119119](http://gwfindit-test.wrlc.org/item/119119)
-* Test Case (gwfindit-test): [119119](http://gwfindit-prod.wrlc.org/item/119119)
+>* Test Case (live): [119119](http://gwfindit-test.wrlc.org/item/119119)
+>* Test Case (gwfindit-test): [119119](http://gwfindit-prod.wrlc.org/item/119119)
 
-The page with the title "Indian culture and European trade goods" displays. There is a tab labelled 'Details' and a tab labelled 'Availability'.
+>The page with the title "Indian culture and European trade goods" displays. There is a tab labelled 
+>'Details' and a tab labelled 'Availability'.
 
 Issue: **link out to surveyor for subjects, authors**
 
