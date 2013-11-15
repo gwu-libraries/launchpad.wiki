@@ -3,7 +3,7 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | name                      | marc field specification |
 | ------------------------- | ------------------------ |
 | Standard Title            | [240](http://gwdev-edsu.wrlc.org/item/62112) |
-| Other Title               | [130](http://gwdev-edsu.wrlc.org/item/62520),  [242](http://gwdev-edsu.wrlc.org/item/393873),  [246](http://gwdev-edsu.wrlc.org/item/393873),  [730](http://gwdev-edsu.wrlc.org/item/62154),  [740](http://gwdev-edsu.wrlc.org/item/62112),  [247](http://gwdev-edsu.wrlc.org/item/211111) |
+| Other Title               | [130](http://gwdev-edsu.wrlc.org/item/62520),  [242](http://gwdev-edsu.wrlc.org/item/393873),  [246](http://gwdev-edsu.wrlc.org/item/12422001),  [730](http://gwdev-edsu.wrlc.org/item/62154),  [740](http://gwdev-edsu.wrlc.org/item/62112),  [247](http://gwdev-edsu.wrlc.org/item/211111) |
 | Other Authors             | [700](http://gwdev-edsu.wrlc.org/item/62111),  [710](http://gwdev-edsu.wrlc.org/item/62114),  [711](http://gwdev-edsu.wrlc.org/item/62790) |
 | Earlier Title             | [247](http://gwdev-edsu.wrlc.org/item/211111),  [780](http://gwdev-edsu.wrlc.org/item/82003) |
 | Title Changed To          | [785](http://gwdev-edsu.wrlc.org/item/158066), 
