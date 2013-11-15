@@ -1,3 +1,6 @@
+> This page status is: **complete**. It covers m15_001.
+> Issue numbers enclosed in square brackets [ ] can be tested using an automated tool.
+
 ### Release: m15_001 
 Release Date: November xx, 2013
 This release primarily focused on adding the bibliographic details
