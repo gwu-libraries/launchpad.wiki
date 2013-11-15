@@ -6,7 +6,7 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Other Title               | [130](http://gwdev-edsu.wrlc.org/item/62520),  [242](http://gwdev-edsu.wrlc.org/item/393873),  [246](http://gwdev-edsu.wrlc.org/item/12422001),  [730](http://gwdev-edsu.wrlc.org/item/62154),  [740](http://gwdev-edsu.wrlc.org/item/62112),  [247](http://gwdev-edsu.wrlc.org/item/211111) |
 | Other Authors             | [700](http://gwdev-edsu.wrlc.org/item/62111),  [710](http://gwdev-edsu.wrlc.org/item/62114),  [711](http://gwdev-edsu.wrlc.org/item/62790) |
 | Earlier Title             | [780](http://gwdev-edsu.wrlc.org/item/12577235) |
-| Title Changed To          | [785](http://gwdev-edsu.wrlc.org/item/12533360), 
+| Title Changed To          | [785](http://gwdev-edsu.wrlc.org/item/12533360) | 
 | Copyright Date            | 264$c|
 | Current Frequency         | [310](http://gwdev-edsu.wrlc.org/item/65535),  [321](http://gwdev-edsu.wrlc.org/item/65535),  [362](http://gwdev-edsu.wrlc.org/item/65535) |
 | Publication History       | [362](http://gwdev-edsu.wrlc.org/item/65535) |
