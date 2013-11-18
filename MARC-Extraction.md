@@ -25,7 +25,7 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Funding / Sponsors        | [536](http://gwdev-edsu.wrlc.org/item/277499) |
 | System Requirements       | [538](http://gwdev-edsu.wrlc.org/item/114438) |
 | Terms of Usage            | [540](http://gwdev-edsu.wrlc.org/item/12605379) |
-| Copyright Information     | [542](http://gwdev-edsu.wrlc.org/item/836250) |
+| Copyright                 | [542](http://gwdev-edsu.wrlc.org/item/836250) |
 | Finding Aids              | [555](http://gwdev-edsu.wrlc.org/item/124229) |
 | Title History             | [580](http://gwdev-edsu.wrlc.org/item/82003) |
 | Source of Description     | [588](http://gwdev-edsu.wrlc.org/item/78827) |
