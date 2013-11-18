@@ -15,7 +15,7 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Description               | [300](http://gwdev-edsu.wrlc.org/item/62111), [516](http://gwdev-edsu.wrlc.org/item/403890), [344](http://gwdev-edsu.wrlc.org/item/13307050), 345, [346](http://gwdev-edsu.wrlc.org/item/13307050),  [347](http://gwdev-edsu.wrlc.org/item/13307896) |
 | In Collection             | [773](http://gwdev-edsu.wrlc.org/item/206538), 
 | Thesis/Dissertation       | [502](http://gwdev-edsu.wrlc.org/item/63568) |
-| Contents                  | [505](http://gwdev-edsu.wrlc.org/item/62139) |
+| Contents                  | [505](http://gwdev-edsu.wrlc.org/item/2091961) |
 | Production Credits        | [508](http://gwdev-edsu.wrlc.org/item/104131) |
 | Citation                  | [510](http://gwdev-edsu.wrlc.org/item/70596) |
 | Performers                | [511](http://gwdev-edsu.wrlc.org/item/105118) |
