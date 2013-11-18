@@ -10,7 +10,7 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Copyright Date            | [264$c] (http://gwdev-edsu.wrlc.org/item/12976984) |
 | Current Frequency         | [310](http://gwdev-edsu.wrlc.org/item/65535),  [321](http://gwdev-edsu.wrlc.org/item/65535),  [362](http://gwdev-edsu.wrlc.org/item/65535) |
 | Publication History       | [362](http://gwdev-edsu.wrlc.org/item/65535) |
-| Series                    | [440](http://gwdev-edsu.wrlc.org/item/62463),  [800](http://gwdev-edsu.wrlc.org/item/62133),  [810](http://gwdev-edsu.wrlc.org/item/62168),  [811](http://gwdev-edsu.wrlc.org/item/62774),  [830](http://gwdev-edsu.wrlc.org/item/62111) |
+| Series                    | [440](http://gwdev-edsu.wrlc.org/item/62463),  [800](http://gwdev-edsu.wrlc.org/item/12442580),  [810](http://gwdev-edsu.wrlc.org/item/62168),  [811](http://gwdev-edsu.wrlc.org/item/62774),  [830](http://gwdev-edsu.wrlc.org/item/62111) |
 | Subjects                  | [650](http://gwdev-edsu.wrlc.org/item/62111),  [600](http://gwdev-edsu.wrlc.org/item/62115),  [610](http://gwdev-edsu.wrlc.org/item/62115),  [630](http://gwdev-edsu.wrlc.org/item/62247),  [651](http://gwdev-edsu.wrlc.org/item/62111)|
 | Description               | [300](http://gwdev-edsu.wrlc.org/item/62111), [516](http://gwdev-edsu.wrlc.org/item/403890), [344](http://gwdev-edsu.wrlc.org/item/13307050), 345, [346](http://gwdev-edsu.wrlc.org/item/13307050),  [347](http://gwdev-edsu.wrlc.org/item/13307896) |
 | In Collection             | [773](http://gwdev-edsu.wrlc.org/item/206538), 
