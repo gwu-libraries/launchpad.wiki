@@ -21,7 +21,7 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Performers                | [511](http://gwdev-edsu.wrlc.org/item/105118) |
 | Summary                   | [520](http://gwdev-edsu.wrlc.org/item/62214) |
 | Reproduction              | [533](http://gwdev-edsu.wrlc.org/item/71177) |
-| Original Version          | [534](http://gwdev-edsu.wrlc.org/item/75219) |
+| Original Version          | [534](http://gwdev-edsu.wrlc.org/item/12483219) |
 | Funding / Sponsors        | [536](http://gwdev-edsu.wrlc.org/item/277499) |
 | System Requirements       | [538](http://gwdev-edsu.wrlc.org/item/114438) |
 | Terms of Usage            | [540](http://gwdev-edsu.wrlc.org/item/528152) |
