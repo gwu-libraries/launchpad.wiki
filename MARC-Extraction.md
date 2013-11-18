@@ -29,7 +29,7 @@ When fetching a record by bibid in `voyager.get_bib_data` the full MARC record i
 | Finding Aids              | [555](http://gwdev-edsu.wrlc.org/item/124229) |
 | Title History             | [580](http://gwdev-edsu.wrlc.org/item/12646846) |
 | Source of Description     | [588](http://gwdev-edsu.wrlc.org/item/78827) |
-| Notes                     | [500](http://gwdev-edsu.wrlc.org/item/62112),  [501](http://gwdev-edsu.wrlc.org/item/78474),  [504](http://gwdev-edsu.wrlc.org/item/62111),  [507](http://gwdev-edsu.wrlc.org/item/211752),  [530](http://gwdev-edsu.wrlc.org/item/62354),  [546](http://gwdev-edsu.wrlc.org/item/67469),  [547](http://gwdev-edsu.wrlc.org/item/437869),  [550](http://gwdev-edsu.wrlc.org/item/158066),  [586](http://gwdev-edsu.wrlc.org/item/85470) |
+| Notes                     | [500](http://gwdev-edsu.wrlc.org/item/62112),  [501](http://gwdev-edsu.wrlc.org/item/78474),  [504](http://gwdev-edsu.wrlc.org/item/62111),  [507](http://gwdev-edsu.wrlc.org/item/211752),  [530](http://gwdev-edsu.wrlc.org/item/12445029),  [546](http://gwdev-edsu.wrlc.org/item/67469),  [547](http://gwdev-edsu.wrlc.org/item/437869),  [550](http://gwdev-edsu.wrlc.org/item/158066),  [586](http://gwdev-edsu.wrlc.org/item/85470) |
 | Manufacture Numbers       | [028](http://gwdev-edsu.wrlc.org/item/101713) |
 | Genre                     | [655](http://gwdev-edsu.wrlc.org/item/12439356)|
 | Other Standard Identifier | [024](http://gwdev-edsu.wrlc.org/item/63021) |
