@@ -2,10 +2,10 @@
 > Issue numbers enclosed in square brackets [ ] can be tested using an automated tool.
 
 ### Release: m15_001 
-Release Date: November xx, 2013
+Release Date: November 20, 2013
 This release primarily focused on adding the bibliographic details
 
-* **15_001** = 389 . 365 . [403] . [180] . [409] . [416] . [413] . [400] 
+* **15_001** = 389 . 365 . [403] . [415] . [180] . [409] . [416] . [413] . [400] 
 
 Issue: **improve print view**
 * References: [Issue **389**](https://github.com/gwu-libraries/launchpad/issues/389)
@@ -28,6 +28,7 @@ It is not necessary to perform these tests from here.
 
 >>* **MARC json** (feature added, not related to an issue)
 >>JSON format output of the MARC data is available by appending **/marc.json** to the URL.
+>> (automated test 15json.js)
 
 >Issue: **certain records are causing maximum open cursors to be exceeded**
 >and
