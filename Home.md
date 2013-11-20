@@ -5,7 +5,7 @@ Visit the auto-generated index on the [Pages] (https://github.com/gwu-libraries/
 Histogram - most recent first
 
 [m15] (https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestones-m15)
-* **15_001** = 365 . 389 . 180 . 409 . 416 . 400 . 403 . 413
+* **15_001** = 389 . 365 . [403] . [180] . [409] . [416] . [413] . [400] 
 
 [m9-14](https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestones-m9-to-m14)
 * **14_003** = 358 . 367 . 369 . 370 . 371 . 372 . 373 . 374 . 385 . 388 . 390 
