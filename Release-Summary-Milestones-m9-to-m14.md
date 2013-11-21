@@ -600,8 +600,8 @@ Feature: **Bug Fix: Fixed LCCN parser rules to avoid invalid OpenLibrary match**
 
 * Reference: [Issue 268] (https://github.com/gwu-libraries/launchpad/commit/f3ebc910a832525a00e01b5bbe133ce33972e50a)
 
-* Test Case (live): [2655915] (http://findit.library.gwu.edu/item/2656915). This search returns one holding from GT and CU. There should not be an OpenLibrary link.
-* Test Case (gwfindit-test): [2655915] (http://gwfindit-test.wrlc.org/item/2656915). This search returns one holding from GT and CU. There should not be an OpenLibrary link.
+* Test Case (live): [2655915] (http://findit.library.gwu.edu/item/2655915). This search returns one holding from GT and CU. There should not be an OpenLibrary link.
+* Test Case (gwfindit-test): [2655915] (http://gwfindit-test.wrlc.org/item/2655915). This search returns one holding from GT and CU. There should not be an OpenLibrary link.
 
 Feature: **Bug Fix: Clean ISBN before calling OpenLibrary fixes assertion errors**.
 
