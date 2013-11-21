@@ -1,0 +1,1 @@
+![Launchpad Environment](https://raw.github.com/wiki/gwu-libraries/launchpad/images/launchpad-environment.png)
