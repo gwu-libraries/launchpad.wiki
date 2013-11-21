@@ -325,8 +325,8 @@ The page with the title 'Cognition & Environment' displays. There are no holding
 Feature: **exclude AU's location containing 'Campus Use' from CLS eligible items**
 
 * Reference: [Issue 148](https://github.com/gwu-libraries/launchpad/issues/148) 
-* Test Case (live): [207002](http://findit.library.gwu.edu/item/207002)
-* Test Case (gwfindit-test): [207002](http://gwfindit-test.wrlc.org/item/207002)
+* Test Case (live): [11618667](http://findit.library.gwu.edu/item/11618667)
+* Test Case (gwfindit-test): [11618667](http://gwfindit-test.wrlc.org/item/11618667)
 
 The page with the title 'Ambrosianischer Choral. Ambrosian chant' displays. There should not be a Consortium Loan Request.
 
