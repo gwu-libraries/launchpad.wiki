@@ -137,7 +137,7 @@ Feature: **fix: OCLC search in url doesn't work**
 
 * Reference: [Issue 174](https://github.com/gwu-libraries/launchpad/issues/174)
 * Test Case (live): [oclc/(OCoLC)10745101](http://findit.library.gwu.edu/oclc/OCoLC)10745101)
-* Test Case (gwfindit-test): [oclc/(OCoLC)10745101](http://gwfindit-test.wrlc.org/oclc/OCoLC)10745101)
+* Test Case (gwfindit-test): [oclc/(OCoLC)10745101](http://gwfindit-test.wrlc.org/oclc/(OCoLC)10745101)
 
 The page with title 'El Rodeo' displays.
 
