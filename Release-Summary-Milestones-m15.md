@@ -24,6 +24,10 @@ Issue: **Analytics: modify js to include new aggregated account**
 
 _Add 'aggregate._trackPageview' lines to base.html template in the Analytics js_
 
+Issue: **opening a new window when the user selects an author or subject link to Surveyor**
+* References: [Issue **432**](https://github.com/gwu-libraries/launchpad/issues/432)
+
+_Retrieve any record; select author or subject link; new window should open._
 
 ### Release: m15_001 
 Release Date: November 20, 2013
