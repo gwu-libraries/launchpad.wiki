@@ -1,5 +1,8 @@
-> This page status is: **complete**. It covers m15_001.
+> This page status is: **in progress**. It covers m15_002, 15_001.
 > Issue numbers enclosed in square brackets [ ] can be tested using an automated tool.
+
+### Release: m15_001 
+Release Date: December 5, 2013
 
 ### Release: m15_001 
 Release Date: November 20, 2013
