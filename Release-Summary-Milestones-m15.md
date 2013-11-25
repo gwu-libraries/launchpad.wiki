@@ -9,7 +9,7 @@ Release Date: December 5, 2013
 Issue: **make open library cover image loading configurable**
 * References: [Issue **407**](https://github.com/gwu-libraries/launchpad/issues/407)
 
-_Check local settings for a setting like ENABLE_OPENLIBRARY_COVERS = True / False _
+_Check local settings for a setting like ENABLE_OPENLIBRARY_COVERS= True / False_
 
 
 Issue: **do not create link to Surveyor based on non-roman characters**
