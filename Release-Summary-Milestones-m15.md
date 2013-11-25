@@ -4,13 +4,12 @@
 ### Release: m15_002 
 Release Date: December 5, 2013
 
-* **15_002** = 407 . 422 . 424 . 432 . 432 . 433 . 437 . [355] . [357] . [398] . [417] . [418] . [419] . [421] . [426] . [427] . [428] . [431] . [432] . [434]
+* **15_002** = 407 . 422 . 424 . 432 . 432 . 437 . [355] . [357] . [398] . [417] . [418] . [419] . [421] . [426] . [427] . [428] . [431] . [432] . [434]
 
 Issue: **make open library cover image loading configurable**
 * References: [Issue **407**](https://github.com/gwu-libraries/launchpad/issues/407)
 
 _Check local settings for a setting like ENABLE_OPENLIBRARY_COVERS= True / False._
-
 
 Issue: **do not create link to Surveyor based on non-roman characters**
 * References: [Issue **422**](https://github.com/gwu-libraries/launchpad/issues/422)
@@ -24,10 +23,25 @@ Issue: **Analytics: modify js to include new aggregated account**
 
 _Add 'aggregate._trackPageview' lines to base.html template in the Analytics js._
 
-Issue: **opening a new window when the user selects an author or subject link to Surveyor**
+Issue: **open a new window when the user selects an author or subject link to Surveyor**
 * References: [Issue **432**](https://github.com/gwu-libraries/launchpad/issues/432)
 
 _Retrieve any record; select author or subject link; new window should open._
+
+Issue: **remove thin grey border line above tabs**
+* References: [Issue **437**](https://github.com/gwu-libraries/launchpad/issues/437)
+
+_Retrieve any record; there should not be a horizontal line along the top of the tabs._
+
+#### The following m15_002 tests can be done with the launchpad-autotest scripts. 
+It is not necessary to perform these tests from here.
+
+>Issue: **ignore LOC TOC links in bib records**
+>* References: [Issue **355**](https://github.com/gwu-libraries/launchpad/issues/355)
+>* Test Case (live): [5720976](http://gwfindit-test.wrlc.org/item/5720976)
+>* Test Case (gwfindit-test): [5720976](http://gwfindit-prod.wrlc.org/item/5720976)
+
+>The page with the title 'the law as it could be' displays. There is not a Full text online link.
 
 ### Release: m15_001 
 Release Date: November 20, 2013
