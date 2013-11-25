@@ -9,7 +9,7 @@ Release Date: December 5, 2013
 Issue: **make open library cover image loading configurable**
 * References: [Issue **407**](https://github.com/gwu-libraries/launchpad/issues/407)
 
-_Check local settings for a setting like ENABLE_OPENLIBRARY_COVERS= True / False_
+_Check local settings for a setting like ENABLE_OPENLIBRARY_COVERS= True / False._
 
 
 Issue: **do not create link to Surveyor based on non-roman characters**
@@ -22,7 +22,7 @@ The page with the title 'Shi san jing zhu shu' displays. The Chinese characters 
 Issue: **Analytics: modify js to include new aggregated account**
 * References: [Issue **424**](https://github.com/gwu-libraries/launchpad/issues/424)
 
-_Add 'aggregate._trackPageview' lines to base.html template in the Analytics js_
+_Add 'aggregate._trackPageview' lines to base.html template in the Analytics js._
 
 Issue: **opening a new window when the user selects an author or subject link to Surveyor**
 * References: [Issue **432**](https://github.com/gwu-libraries/launchpad/issues/432)
