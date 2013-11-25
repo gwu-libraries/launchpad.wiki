@@ -1,8 +1,28 @@
 > This page status is: **in progress**. It covers m15_002, 15_001.
 > Issue numbers enclosed in square brackets [ ] can be tested using an automated tool.
 
-### Release: m15_001 
+### Release: m15_002 
 Release Date: December 5, 2013
+
+* **15_002** = 407 . 422 . 424 . 432 . 432 . 433 . 437 . [355] . [357] . [398] . [417] . [418] . [419] . [421] . [426] . [427] . [428] . [431] . [432] . [434]
+
+Issue: **make open library cover image loading configurable**
+* References: [Issue **407**](https://github.com/gwu-libraries/launchpad/issues/407)
+__Check local settings for a setting like ENABLE_OPENLIBRARY_COVERS = True / False __
+* Test Case (live): [2355382](http://gwfindit-test.wrlc.org/item/2355382)
+* Test Case (gwfindit-test): [2355382](http://gwfindit-prod.wrlc.org/item/2355382)
+
+Issue: **do not create link to Surveyor based on non-roman characters**
+* References: [Issue **422**](https://github.com/gwu-libraries/launchpad/issues/422)
+* Test Case (live): [2272263](http://gwfindit-test.wrlc.org/item/2272263)
+* Test Case (gwfindit-test): [2272263](http://gwfindit-prod.wrlc.org/item/2272263)
+
+The page with the title 'Shi san jing zhu shu' displays. The Chinese characters should not be links.
+
+Issue: **Analytics: modify js to include new aggregated account**
+* References: [Issue **424**](https://github.com/gwu-libraries/launchpad/issues/424)
+__Add 'aggregate._trackPageview' lines to base.html template in the Analytics js__
+
 
 ### Release: m15_001 
 Release Date: November 20, 2013
