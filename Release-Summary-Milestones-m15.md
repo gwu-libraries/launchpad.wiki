@@ -54,12 +54,13 @@ It is not necessary to perform these tests from here.
 
 >The page with the title "SIGGROUP bulletin" displays.
 
-Issue: **missing bib['BIB_ID'] key**
-* References: [Issue **457**](https://github.com/gwu-libraries/launchpad/issues/457)
+>Issue: **missing bib['BIB_ID'] key**
+>* References: [Issue **457**](https://github.com/gwu-libraries/launchpad/issues/457)
 >* Test Case (live): [2618386](http://gwfindit-test.wrlc.org/item/2618386)
 >* Test Case (gwfindit-test): [2618386](http://gwfindit-prod.wrlc.org/item/2618386)
 
->The page with the title "T\ai-chung ti ch\ü tung chi tso wu ti sheng ch\an kuei hua" displays (unless the backslashes are removed from the data, in which case they would not appear).
+>The page with the title "T\ai-chung ti ch\ü tung chi tso wu ti sheng ch\an kuei hua" displays 
+>(unless the backslashes are removed from the data, in which case they would not appear).
 
 ### Release: m15_001 
 Release Date: November 20, 2013
