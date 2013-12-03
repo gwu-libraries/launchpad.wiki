@@ -4,7 +4,7 @@
 ### Release: m15_002 
 Release Date: December 5, 2013
 
-* **15_002** = 407 . 422 . 424 . 432 . 432 . 437 . 446 . 447 . 454 . [355] . [357] . [398] . [417] . [418] . [419] . [421] . [426] . [427] . [428] . [431] . [432] . [434] . [444] . [450] . [457] . [458]
+* **15_002** = 407 . 422 . 424 . 432 . 432 . 437 . 446 . 447 . [355] . [357] . [398] . [417] . [418] . [419] . [421] . [426] . [427] . [428] . [431] . [432] . [434] . [444] . [450] . [454] . [457] . [458]
 
 Issue: **make open library cover image loading configurable**
 * References: [Issue **407**](https://github.com/gwu-libraries/launchpad/issues/407)
@@ -61,6 +61,14 @@ It is not necessary to perform these tests from here.
 
 >The page with the title "T\ai-chung ti ch\ü tung chi tso wu ti sheng ch\an kuei hua" displays 
 >(unless the backslashes are removed from the data, in which case they would not appear).
+
+>Issue: **invalid literal in clean_lccn**
+>* References: [Issue **454**](https://github.com/gwu-libraries/launchpad/issues/454)
+>* Test Case (live): [4044046](http://gwfindit-test.wrlc.org/item/4044046)
+>* Test Case (gwfindit-test): [4044046](http://gwfindit-prod.wrlc.org/item/4044046)
+
+>The page with the title "Just and unjust wars" displays.
+
 
 ### Release: m15_001 
 Release Date: November 20, 2013
