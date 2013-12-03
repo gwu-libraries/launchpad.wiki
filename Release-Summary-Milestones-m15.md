@@ -63,7 +63,7 @@ It is not necessary to perform these tests from here.
 >The button links to item 12713487
 
 >Issue: **do not show lock icon, when link is to a document at purl.access.gpo.gov**
->* References: [Issue **417*](https://github.com/gwu-libraries/launchpad/issues/417) and **441**
+>* References: [Issue **417**](https://github.com/gwu-libraries/launchpad/issues/417) and **441**
 >* Test Case (live): [9239000](http://gwfindit-test.wrlc.org/item/9239000)
 >* Test Case (gwfindit-test): [9239000](http://gwfindit-prod.wrlc.org/item/9239000)
 
@@ -71,7 +71,7 @@ It is not necessary to perform these tests from here.
 >There is are full text online links. There are no lock icons or text saying 'GM only' or 'GT only'
 
 >Issue: **do not show lock icon, when link is to a document at purl.access.gpo.gov**
->* References: [Issue **417*](https://github.com/gwu-libraries/launchpad/issues/417) and **441**
+>* References: [Issue **417**](https://github.com/gwu-libraries/launchpad/issues/417) and **441**
 >* Test Case (live): [9239000](http://gwfindit-test.wrlc.org/item/9239000)
 >* Test Case (gwfindit-test): [9239000](http://gwfindit-prod.wrlc.org/item/9239000)
 
