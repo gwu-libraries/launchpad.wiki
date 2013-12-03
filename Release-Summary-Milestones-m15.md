@@ -164,7 +164,7 @@ It is not necessary to perform these tests from here.
 >* Test Case (gwfindit-test): [12235289](http://gwfindit-prod.wrlc.org/item/12235289)
 
 >The page with the title "Google this" displays.
->The Details tab will not have a label "Dewey Decimal Classification" and the value "025.50285"
+>The Details tab will not have a label "Dewey Decimal Classification" nor the value "025.50285"
 
 ### Release: m15_001 
 Release Date: November 20, 2013
