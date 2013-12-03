@@ -40,9 +40,6 @@ Issue: **remove thin grey border line above tabs**
 
 _Retrieve any record; there should not be a horizontal line along the top of the tabs._
 
-Issue: **invalid literal in clean_lccn**
-* References: [Issue **454**](https://github.com/gwu-libraries/launchpad/issues/454)
-
 Issue: **unassigned 'num' var**
 * References: [Issue **458**](https://github.com/gwu-libraries/launchpad/issues/458) and **460**
 
@@ -151,6 +148,13 @@ It is not necessary to perform these tests from here.
 
 >The page with the title "Google this" displays.
 >The Details tab will not have a label "Dewey Decimal Classification" nor the value "025.50285"
+
+Issue: **invalid literal in clean_lccn**
+* References: [Issue **454**](https://github.com/gwu-libraries/launchpad/issues/454)
+>* Test Case (live): [4044046](http://gwfindit-test.wrlc.org/item/4044046)
+>* Test Case (gwfindit-test): [4044046](http://gwfindit-prod.wrlc.org/item/4044046)
+
+>The page with the title "Just and unjust wars displays
 
 ### Release: m15_001 
 Release Date: November 20, 2013
