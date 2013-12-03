@@ -62,12 +62,28 @@ It is not necessary to perform these tests from here.
 >The page with the title 'The New York teacher.' displays. There is button labelled 'Bound with item'.
 >The button links to item 12713487
 
->Issue: **unassigned 'num' var**
->* References: [Issue **458**](https://github.com/gwu-libraries/launchpad/issues/458)
->* Test Case (live): [3080699](http://gwfindit-test.wrlc.org/item/3080699)
->* Test Case (gwfindit-test): [3080699](http://gwfindit-prod.wrlc.org/item/3080699)
+>Issue: **do not show lock icon, when link is to a document at purl.access.gpo.gov**
+>* References: [Issue **417*](https://github.com/gwu-libraries/launchpad/issues/417) and **441**
+>* Test Case (live): [9239000](http://gwfindit-test.wrlc.org/item/9239000)
+>* Test Case (gwfindit-test): [9239000](http://gwfindit-prod.wrlc.org/item/9239000)
 
->The page with the title "SIGGROUP bulletin" displays.
+>The page with the title 'Defense management [electronic resource] ' displays. 
+>There is are full text online links. There are no lock icons or text saying 'GM only' or 'GT only'
+
+>Issue: **do not show lock icon, when link is to a document at purl.access.gpo.gov**
+>* References: [Issue **417*](https://github.com/gwu-libraries/launchpad/issues/417) and **441**
+>* Test Case (live): [9239000](http://gwfindit-test.wrlc.org/item/9239000)
+>* Test Case (gwfindit-test): [9239000](http://gwfindit-prod.wrlc.org/item/9239000)
+
+>The page with the title 'Defense management [electronic resource] ' displays. 
+
+>Issue: **add MARC tag 351 to details view**
+>* References: [Issue **418**](https://github.com/gwu-libraries/launchpad/issues/418) and **451**
+>* Test Case (live): [3053346 ](http://gwfindit-test.wrlc.org/item/3053346 )
+>* Test Case (gwfindit-test): [3053346 ](http://gwfindit-prod.wrlc.org/item/3053346 )
+
+>The page with the title "Mitch Snyder papers" displays. The notes include "Organized into 3 series: 
+>I. Prison Materials, 1970-1972. II. CCNV. III. Personal/Family Materials."
 
 >Issue: **missing bib['BIB_ID'] key**
 >* References: [Issue **457**](https://github.com/gwu-libraries/launchpad/issues/457)
