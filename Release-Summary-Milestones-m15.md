@@ -54,6 +54,14 @@ It is not necessary to perform these tests from here.
 
 >The page with the title 'the law as it could be' displays. There is not a Full text online link.
 
+>Issue: **change button text when link contains findit.library.gwu.edu/item/**
+>* References: [Issue **398**](https://github.com/gwu-libraries/launchpad/issues/398)
+>* Test Case (live): [12714734 ](http://gwfindit-test.wrlc.org/item/12714734 )
+>* Test Case (gwfindit-test): [12714734 ](http://gwfindit-prod.wrlc.org/item/12714734 )
+
+>The page with the title 'The New York teacher.' displays. There is button labelled 'Bound with item'.
+>The button links to item 12713487
+
 >Issue: **unassigned 'num' var**
 >* References: [Issue **458**](https://github.com/gwu-libraries/launchpad/issues/458)
 >* Test Case (live): [3080699](http://gwfindit-test.wrlc.org/item/3080699)
