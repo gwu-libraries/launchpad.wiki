@@ -86,21 +86,85 @@ It is not necessary to perform these tests from here.
 >The page with the title "Mitch Snyder papers" displays. The notes include " Executive of New York" 
 >"Central Railroad, 1886-1926, serving as president, 1885-1898; politician..."
 
->Issue: **missing bib['BIB_ID'] key**
->* References: [Issue **457**](https://github.com/gwu-libraries/launchpad/issues/457)
->* Test Case (live): [2618386](http://gwfindit-test.wrlc.org/item/2618386)
->* Test Case (gwfindit-test): [2618386](http://gwfindit-prod.wrlc.org/item/2618386)
+>Issue: **do not include the $6 subfields of 8xx fields**
+>* References: [Issue **421**](https://github.com/gwu-libraries/launchpad/issues/421) 
+>* Test Case (live): [3939828](http://gwfindit-test.wrlc.org/item/3939828)
+>* Test Case (gwfindit-test): [3939828](http://gwfindit-prod.wrlc.org/item/3939828)
 
->The page with the title "T\ai-chung ti ch\ü tung chi tso wu ti sheng ch\an kuei hua" displays 
->(unless the backslashes are removed from the data, in which case they would not appear).
+>The page with the title "Kizzu sabaibaru : ikinokoru kodomotachi no " displays. The details tab should 
+>not have other author prefixes 880-04, 880-05, or subject prefix 880-03
 
->Issue: **invalid literal in clean_lccn**
->* References: [Issue **454**](https://github.com/gwu-libraries/launchpad/issues/454)
->* Test Case (live): [4044046](http://gwfindit-test.wrlc.org/item/4044046)
->* Test Case (gwfindit-test): [4044046](http://gwfindit-prod.wrlc.org/item/4044046)
+>Issue: **do not include $7 subfield in details for tag 773**
+>* References: [Issue **426**](https://github.com/gwu-libraries/launchpad/issues/426) 
+>* Test Case (live): [206538](http://gwfindit-test.wrlc.org/item/206538)
+>* Test Case (gwfindit-test): [206538](http://gwfindit-prod.wrlc.org/item/206538)
 
->The page with the title "Just and unjust wars" displays.
+>The page with the title "The proposed amendments to the Constitution... " displays. The details tab should 
+>not have "c2as " in front of American Historical Association
 
+>Issue: **do not include $7 subfield in details for tag 773**
+>* References: [Issue **426**](https://github.com/gwu-libraries/launchpad/issues/426) 
+>* Test Case (live): [206538](http://gwfindit-test.wrlc.org/item/206538)
+>* Test Case (gwfindit-test): [206538](http://gwfindit-prod.wrlc.org/item/206538)
+
+>The page with the title "The proposed amendments to the Constitution... " displays. The details tab should 
+>not have "c2as " in front of American Historical Association
+
+>Issue: **add MARC tag 521 to the group of tags labelled Notes**
+>* References: [Issue **427**](https://github.com/gwu-libraries/launchpad/issues/427)
+>* Test Case (live): [12605379](http://gwfindit-test.wrlc.org/item/12605379)
+>* Test Case (gwfindit-test): [12605379](http://gwfindit-prod.wrlc.org/item/12605379)
+
+>The page with the title "The Cardinal" displays 
+>The words "MPAA rating: Not rated" should be included in the notes.
+
+>Issue: **add MARC tag 521 to the group of tags labelled Notes**
+>* References: [Issue **427**](https://github.com/gwu-libraries/launchpad/issues/427)
+>* Test Case (live): [12605379](http://gwfindit-test.wrlc.org/item/12605379)
+>* Test Case (gwfindit-test): [12605379](http://gwfindit-prod.wrlc.org/item/12605379)
+
+>The page with the title "The Cardinal" displays 
+>The words "MPAA rating: Not rated" should be included in the notes on the details tab.
+
+>Issue: **omit tag 049 from Details tab**
+>* References: [Issue **428**](https://github.com/gwu-libraries/launchpad/issues/428) and **452**
+>* Test Case (live): [836250](http://gwfindit-test.wrlc.org/item/836250)
+>* Test Case (gwfindit-test): [836250](http://gwfindit-prod.wrlc.org/item/836250)
+
+>The page with the title "Sermons delivered during the Second Plenar..." displays.
+>The label "OCLC Code" and values "DCUU DCUU DCUQ DCUQ" should not be displayed on the details tab.
+
+>Issue: **add OCLC number to Details tab**
+>* References: [Issue **431**](https://github.com/gwu-libraries/launchpad/issues/431) 
+>* Test Case (live): [2256589 ](http://gwfindit-test.wrlc.org/item/2256589 )
+>* Test Case (gwfindit-test): [2256589 ](http://gwfindit-prod.wrlc.org/item/2256589 )
+
+>The page with the title "Sociology and architectural design" displays.
+>The label "OCLC Number" and value "(OCoLC)10211529" should be displayed on the details tab.
+
+>Issue: **GT Qatar stacks should be ineligible for CLS**
+>* References: [Issue **434**](https://github.com/gwu-libraries/launchpad/issues/434) 
+>* Test Case (live): [12881498](http://gwfindit-test.wrlc.org/item/12881498)
+>* Test Case (gwfindit-test): [12881498](http://gwfindit-prod.wrlc.org/item/12881498)
+
+>The page with the title "The Interestings" displays.
+>There should not be a CLS "Request" link on the Qatar stacks holding
+
+>Issue: **add 022L to local settings ISSN lookup list**
+>* References: [Issue **444**](https://github.com/gwu-libraries/launchpad/issues/444) and **449**
+>* Test Case (live): [0373-6237](http://gwfindit-test.wrlc.org/issn/0373-6237)
+>* Test Case (gwfindit-test): [0373-6237](http://gwfindit-prod.wrlc.org/issn/0373-6237)
+
+>The page with the title "Bibliothèque de l'Ecole des chartes" displays.
+>There should holding from UDC
+
+>Issue: **omit tag 082 from Details tab**
+>* References: [Issue **450**](https://github.com/gwu-libraries/launchpad/issues/450) 
+>* Test Case (live): [12235289](http://gwfindit-test.wrlc.org/item/12235289)
+>* Test Case (gwfindit-test): [12235289](http://gwfindit-prod.wrlc.org/item/12235289)
+
+>The page with the title "Google this" displays.
+>The Details tab will not have a label "Dewey Decimal Classification" and the value "025.50285"
 
 ### Release: m15_001 
 Release Date: November 20, 2013
