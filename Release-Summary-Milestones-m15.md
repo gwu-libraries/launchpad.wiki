@@ -55,7 +55,7 @@ It is not necessary to perform these tests from here.
 >The page with the title 'the law as it could be' displays. There is not a Full text online link.
 
 >Issue: **change button text when link contains findit.library.gwu.edu/item/**
->* References: [Issue **398**](https://github.com/gwu-libraries/launchpad/issues/398)
+>* References: [Issue **398**](https://github.com/gwu-libraries/launchpad/issues/398) and **442**
 >* Test Case (live): [12714734 ](http://gwfindit-test.wrlc.org/item/12714734 )
 >* Test Case (gwfindit-test): [12714734 ](http://gwfindit-prod.wrlc.org/item/12714734 )
 
