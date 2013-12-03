@@ -4,7 +4,7 @@
 ### Release: m15_002 
 Release Date: December 5, 2013
 
-* **15_002** = 407 . 422 . 424 . 432 . 432 . 437 . 446 . 447 . 454 . 457 . 458 . [355] . [357] . [398] . [417] . [418] . [419] . [421] . [426] . [427] . [428] . [431] . [432] . [434] . [444] . [450]
+* **15_002** = 407 . 422 . 424 . 432 . 432 . 437 . 446 . 447 . 454 . [355] . [357] . [398] . [417] . [418] . [419] . [421] . [426] . [427] . [428] . [431] . [432] . [434] . [444] . [450] . [457] . [458]
 
 Issue: **make open library cover image loading configurable**
 * References: [Issue **407**](https://github.com/gwu-libraries/launchpad/issues/407)
@@ -33,6 +33,10 @@ Issue: **remove thin grey border line above tabs**
 
 _Retrieve any record; there should not be a horizontal line along the top of the tabs._
 
+Issue: **invalid literal in clean_lccn**
+* References: [Issue **454**](https://github.com/gwu-libraries/launchpad/issues/454)
+
+
 #### The following m15_002 tests can be done with the launchpad-autotest scripts. 
 It is not necessary to perform these tests from here.
 
@@ -42,6 +46,20 @@ It is not necessary to perform these tests from here.
 >* Test Case (gwfindit-test): [5720976](http://gwfindit-prod.wrlc.org/item/5720976)
 
 >The page with the title 'the law as it could be' displays. There is not a Full text online link.
+
+>Issue: **unassigned 'num' var**
+>* References: [Issue **458**](https://github.com/gwu-libraries/launchpad/issues/458)
+>* Test Case (live): [3080699](http://gwfindit-test.wrlc.org/item/3080699)
+>* Test Case (gwfindit-test): [3080699](http://gwfindit-prod.wrlc.org/item/3080699)
+
+>The page with the title "SIGGROUP bulletin" displays.
+
+Issue: **missing bib['BIB_ID'] key**
+* References: [Issue **457**](https://github.com/gwu-libraries/launchpad/issues/457)
+>* Test Case (live): [2618386](http://gwfindit-test.wrlc.org/item/2618386)
+>* Test Case (gwfindit-test): [2618386](http://gwfindit-prod.wrlc.org/item/2618386)
+
+>The page with the title "T\ai-chung ti ch\ü tung chi tso wu ti sheng ch\an kuei hua" displays (unless the backslashes are removed from the data, in which case they would not appear).
 
 ### Release: m15_001 
 Release Date: November 20, 2013
