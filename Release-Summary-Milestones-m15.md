@@ -85,7 +85,7 @@ It is not necessary to perform these tests from here.
 >* Test Case (live): [2377560](http://gwfindit-test.wrlc.org/item/2377560 )
 >* Test Case (gwfindit-test): [2377560](http://gwfindit-prod.wrlc.org/item/2377560)
 
->The page with the title "Mitch Snyder papers" displays. The notes include " Executive of New York" 
+>The page with the title "Chauncey M. Depew papers" displays. The notes include " Executive of New York" 
 >"Central Railroad, 1886-1926, serving as president, 1885-1898; politician..."
 
 >Issue: **do not include the $6 subfields of 8xx fields**
