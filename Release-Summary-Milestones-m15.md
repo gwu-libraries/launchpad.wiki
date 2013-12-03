@@ -70,20 +70,21 @@ It is not necessary to perform these tests from here.
 >The page with the title 'Defense management [electronic resource] ' displays. 
 >There is are full text online links. There are no lock icons or text saying 'GM only' or 'GT only'
 
->Issue: **do not show lock icon, when link is to a document at purl.access.gpo.gov**
->* References: [Issue **417**](https://github.com/gwu-libraries/launchpad/issues/417) and **441**
->* Test Case (live): [9239000](http://gwfindit-test.wrlc.org/item/9239000)
->* Test Case (gwfindit-test): [9239000](http://gwfindit-prod.wrlc.org/item/9239000)
-
->The page with the title 'Defense management [electronic resource] ' displays. 
-
 >Issue: **add MARC tag 351 to details view**
 >* References: [Issue **418**](https://github.com/gwu-libraries/launchpad/issues/418) and **451**
 >* Test Case (live): [3053346 ](http://gwfindit-test.wrlc.org/item/3053346 )
 >* Test Case (gwfindit-test): [3053346 ](http://gwfindit-prod.wrlc.org/item/3053346 )
 
->The page with the title "Mitch Snyder papers" displays. The notes include "Organized into 3 series: 
->I. Prison Materials, 1970-1972. II. CCNV. III. Personal/Family Materials."
+>The page with the title "Mitch Snyder papers" displays. The notes include "Organized into 3 series: "
+>"I. Prison Materials, 1970-1972. II. CCNV. III. Personal/Family Materials."
+
+>Issue: **add MARC tag 545 to details view.**
+>* References: [Issue **419**](https://github.com/gwu-libraries/launchpad/issues/419) and **456**
+>* Test Case (live): [2377560](http://gwfindit-test.wrlc.org/item/2377560 )
+>* Test Case (gwfindit-test): [2377560](http://gwfindit-prod.wrlc.org/item/2377560)
+
+>The page with the title "Mitch Snyder papers" displays. The notes include " Executive of New York" 
+>"Central Railroad, 1886-1926, serving as president, 1885-1898; politician..."
 
 >Issue: **missing bib['BIB_ID'] key**
 >* References: [Issue **457**](https://github.com/gwu-libraries/launchpad/issues/457)
