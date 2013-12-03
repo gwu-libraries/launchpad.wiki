@@ -4,7 +4,7 @@
 ### Release: m15_002 
 Release Date: December 5, 2013
 
-* **15_002** = 357 . 407 . 422 . 424 . 432 . 432 . 437 . 446 . [355] . [398] . [417] . [418] . [419] . [421] . [426] . [427] . [428] . [431] . [432] . [434] . [444] . [450] . [454] . [457] . [458]
+* **15_002** = 357 . 407 . 422 . 424 . 432 . 437 . 446 . [355] . [398] . [417] . [418] . [419] . [421] . [426] . [427] . [428] . [431] . [432] . [434] . [444] . [450] . [454] . [457] . [458]
 
 Issue: **set rft.genre=unknown to article for ILL**
 * References: [Issue **357**](https://github.com/gwu-libraries/launchpad/issues/357) and **443**
@@ -26,12 +26,12 @@ Issue: **do not create link to Surveyor based on non-roman characters**
 The page with the title 'Shi san jing zhu shu' displays. The Chinese characters should not be links.
 
 Issue: **Analytics: modify js to include new aggregated account**
-* References: [Issue **424**](https://github.com/gwu-libraries/launchpad/issues/424)
+* References: [Issue **424**](https://github.com/gwu-libraries/launchpad/issues/424) and **430**
 
 _Add 'aggregate._trackPageview' lines to base.html template in the Analytics js._
 
 Issue: **open a new window when the user selects an author or subject link to Surveyor**
-* References: [Issue **432**](https://github.com/gwu-libraries/launchpad/issues/432)
+* References: [Issue **432**](https://github.com/gwu-libraries/launchpad/issues/432) and **440**
 
 _Retrieve any record; select author or subject link; new window should open._
 
@@ -43,12 +43,14 @@ _Retrieve any record; there should not be a horizontal line along the top of the
 Issue: **invalid literal in clean_lccn**
 * References: [Issue **454**](https://github.com/gwu-libraries/launchpad/issues/454)
 
+Issue: **unassigned 'num' var**
+* References: [Issue **458**](https://github.com/gwu-libraries/launchpad/issues/458) and **460**
 
 #### The following m15_002 tests can be done with the launchpad-autotest scripts. 
 It is not necessary to perform these tests from here.
 
 >Issue: **ignore LOC TOC links in bib records**
->* References: [Issue **355**](https://github.com/gwu-libraries/launchpad/issues/355)
+>* References: [Issue **355**](https://github.com/gwu-libraries/launchpad/issues/355) and **445*
 >* Test Case (live): [5720976](http://gwfindit-test.wrlc.org/item/5720976)
 >* Test Case (gwfindit-test): [5720976](http://gwfindit-prod.wrlc.org/item/5720976)
 
@@ -118,14 +120,6 @@ It is not necessary to perform these tests from here.
 >The page with the title "The Cardinal" displays 
 >The words "MPAA rating: Not rated" should be included in the notes.
 
->Issue: **add MARC tag 521 to the group of tags labelled Notes**
->* References: [Issue **427**](https://github.com/gwu-libraries/launchpad/issues/427)
->* Test Case (live): [12605379](http://gwfindit-test.wrlc.org/item/12605379)
->* Test Case (gwfindit-test): [12605379](http://gwfindit-prod.wrlc.org/item/12605379)
-
->The page with the title "The Cardinal" displays 
->The words "MPAA rating: Not rated" should be included in the notes on the details tab.
-
 >Issue: **omit tag 049 from Details tab**
 >* References: [Issue **428**](https://github.com/gwu-libraries/launchpad/issues/428) and **452**
 >* Test Case (live): [836250](http://gwfindit-test.wrlc.org/item/836250)
@@ -143,7 +137,7 @@ It is not necessary to perform these tests from here.
 >The label "OCLC Number" and value "(OCoLC)10211529" should be displayed on the details tab.
 
 >Issue: **GT Qatar stacks should be ineligible for CLS**
->* References: [Issue **434**](https://github.com/gwu-libraries/launchpad/issues/434) 
+>* References: [Issue **434**](https://github.com/gwu-libraries/launchpad/issues/434) and **459**
 >* Test Case (live): [12881498](http://gwfindit-test.wrlc.org/item/12881498)
 >* Test Case (gwfindit-test): [12881498](http://gwfindit-prod.wrlc.org/item/12881498)
 
