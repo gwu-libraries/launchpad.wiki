@@ -50,7 +50,7 @@ Issue: **unassigned 'num' var**
 It is not necessary to perform these tests from here.
 
 >Issue: **ignore LOC TOC links in bib records**
->* References: [Issue **355**](https://github.com/gwu-libraries/launchpad/issues/355) and **445*
+>* References: [Issue **355**](https://github.com/gwu-libraries/launchpad/issues/355) and **445**
 >* Test Case (live): [5720976](http://gwfindit-test.wrlc.org/item/5720976)
 >* Test Case (gwfindit-test): [5720976](http://gwfindit-prod.wrlc.org/item/5720976)
 
