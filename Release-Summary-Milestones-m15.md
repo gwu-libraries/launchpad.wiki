@@ -104,14 +104,6 @@ It is not necessary to perform these tests from here.
 >The page with the title "The proposed amendments to the Constitution... " displays. The details tab should 
 >not have "c2as " in front of American Historical Association
 
->Issue: **do not include $7 subfield in details for tag 773**
->* References: [Issue **426**](https://github.com/gwu-libraries/launchpad/issues/426) 
->* Test Case (live): [206538](http://gwfindit-test.wrlc.org/item/206538)
->* Test Case (gwfindit-test): [206538](http://gwfindit-prod.wrlc.org/item/206538)
-
->The page with the title "The proposed amendments to the Constitution... " displays. The details tab should 
->not have "c2as " in front of American Historical Association
-
 >Issue: **add MARC tag 521 to the group of tags labelled Notes**
 >* References: [Issue **427**](https://github.com/gwu-libraries/launchpad/issues/427)
 >* Test Case (live): [12605379](http://gwfindit-test.wrlc.org/item/12605379)
