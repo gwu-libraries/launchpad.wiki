@@ -2,9 +2,9 @@
 > Issue numbers enclosed in square brackets [ ] can be tested using an automated tool.
 
 ### Release: m15_002 
-Release Date: December 5, 2013
+Release Date: December 20, 2013
 
-* **15_002** = 357 . 407 . 422 . 424 . 432 . 437 . 446 . [355] . [398] . [417] . [418] . [419] . [421] . [426] . [427] . [428] . [431] . [432] . [434] . [444] . [450] . [454] . [457] . [458]
+* **15_002** = 357 . 407 . 422 . 424 . 432 . 437 . 446 . [355] . [398] . [417] . [418] . [419] . [421] . [426] . [427] . [428] . [431] . [432] . [434] . [444] . [450] . [454] . [457] . [458] . [464]
 
 Issue: **set rft.genre=unknown to article for ILL**
 * References: [Issue **357**](https://github.com/gwu-libraries/launchpad/issues/357) and **443**
@@ -164,6 +164,13 @@ It is not necessary to perform these tests from here.
 >* Test Case (gwfindit-test): [3080699](http://gwfindit-prod.wrlc.org/item/3080699)
 
 >The page with the title "SIGGROUP bulletin" displays.
+
+>Issue: **exclude ISBN values containing Series from related record join**
+>* References: [Issue **464**](https://github.com/gwu-libraries/launchpad/issues/464) and **469**
+>* Test Case (live): [12235289](http://gwfindit-test.wrlc.org/item/5608770)
+>* Test Case (gwfindit-test): [12235289](http://gwfindit-prod.wrlc.org/item/5608770)
+
+>The page with the title "Shakespearean and other literary investigations with the master sleuth..." displays. There are two holdings, one from GW and the other from GM. The only call number is PR4624 .F58 2003 
 
 ### Release: m15_001 
 Release Date: November 20, 2013
