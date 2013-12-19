@@ -4,7 +4,7 @@
 ### Release: m15_002 
 Release Date: December 20, 2013
 
-* **15_002** = 357 . 407 . 422 . 424 . 432 . 437 . 446 . [355] . [398] . [417] . [418] . [419] . [421] . [426] . [427] . [428] . [431] . [432] . [434] . [444] . [450] . [454] . [457] . [458] . [464]
+* **15_002** = 357 . 407 . 422 . 424 . 432 . 437 . 446 . [355] . [398] . [417] . [418] . [419] . [420] . [421] . [426] . [427] . [428] . [431] . [432] . [434] . [444] . [450] . [454] . [457] . [458] . [464]
 
 Issue: **set rft.genre=unknown to article for ILL**
 * References: [Issue **357**](https://github.com/gwu-libraries/launchpad/issues/357) and **443**
@@ -86,6 +86,13 @@ It is not necessary to perform these tests from here.
 
 >The page with the title "Chauncey M. Depew papers" displays. The notes include " Executive of New York" 
 >"Central Railroad, 1886-1926, serving as president, 1885-1898; politician..."
+
+>Issue: **avoid erroneous match at internet archive based on LCCN alone**
+>* References: [Issue **420**](https://github.com/gwu-libraries/launchpad/issues/420) 
+>* Test Case (live): [2355382](http://gwfindit-test.wrlc.org/item/2355382)
+>* Test Case (gwfindit-test): [2355382](http://gwfindit-prod.wrlc.org/item/2355382)
+
+>The page with the title "Frank Lloyd Wright's Hanna House" displays. There is no link to Internet Archive.
 
 >Issue: **do not include the $6 subfields of 8xx fields**
 >* References: [Issue **421**](https://github.com/gwu-libraries/launchpad/issues/421) 
