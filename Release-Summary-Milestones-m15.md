@@ -88,7 +88,7 @@ It is not necessary to perform these tests from here.
 >"Central Railroad, 1886-1926, serving as president, 1885-1898; politician..."
 
 >Issue: **avoid erroneous match at internet archive based on LCCN alone**
->* References: [Issue **420**](https://github.com/gwu-libraries/launchpad/issues/420) 
+>* References: [Issue **420**](https://github.com/gwu-libraries/launchpad/issues/420) and **470**
 >* Test Case (live): [2355382](http://gwfindit-test.wrlc.org/item/2355382)
 >* Test Case (gwfindit-test): [2355382](http://gwfindit-prod.wrlc.org/item/2355382)
 
