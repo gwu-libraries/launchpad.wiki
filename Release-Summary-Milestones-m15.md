@@ -4,7 +4,7 @@
 ### Release: m15_002 
 Release Date: December 20, 2013
 
-* **15_002** = 357 . 407 . 422 . 424 . 432 . 437 . 446 . [355] . [398] . [417] . [418] . [419] . [420] . [421] . [426] . [427] . [428] . [431] . [432] . [434] . [444] . [450] . [454] . [457] . [458] . [464]
+* **15_002** = 357 . 422 . 424 . 432 . 437 . 446 . [355] . [398] . [417] . [418] . [419] . [420] . [421] . [426] . [427] . [428] . [431] . [432] . [434] . [444] . [450] . [454] . [457] . [458] . [464]
 
 Issue: **set rft.genre=unknown to article for ILL**
 * References: [Issue **357**](https://github.com/gwu-libraries/launchpad/issues/357) and **443**
@@ -12,11 +12,6 @@ Issue: **set rft.genre=unknown to article for ILL**
 * Test Case (gwfindit-test): [openurl link](http://gwfindit-test.wrlc.org/issn/0373-6237?&url_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.atitle=JEAN-FRANCOIS%20BERGIER%20%281931-2009%29&rft.aufirst=Francoise&rft.aulast=Vannotti&rft.date=2010&rft.epage=632&rft.genre=unknown&rft.issn=0373-6237&rft.issue=2&rft.jtitle=BIBLIOTHEQUE%20DE%20L%20ECOLE%20DES%20CHARTES&rft.pages=629-632&rft.spage=629&rft.stitle=BIBL%20EC%20CHARTES&rft.volume=168&rfr_id=info:sid/www.isinet.com:WoK:WOS#)
 
 The page for "Bibliothèque de l'Ecole des charte" displays. Click the Interlibrary Loan link. Scroll to the end of the URL. It should not say "...&rft.genre=unknown"
-
-Issue: **make open library cover image loading configurable**
-* References: [Issue **407**](https://github.com/gwu-libraries/launchpad/issues/407)
-
-_Check local settings for a setting like ENABLE_OPENLIBRARY_COVERS= True / False._
 
 Issue: **do not create link to Surveyor based on non-roman characters**
 * References: [Issue **422**](https://github.com/gwu-libraries/launchpad/issues/422)
