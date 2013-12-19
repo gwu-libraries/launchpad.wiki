@@ -167,8 +167,8 @@ It is not necessary to perform these tests from here.
 
 >Issue: **exclude ISBN values containing Series from related record join**
 >* References: [Issue **464**](https://github.com/gwu-libraries/launchpad/issues/464) and **469**
->* Test Case (live): [12235289](http://gwfindit-test.wrlc.org/item/5608770)
->* Test Case (gwfindit-test): [12235289](http://gwfindit-prod.wrlc.org/item/5608770)
+>* Test Case (live): [5608770](http://gwfindit-test.wrlc.org/item/5608770)
+>* Test Case (gwfindit-test): [5608770](http://gwfindit-prod.wrlc.org/item/5608770)
 
 >The page with the title "Shakespearean and other literary investigations with the master sleuth..." displays. There are two holdings, one from GW and the other from GM. The only call number is PR4624 .F58 2003 
 
