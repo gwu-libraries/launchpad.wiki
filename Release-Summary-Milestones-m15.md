@@ -129,6 +129,14 @@ It is not necessary to perform these tests from here.
 >The page with the title "Sociology and architectural design" displays.
 >The label "OCLC Number" and value "(OCoLC)10211529" should be displayed on the details tab.
 
+>Issue: **remove link to WRLC Catalog**
+>* References: [Issue **433**](https://github.com/gwu-libraries/launchpad/issues/433) and **476**
+>* Test Case (live): [2256589 ](http://gwfindit-test.wrlc.org/item/2256589 )
+>* Test Case (gwfindit-test): [2256589 ](http://gwfindit-prod.wrlc.org/item/2256589 )
+
+>The page with the title "Sociology and architectural design" displays.
+>There is no link at the top for displaying details in the WRLC catalog.
+
 >Issue: **GT Qatar stacks should be ineligible for CLS**
 >* References: [Issue **434**](https://github.com/gwu-libraries/launchpad/issues/434) and **459**
 >* Test Case (live): [12881498](http://gwfindit-test.wrlc.org/item/12881498)
