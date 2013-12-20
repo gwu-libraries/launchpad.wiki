@@ -122,7 +122,7 @@ It is not necessary to perform these tests from here.
 >The label "OCLC Code" and values "DCUU DCUU DCUQ DCUQ" should not be displayed on the details tab.
 
 >Issue: **add OCLC number to Details tab**
->* References: [Issue **431**](https://github.com/gwu-libraries/launchpad/issues/431) 
+>* References: [Issue **431**](https://github.com/gwu-libraries/launchpad/issues/431) and **465**
 >* Test Case (live): [2256589 ](http://gwfindit-test.wrlc.org/item/2256589 )
 >* Test Case (gwfindit-test): [2256589 ](http://gwfindit-prod.wrlc.org/item/2256589 )
 
@@ -146,7 +146,7 @@ It is not necessary to perform these tests from here.
 >There should holding from UDC
 
 >Issue: **omit tag 082 from Details tab**
->* References: [Issue **450**](https://github.com/gwu-libraries/launchpad/issues/450) 
+>* References: [Issue **450**](https://github.com/gwu-libraries/launchpad/issues/450) and **453**
 >* Test Case (live): [12235289](http://gwfindit-test.wrlc.org/item/12235289)
 >* Test Case (gwfindit-test): [12235289](http://gwfindit-prod.wrlc.org/item/12235289)
 
@@ -154,7 +154,7 @@ It is not necessary to perform these tests from here.
 >The Details tab will not have a label "Dewey Decimal Classification" nor the value "025.50285"
 
 >Issue: **invalid literal in clean_lccn**
->* References: [Issue **454**](https://github.com/gwu-libraries/launchpad/issues/454)
+>* References: [Issue **454**](https://github.com/gwu-libraries/launchpad/issues/454) and **471**
 >* Test Case (live): [4044046](http://gwfindit-test.wrlc.org/item/4044046)
 >* Test Case (gwfindit-test): [4044046](http://gwfindit-prod.wrlc.org/item/4044046)
 
