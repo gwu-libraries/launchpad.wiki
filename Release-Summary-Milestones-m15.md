@@ -90,7 +90,7 @@ It is not necessary to perform these tests from here.
 >The page with the title "Frank Lloyd Wright's Hanna House" displays. There is no link to Internet Archive.
 
 >Issue: **do not include the $6 subfields of 8xx fields**
->* References: [Issue **421**](https://github.com/gwu-libraries/launchpad/issues/421) 
+>* References: [Issue **421**](https://github.com/gwu-libraries/launchpad/issues/421) and **466**
 >* Test Case (live): [3939828](http://gwfindit-test.wrlc.org/item/3939828)
 >* Test Case (gwfindit-test): [3939828](http://gwfindit-prod.wrlc.org/item/3939828)
 
