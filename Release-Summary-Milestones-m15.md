@@ -14,7 +14,7 @@ Issue: **set rft.genre=unknown to article for ILL**
 The page for "Bibliothèque de l'Ecole des charte" displays. Click the Interlibrary Loan link. Scroll to the end of the URL. It should not say "...&rft.genre=unknown"
 
 Issue: **do not create link to Surveyor based on non-roman characters**
-* References: [Issue **422**](https://github.com/gwu-libraries/launchpad/issues/422)
+* References: [Issue **422**](https://github.com/gwu-libraries/launchpad/issues/422) and **477**
 * Test Case (live): [2272263](http://gwfindit-test.wrlc.org/item/2272263)
 * Test Case (gwfindit-test): [2272263](http://gwfindit-prod.wrlc.org/item/2272263)
 
