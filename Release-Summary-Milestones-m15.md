@@ -98,7 +98,7 @@ It is not necessary to perform these tests from here.
 >not have other author prefixes 880-04, 880-05, or subject prefix 880-03
 
 >Issue: **do not include $7 subfield in details for tag 773**
->* References: [Issue **426**](https://github.com/gwu-libraries/launchpad/issues/426) 
+>* References: [Issue **426**](https://github.com/gwu-libraries/launchpad/issues/426) and **467**
 >* Test Case (live): [206538](http://gwfindit-test.wrlc.org/item/206538)
 >* Test Case (gwfindit-test): [206538](http://gwfindit-prod.wrlc.org/item/206538)
 
@@ -106,7 +106,7 @@ It is not necessary to perform these tests from here.
 >not have "c2as " in front of American Historical Association
 
 >Issue: **add MARC tag 521 to the group of tags labelled Notes**
->* References: [Issue **427**](https://github.com/gwu-libraries/launchpad/issues/427)
+>* References: [Issue **427**](https://github.com/gwu-libraries/launchpad/issues/427) and **455**
 >* Test Case (live): [12605379](http://gwfindit-test.wrlc.org/item/12605379)
 >* Test Case (gwfindit-test): [12605379](http://gwfindit-prod.wrlc.org/item/12605379)
 
