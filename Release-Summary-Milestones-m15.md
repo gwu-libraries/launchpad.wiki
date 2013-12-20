@@ -31,7 +31,7 @@ Issue: **open a new window when the user selects an author or subject link to Su
 _Retrieve any record; select author or subject link; new window should open._
 
 Issue: **remove thin grey border line above tabs**
-* References: [Issue **437**](https://github.com/gwu-libraries/launchpad/issues/437)
+* References: [Issue **437**](https://github.com/gwu-libraries/launchpad/issues/437) and  **448**
 
 _Retrieve any record; there should not be a horizontal line along the top of the tabs._
 
