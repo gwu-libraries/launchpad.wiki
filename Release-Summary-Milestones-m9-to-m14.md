@@ -15,7 +15,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * **14_003** = [358] . [367] . [369] . [370] . [371] . [372] . [374] . [385] . [390]  
 * **14_002** = 380 . 379 . 378 . 377 . 376
 * **14_001** = [362] . [354] . [353] . [350] . [348] . [344] . [339] . [338] . [337] . [329] . [328] . [327] . [248] . 286 . 360 . 346 . 343 . 340
-* **13_001** = 273 . 279 . 302 . 316 . 320 . 321 . 322 . 323 . 324 
+* **13_001** = 273 . 279 . 302 . 316 . 318 . 320 . 321 . 322 . 323 . 324 
 * **12_001** = 230 . 264 . 291 . 296 . 297 . 298 . 299 . 301 . 305 . 308 . 314 . 317
 * **11_002** = 238 . 265 . 277 . 292 . 294
 * **11_001** = 042 . 254 . 259 . 271 . 272 . 278 . 280 . 281 . 282 
@@ -352,7 +352,7 @@ Feature: **Print 'Checked out' instead of 'Charged' as the item status**
 Find any item checked out from an institution other than GT. Status should say 'Checked out'
 
 Feature: **Move TN5 sersol parameter in API call to settings file** 
-* Reference: [Issue 305](https://github.com/gwu-libraries/launchpad/issues/305)
+* Reference: [Issue 318](https://github.com/gwu-libraries/launchpad/issues/318)
 
 Verify the settings file is revised. No test available in the user interface.
 
