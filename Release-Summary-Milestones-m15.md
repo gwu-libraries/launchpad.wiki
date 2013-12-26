@@ -4,17 +4,21 @@
 ### Release: m15_003 
 Release Date: tbd
 
-Issues resolved by updating GM ip address in local settings: **478,483,484,485**
-
-Issue resolved with fix of bad data: **486** Consider new issue for future test.
-
-Issue-fix to document
+Issues resolved by updating GM ip address in local settings: **478,483,484,485** Issue resolved with fix of bad data: **486** Consider new issue for future test.
 
 Issue: **m12_001 issue #264 does not work in m15_002**
 * References: [Issue **479**](https://github.com/gwu-libraries/launchpad/issues/479) 
+* Test Case (live): [7869426](http://gwfindit-prod.wrlc.org/item/7869426)
+* Test Case (gwfindit-test): [7869426](http://gwfindit-test.wrlc.org/item/7869426)
+
+The page with the title 'American Journal of Food Technology' displays. There are two GW Full text online links and a GT holding.
 
 Issue: **m15_002 #417 (re purl.access.gpo.gov) didn't merge correctly**
 * References: [Issue **480**](https://github.com/gwu-libraries/launchpad/issues/480) and **492**
+* Test Case (live): [9239000](http://gwfindit-prod.wrlc.org/item/9239000)
+* Test Case (gwfindit-test): [9239000](http://gwfindit-test.wrlc.org/item/9239000)
+
+There should not be a lock icon on the GM and GT full text links because they are to purl.access.gpo.gov
 
 Issue: **m15_002 #428 (remove OCLC code) didn't merge with master**
 * References: [Issue **481**](https://github.com/gwu-libraries/launchpad/issues/481) 
