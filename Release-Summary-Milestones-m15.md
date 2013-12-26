@@ -44,7 +44,7 @@ Issue: **record 7765645 returns not found**
 The page with the title 'Embedded computer systems' displays.
 
 ### Release: m15_002 
-Release Date: December 20, 2013
+Release Date: December 20, 2013 (rolled back 12/21 to m15_001)
 
 * **15_002** = 357 . 422 . 424 . 432 . 437 . 446 . [355] . [398] . [417] . [418] . [419] . [420] . [421] . [426] . [427] . [428] . [431] . [433] . [434] . [444] . [450] . [454] . [458] . [464]
 
