@@ -1,5 +1,19 @@
-> This page status is: **complete**. It covers m15_002, 15_001.
+> This page status is: **in progress**. It covers m15_003, 15_002, 15_001.
 > Issue numbers enclosed in square brackets [ ] can be tested using an automated tool.
+
+### Release: m15_003 
+Release Date: tbd
+
+Issues resolved by updating GM ip address in local settings: **478,483,484,485**
+Issue resolved with fix of bad data: **486** Consider new issue for future test.
+Issue-fix to document
+**479**-
+**480**-492
+**481**-
+**482**-491
+**487**-489
+**493**
+
 
 ### Release: m15_002 
 Release Date: December 20, 2013
