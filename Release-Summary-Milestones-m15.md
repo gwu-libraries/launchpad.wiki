@@ -37,7 +37,7 @@ Issue: **m10_001 issue #261 (open library link) missing in m15_002**
 The page with the title 'Life on the Mississippi' displays with an Internet Archive / Open Library full text online button.
 
 Issue: **record 7765645 returns not found**
-* References: [Issue **493**](https://github.com/gwu-libraries/launchpad/issues/493) 
+* References: [Issue **493**](https://github.com/gwu-libraries/launchpad/issues/493) and **494**
 * Test Case (live): [7765645 ](http://gwfindit-prod.wrlc.org/item/7765645 )
 * Test Case (gwfindit-test): [7765645 ](http://gwfindit-test.wrlc.org/item/7765645 )
 
