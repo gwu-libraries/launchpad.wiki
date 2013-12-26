@@ -5,13 +5,21 @@
 Release Date: tbd
 
 Issues resolved by updating GM ip address in local settings: **478,483,484,485**
+
 Issue resolved with fix of bad data: **486** Consider new issue for future test.
+
 Issue-fix to document
+
 **479**-
+
 **480**-492
+
 **481**-
+
 **482**-491
+
 **487**-489
+
 **493**
 
 
