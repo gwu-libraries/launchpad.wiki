@@ -31,9 +31,17 @@ The Details tab should not include a label for OCLC Code or the values DCUU DCUU
 
 Issue: **m10_001 issue #261 (open library link) missing in m15_002**
 * References: [Issue **487**](https://github.com/gwu-libraries/launchpad/issues/487)  and **489**
+* Test Case (live): [2253936](http://gwfindit-prod.wrlc.org/item/2253936)
+* Test Case (gwfindit-test): [2253936](http://gwfindit-test.wrlc.org/item/2253936)
+
+The page with the title 'Life on the Mississippi' displays with an Internet Archive / Open Library full text online button.
 
 Issue: **record 7765645 returns not found**
 * References: [Issue **493**](https://github.com/gwu-libraries/launchpad/issues/493) 
+* Test Case (live): [7765645 ](http://gwfindit-prod.wrlc.org/item/7765645 )
+* Test Case (gwfindit-test): [7765645 ](http://gwfindit-test.wrlc.org/item/7765645 )
+
+The page with the title 'Embedded computer systems' displays.
 
 ### Release: m15_002 
 Release Date: December 20, 2013
