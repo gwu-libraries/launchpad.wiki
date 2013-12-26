@@ -15,7 +15,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * **14_003** = [358] . [367] . [369] . [370] . [371] . [372] . [374] . [385] . [390]  
 * **14_002** = 380 . 379 . 378 . 377 . 376
 * **14_001** = [362] . [354] . [353] . [350] . [348] . [344] . [339] . [338] . [337] . [329] . [328] . [327] . [248] . 286 . 360 . 346 . 343 . 340
-* **13_001** = 273 . 279 . 302 . 316 . 318 . 320 . 321 . 322 . 323 . 324 
+* **13_001** = [273] . [279] . [302] . [318] [322] . 316 . 320 . 321 . 323 . 324 
 * **12_001** = 230 . 264 . 291 . 296 . 297 . 298 . 299 . 301 . 305 . 308 . 314 . 317
 * **11_002** = 238 . 265 . 277 . 292 . 294
 * **11_001** = 042 . 254 . 259 . 271 . 272 . 278 . 280 . 281 . 282 
@@ -180,7 +180,7 @@ _Nothing to test_. Ticket resolved by the file you are reading now.
 
 Feature: **code cleanup** 
 
-Reference: [Issue 343](https://github.com/gwu-libraries/launchpad/issues/343)
+Reference: [Issue **343**](https://github.com/gwu-libraries/launchpad/issues/343)
 _Nothing to test_. Multiple code changes including new z3950 class, key name changes for z3950 server setting, etc.
 
 Feature: **shorten ILLiad/OCLC source ID field**
@@ -193,7 +193,7 @@ The title 'Arizona State law journal' will display. Click the ILL request link a
 
 Feature: **replace availability status 'Discharged' with 'Recently Returned'**
 
-* Reference: [Issue 286](https://github.com/gwu-libraries/launchpad/issues/286)
+* Reference: [Issue **286**](https://github.com/gwu-libraries/launchpad/issues/286)
 The following bibid  was Discharged as of October 18, 2013. _They might be in a new status by the time this ticket is being tested_. After the change is applied, the wording 'Recently Returned' will be displayed.
 12528446, 13207100, 13152106
 
@@ -204,7 +204,7 @@ It is not necessary to perform these tests from here.
 
 >Feature: **Bug fix: not found in link to GT-held online text**
 
->* Reference: [Issue 350](https://github.com/gwu-libraries/launchpad/issues/350)
+>* Reference: [Issue **350**](https://github.com/gwu-libraries/launchpad/issues/350)
 >* Test Case (live): [2472439](http://findit.library.gwu.edu/item/2472439)
 >* Test Case (gwfindit-test): [2472439](http://gwfindit-test.wrlc.org/item/2472439)
 
@@ -213,7 +213,7 @@ It is not necessary to perform these tests from here.
 
 >Feature: **CLS should be false when permanent location contains MEDIA LAB**
 
->* Reference: [Issue 348](https://github.com/gwu-libraries/launchpad/issues/348)
+>* Reference: [Issue **348**](https://github.com/gwu-libraries/launchpad/issues/348)
 >* Test case (live): [13237084] (http://findit.library.gwu.edu/item/13237084)
 >* Test case (gwfindit-test): [13237084] (http://gwfindit-test.wrlc.org/item/13237084)
 
@@ -235,13 +235,13 @@ It is not necessary to perform these tests from here.
 
 >Feature: **static file jExpand.js missing**
 
->* Reference: [Issue 338](https://github.com/gwu-libraries/launchpad/issues/338)
+>* Reference: [Issue **338**](https://github.com/gwu-libraries/launchpad/issues/338)
 >Google analytics indicated the file was missing. It appears to be in the correct directory. 
 >_Nothing to test._
 
 >Feature: **Update code re WRLC Center**
 
->* Reference: [Issue 337](https://github.com/gwu-libraries/launchpad/issues/337)
+>* Reference: [Issue **337**](https://github.com/gwu-libraries/launchpad/issues/337)
 >* Test Case (live): [2344942](http://findit.library.gwu.edu/item/2344942)
 >* Test Case (gwfindit-test): [2344942](http://gwfindit-test.wrlc.org/item/2344942)
 
@@ -251,7 +251,7 @@ It is not necessary to perform these tests from here.
 
 >Feature: **Fix GT/HU bib-holding error and electronic record link**
 
->* Reference: [Issue 329](https://github.com/gwu-libraries/launchpad/issues/329)
+>* Reference: [Issue **329**](https://github.com/gwu-libraries/launchpad/issues/329)
 >* Test Case (live): [10252886](http://findit.library.gwu.edu/item/10252886)
 >* Test Case (gwfindit-test): [10252886](http://gwfindit-test.wrlc.org/item/10252886)
 
@@ -266,7 +266,7 @@ It is not necessary to perform these tests from here.
 
 >Feature: **CLS should be false when "Law Library" is contained in holding location**
 
->* Reference: [Issue 328](https://github.com/gwu-libraries/launchpad/issues/328)
+>* Reference: [Issue **328**](https://github.com/gwu-libraries/launchpad/issues/328)
 >* Test Case (live):  [5720976](http://findit.library.gwu.edu/item/5720976) 
 >* Test Case (test):  [5720976](http://gwfindit-test.wrlc.org/item/5720976)
 
@@ -284,7 +284,7 @@ It is not necessary to perform these tests from here.
 
 >Feature: **use the LCCN to find related bibs**
 
->* Reference: [Issue 248](https://github.com/gwu-libraries/launchpad/issues/248)
+>* Reference: [Issue **248**](https://github.com/gwu-libraries/launchpad/issues/248)
 >* Test Case (live): [823422](http://findit.library.gwu.edu/item/823422 )
 >* Test Case (gwfindit-test): [823422](http://gwfindit-test.wrlc.org/item/823422 )
 
@@ -298,50 +298,21 @@ Release Date: May 21, 2013
 
 Summary: Miscellaneous fixes. Revisions include CSS files, local_settings, apis, and requirements.
 
-Feature: **Switched to GW Bootswatch with hosted CDN links** 
-
-Reference: [Issue 302](https://github.com/gwu-libraries/launchpad/issues/302)
-* Test Case (live): [10000000](http://findit.library.gwu.edu/item/10000000)
-* Test Case (gwfindit-test): [10000000](http://gwfindit-test.wrlc.org/item/10000000)
-
-Subtle UI change; verify CDN links are used by viewing the source of the page. Near top of page, script tags should reference netdna.bootstrapcdn.com
-
 Features: **Group of fixes regarding Interlibrary loan protocol, encoding**
 
-1. Use query_string for ILL urls rather than query_string_encoded. [Issue 320](https://github.com/gwu-libraries/launchpad/issues/320)
-2. Use HTTPS in links to ILLiad rather than HTTP. [Issue 324](https://github.com/gwu-libraries/launchpad/issues/324)
-3. Decode ILLiad link before passing the user through. [Issue 321](https://github.com/gwu-libraries/launchpad/issues/321)
+1. Use query_string for ILL urls rather than query_string_encoded. 
+Reference [Issue **320**](https://github.com/gwu-libraries/launchpad/issues/320)
+
+2. Use HTTPS in links to ILLiad rather than HTTP. 
+Reference [Issue **324**](https://github.com/gwu-libraries/launchpad/issues/324)
+
+3. Decode ILLiad link before passing the user through. 
+Reference [Issue **321**](https://github.com/gwu-libraries/launchpad/issues/321)
 
 * Test Case (live): [/issn/0001-0329](http://findit.library.gwu.edu/issn/0001-0329)
 * Test Case (gwfindit-test): [/issn/0001-0329](http://gwfindit-test.wrlc.org/issn/0001-0329)
 
 As a result of the above three issues, when you continue to the ILL form it should NOT display encoded values.
-
-Feature: **Bug Fix: GT and GM items with no matching record in WRLC**
-(see Issue 279 re GT)
-* Reference: [Issue 273](https://github.com/gwu-libraries/launchpad/issues/273)
-* Test Case (live): [m2001110](http://findit.library.gwu.edu/item/m2001110)
-* Test Case (gwfindit-test): [m2001110](http://gwfindit-test.wrlc.org/item/m2001110)
-
-The result should show GM's holding for Public policy in Asia.
-
-Possible new issue regarding title format from z39_50.
-Public policy in Asiaimplications for business and government (sic). Title is 245a Public Policy in Asia, 245h [electronic resource], 245b implications for business and government.
-
-Feature: **Bug Fix: Handle GT bib with no related WRLC record**
-
-* Reference: [Issue 279](https://github.com/gwu-libraries/launchpad/issues/279)
-* Test Case (live): [b23540552](http://findit.library.gwu.edu/item/b12450500)
-* Test Case (gwfindit-test): [b23540552](http://gwfindit-test.wrlc.org/item/b12450500)
-
-The result should display GT's items for call number E664.T7 U5. The URL will end with item/b12450500
-
-Feature: **Bug Fix: Handle case where one bad OCLC value does not reject valid numbers**
-* Reference: [Issue 322](https://github.com/gwu-libraries/launchpad/issues/322)
-* Test Case (live): http://findit.library.gwu.edu/oclc/(OCoLC)751341
-* Test Case (gwfindit-test): http://gwfindit-test.wrlc.org/oclc/(OCoLC)751341
-
-The title for bibid item/6961368 Is Shakespeare dead? should be displayed.
 
 Feature: **Print 'Checked out' instead of 'Charged' as the item status**
 
@@ -351,10 +322,47 @@ Feature: **Print 'Checked out' instead of 'Charged' as the item status**
 
 Find any item checked out from an institution other than GT. Status should say 'Checked out'
 
-Feature: **Move TN5 sersol parameter in API call to settings file** 
-* Reference: [Issue 318](https://github.com/gwu-libraries/launchpad/issues/318)
+Feature: **toggle OpenURL information**
 
-Verify the settings file is revised. No test available in the user interface.
+* Reference: [Issues 316] https://github.com/gwu-libraries/launchpad/issues/316)
+
+>Feature: **Bug Fix: GT and GM items with no matching record in WRLC**
+>(see Issue 279 re GT)
+>* Reference: [Issue **273**](https://github.com/gwu-libraries/launchpad/issues/273)
+>* Test Case (live): [m2001110](http://findit.library.gwu.edu/item/m2001110)
+>* Test Case (gwfindit-test): [m2001110](http://gwfindit-test.wrlc.org/item/m2001110)
+
+>The result should show GM's holding for Public policy in Asia.
+
+>Possible new issue regarding title format from z39_50.
+>Public policy in Asiaimplications for business and government (sic). Title is 245a Public Policy in Asia, >245h [electronic resource], 245b implications for business and government.
+
+>Feature: **Bug Fix: Handle GT bib with no related WRLC record**
+
+>* Reference: [Issue **279**](https://github.com/gwu-libraries/launchpad/issues/279)
+>* Test Case (live): [b23540552](http://findit.library.gwu.edu/item/b12450500)
+>* Test Case (gwfindit-test): [b23540552](http://gwfindit-test.wrlc.org/item/b12450500)
+
+>The result should display GT's items for call number E664.T7 U5. The URL will end with item/b12450500
+
+>Feature: **Switched to GW Bootswatch with hosted CDN links** 
+
+>Reference: [Issue **302**](https://github.com/gwu-libraries/launchpad/issues/302)
+>* Test Case (live): [10000000](http://findit.library.gwu.edu/item/10000000)
+>* Test Case (gwfindit-test): [10000000](http://gwfindit-test.wrlc.org/item/10000000)
+
+>Subtle UI change; verify CDN links are used by viewing the source of the page. Near top of page, script >tags should reference netdna.bootstrapcdn.com
+
+>Feature: **Bug Fix: Handle case where one bad OCLC value does not reject valid numbers**
+>* Reference: [Issue **322**](https://github.com/gwu-libraries/launchpad/issues/322)
+>* Test Case (live): http://findit.library.gwu.edu/oclc/(OCoLC)751341
+>* Test Case (gwfindit-test): http://gwfindit-test.wrlc.org/oclc/(OCoLC)751341
+
+>The title for bibid item/6961368 Is Shakespeare dead? should be displayed.
+
+>Feature: **Move TN5 sersol parameter in API call to settings file** 
+>* Reference: [Issue 318](https://github.com/gwu-libraries/launchpad/issues/318)
+
 
 ## Release: m12_001 / m12_002
 Release Date: Test deployment Rescheduled for April 23, 2013
