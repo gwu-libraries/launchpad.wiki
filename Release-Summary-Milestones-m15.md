@@ -10,18 +10,23 @@ Issue resolved with fix of bad data: **486** Consider new issue for future test.
 
 Issue-fix to document
 
-**479**-
+Issue: **m12_001 issue #264 does not work in m15_002**
+* References: [Issue **479**](https://github.com/gwu-libraries/launchpad/issues/479) 
 
-**480**-492
+Issue: **m15_002 #417 (re purl.access.gpo.gov) didn't merge correctly**
+* References: [Issue **480**](https://github.com/gwu-libraries/launchpad/issues/480) and **492**
 
-**481**-
+Issue: **m15_002 #428 (remove OCLC code) didn't merge with master**
+* References: [Issue **481**](https://github.com/gwu-libraries/launchpad/issues/481) 
 
-**482**-491
+Issue: **missing dict key not checked defensively**
+* References: [Issue **482**](https://github.com/gwu-libraries/launchpad/issues/482) and **491**
 
-**487**-489
+Issue: **m10_001 issue #261 (open library link) missing in m15_002**
+* References: [Issue **487**](https://github.com/gwu-libraries/launchpad/issues/487)  and **489**
 
-**493**
-
+Issue: **record 7765645 returns not found**
+* References: [Issue **493**](https://github.com/gwu-libraries/launchpad/issues/493) 
 
 ### Release: m15_002 
 Release Date: December 20, 2013
