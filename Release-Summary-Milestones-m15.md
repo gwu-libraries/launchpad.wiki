@@ -6,7 +6,9 @@ Release Date: tbd
 
 Issues resolved by updating GM ip address in local settings: **478,483,484,485** Issue resolved with fix of bad data: **486** Consider new issue for future test.
 
-Issue: **m12_001 issue 264 does not work in m15_002**
+Issue: **m12_001 issue 264 does not work in m15_002** and
+
+Issue: **missing dict key not checked defensively**
 * References: [Issue **479**](https://github.com/gwu-libraries/launchpad/issues/479) and **491** / 482 
 * Test Case (live): [7869426](http://gwfindit-prod.wrlc.org/item/7869426)
 * Test Case (gwfindit-test): [7869426](http://gwfindit-test.wrlc.org/item/7869426)
@@ -26,13 +28,6 @@ Issue: **m15_002 #428 (remove OCLC code) didn't merge with master**
 * Test Case (gwfindit-test): [836250](http://gwfindit-test.wrlc.org/item/836250)
 
 The Details tab should not include a label for OCLC Code or the values DCUU DCUU DCUQ DCUQ
-
-Issue: **missing dict key not checked defensively**
-* References: [Issue **482**](https://github.com/gwu-libraries/launchpad/issues/482) and **491** and 479
-* Test Case (live): [7869426](http://gwfindit-prod.wrlc.org/item/7869426)
-* Test Case (gwfindit-test): [7869426](http://gwfindit-test.wrlc.org/item/7869426)
-
-The page with the title 'American Journal of Food Technology' displays. There are two GW Full text online links and a GT holding.
 
 Issue: **m10_001 issue #261 (open library link) missing in m15_002**
 * References: [Issue **487**](https://github.com/gwu-libraries/launchpad/issues/487)  and **489**
