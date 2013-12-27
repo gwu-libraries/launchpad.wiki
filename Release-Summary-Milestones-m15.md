@@ -1,5 +1,5 @@
 > This page status is: **in progress**. It covers m15_003, 15_002, 15_001.
-> Issue numbers enclosed in square brackets [ ] can be tested using an automated tool.
+> Issue numbers enclosed in square brackets [ ] can be tested using casperjs automated scripts (see launchpad-autotest repository).
 
 ### Release: m15_003 
 Release Date: tbd
