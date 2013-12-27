@@ -2,7 +2,7 @@ Visit the auto-generated index on the [Pages] (https://github.com/gwu-libraries/
 
 ### m#	Issues
 
-Histogram - most recent first
+Histogram - most recent first. Bracketed [ id ] indicates available casperjs automated test.
 
 [m15] (https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestones-m15)
 * **15_003** = [479] . [480]. [481] . [482] . [487] . [493]
