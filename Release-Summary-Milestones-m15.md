@@ -9,7 +9,7 @@ Release Date: tbd
 Issues resolved by updating GM ip address in local settings: **478,483,484,485** Issue resolved with fix of bad data: **486** Consider new issue for future test.
 
 Issue: **m12_001 issue 264 does not work in m15_002** 
-
+and
 Issue: **missing dict key not checked defensively**
 * References: [Issue **479**](https://github.com/gwu-libraries/launchpad/issues/479) and **482** / 491
 * Test Case (live): [7869426](http://gwfindit-prod.wrlc.org/item/7869426)
