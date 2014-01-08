@@ -8,6 +8,10 @@ Optionally, the flag that excludes Newspaper Articles could also be added
 
 > s.fvf%5B%5D=ContentType%2CNewspaper+Article%2Ct
 
+Or, only include items in the catalog:
+
+> s.cmd=addTextFilter(SourceType%5C:%5C(%22Library+Catalog%22%5C))
+
 Use a plus symbol (+) to represent spacing between search terms.
 
 Optionally, use these codes to represent certain characters:
