@@ -323,4 +323,5 @@ It is not necessary to perform these tests from here.
 >Click on a Series link to verify it opens Surveyor with a search by the Series.
 
 ### Continue
-[Milestones m9-m14](https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestones-m9-to-m14)
+< [Milestones m9-m14](https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestones-m9-to-m14)
+m15 > [Milestone m16] (https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestone-m16)
