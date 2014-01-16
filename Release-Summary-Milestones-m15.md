@@ -10,7 +10,7 @@ Feature: **Launchpad displays non-Roman character sets**.
 * Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
 
 ### Release: m15_003 
-Release Date: tbd
+Release Date: January 6, 2014
 
 * **15_003** = [479] . [480]. [481] . [482] . [487] . [493]
 
@@ -323,5 +323,5 @@ It is not necessary to perform these tests from here.
 >Click on a Series link to verify it opens Surveyor with a search by the Series.
 
 ### Continue
-< [Milestones m9-m14](https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestones-m9-to-m14)
-m15 > [Milestone m16] (https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestone-m16)
+< Previous [Milestones m9-m14](https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestones-m9-to-m14)
+| m15 | [Milestone m16] (https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestone-m16) Next >
