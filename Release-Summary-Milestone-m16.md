@@ -19,5 +19,5 @@ These issues are related to user interface changes which may be verified through
 * **16_001** = [508] . [512]
 
 These issues may require manual testing
-* **16_001** = 249 . 260 .345 . 352 . 407 . 412 . 429 . 474 . 475
+* **16_001** = 260 .345 . 352 . 407 . 412 . 429 . 474 . 475
 
