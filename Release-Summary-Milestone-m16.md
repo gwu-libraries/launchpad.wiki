@@ -1,4 +1,4 @@
-> This page status is: **in progrerss**. It covers m16_001.
+> This page status is: **in progress**. It covers m16_001.
 > Issue numbers enclosed in square brackets [ ] can be tested using casperjs automated scripts (see launchpad-autotest repository).
 
 ## Release: All
