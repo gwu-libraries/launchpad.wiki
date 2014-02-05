@@ -1,6 +1,6 @@
 [JSON-LD](http://json-ld.org/) is a relatively new [W3C recommendation](http://www.w3.org/TR/json-ld/) for expressing Linked Data in JSON. Even though it is a new standard, it has been in development for a few years, and has been used fairly heavily already, notably by the [DPLA](http://dp.la/info/developers/codex/) in the library space. If you get bored of reading specifications, I recommend Markus Lanthaler's talk [Building Next-Gen Web APIs with JSON-LD and Hydra](http://www.youtube.com/watch?v=tRTD2W4W8G4). It has a nice discussion of how JSON-LD fits in with more traditional Web APIs, which includes the approach taken in Launchpad (REST + JSON). Although you can probably tune out on the Hydra (not that Hydra) part in the 2nd half.
 
-The basic idea is that you add `context` to your JSON so that people know what you mean when you say something has a given `title`. For example instead of simply saying:
+The basic idea is that you add a `context` key to your JSON so that people know what you mean when you say something has a given `title`. For example instead of simply saying:
 
 ```json
 {
