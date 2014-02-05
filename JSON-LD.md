@@ -50,13 +50,13 @@ To that end I thought I would show a brief/simple example of [a Launchpad item](
       "addressRegion": "NJ"
     }
   },
+  "numberOfPages": 352,
   "inLanguage": "eng",
   "isbn": "0470277408",
   "sameAs": [
     "http://www.worldcat.org/oclc/243547687",
     "http://lccn.loc.gov/2008047039"
-  ], 
-  "numberOfPages": 352
+  ]
 }
 ```
 
