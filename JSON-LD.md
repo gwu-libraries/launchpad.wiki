@@ -19,12 +19,12 @@ you say:
 }
 ```
 
-This allows you document exactly what you mean by particular property names, and (in theory) allows others to interoperate easier with you. The library tradition of using a shared understanding of MARC to perform cooperative cataloging make the concept of JSON-LD kind of familiar, and perhaps, compelling? Also, there is possibly some PR value to say GWU is aligning with DPLA? There might also be an opportunity to push DPLA towards using schema.org as a vocabulary as Launchpad has in its HTML?
+This allows you document exactly what you mean by particular property names, and (in theory) allows others to interoperate easier with you. The library tradition of using a shared understanding of MARC to perform cooperative cataloging make the concept of JSON-LD kind of familiar, and perhaps, compelling? Also, there is possibly some PR value to say GWU is aligning with DPLA? There might also be an opportunity to nudge DPLA towards using schema.org as a vocabulary as Launchpad has in its HTML? Or we could instead decide to align with Europeana and DPLA's use of Dublin Core.
 
 Example
 -------
 
-To that end I thought I would show a brief/simple example of [a Launchpad item](http://findit.library.gwu.edu/item/7664616) as JSON-LD:
+To that end I thought I would show a brief/simple example of [a Launchpad item](http://findit.library.gwu.edu/item/7664616) as JSON-LD using Schema.org:
 
 ```json
 {
@@ -57,4 +57,4 @@ To that end I thought I would show a brief/simple example of [a Launchpad item](
   ]
 ```
 
-TODO: add holdings
+TODO: do some research to see if there is a good holdings vocabulary we can use, or create one.
