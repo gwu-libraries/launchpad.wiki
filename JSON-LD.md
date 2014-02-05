@@ -62,18 +62,21 @@ To that end I thought I would show a brief/simple example of [a Launchpad item](
   "offers": [
     {
       "seller": "George Washington University",
+      "availableAtOrFrom": "Gelman stacks",
       "sku": "D1691.H64 2009",
       "status": "http://purl.org/goodrelations/v1#LeaseOut", 
       "serialNumber": "8988479"
     },
     {
       "seller": "Catholic University",
+      "availableAtOrFrom": "Mullen Library stacks",
       "sku": "D1691.H64 2009",
       "status": "http://purl.org/goodrelations/v1#LeaseOut", 
       "serialNumber": "9068409"
     },
     {
       "seller": "American University",
+      "availabilityAtOrFrom": "LIB stacks",
       "sku": "D1691.H64 2009",
       "status": "http://schema.org/OutOfStock", 
       "serialNumber": "8789370"
