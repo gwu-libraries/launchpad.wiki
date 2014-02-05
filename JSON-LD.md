@@ -1,0 +1,60 @@
+[JSON-LD](http://json-ld.org/) is a relatively new [W3C recommendation](http://www.w3.org/TR/json-ld/) for expressing Linked Data in JSON. Even though it is a new standard, it has been in development for a few years, and has been used fairly heavily already, notably by the [DPLA](http://dp.la/info/developers/codex/) in the library space. If you get bored of reading specifications, I recommend Markus Lanthaler's talk [Building Next-Gen Web APIs with JSON-LD and Hydra](http://www.youtube.com/watch?v=tRTD2W4W8G4). It has a nice discussion of how JSON-LD fits in with more traditional Web APIs, which includes the approach taken in Launchpad (REST + JSON). Although you can probably tune out on the Hydra (not that Hydra) part in the 2nd half.
+
+The basic idea is that you add `context` to your JSON so that people know what you mean when you say something has a given `title`. For example instead of simply saying:
+
+```json
+{
+  "title": "Huckleberry Finn"
+}
+```
+
+you say:
+
+```json
+{ 
+  "context": {
+    "title": "http://purl.org/dcterms/title"
+   },
+   "title": "Huckleberry Finn"
+}
+```
+
+This allows you document exactly what you mean by particular property names, and (in theory) allows others to interoperate easier with you. The library tradition of using a shared understanding of MARC to perform cooperative cataloging make the concept of JSON-LD kind of familiar, and perhaps, compelling? Also, there is possibly some PR value to say GWU is aligning with DPLA? There might also be an opportunity to push DPLA towards using schema.org as a vocabulary as Launchpad has in its HTML?
+
+Example
+-------
+
+To that end I thought I would show a brief/simple example of [a Launchpad item](http://findit.library.gwu.edu/item/7664616) as JSON-LD:
+
+```json
+{
+  "context" {
+    "@vocab": "http://schema.org"
+  }
+  "@type": "Book",
+  "title": "Planet water : investing in the world's most valuable resource",
+  "author": "Hoffmann, Stephen J., 1955-",
+  "about": [
+    "Water quality management",
+    "Water resources development -- Economic aspects",
+    "Water-supply -- Economic aspects"
+   ],
+   "datePublished": "2009",
+   "publisher": {
+     "name": "Wiley",
+     "address": {
+       "addressLocality": "Hoboken",
+       "addressRegion": "NJ"
+     }
+   },
+   "inLanguage": "eng",
+   "isbn": "0470277408",
+   "sameAs": [
+     "http://www.worldcat.org/oclc/243547687",
+     "http://lccn.loc.gov/2008047039"
+   ], 
+   "numberOfPages": 352
+  ]
+```
+
+TODO: add holdings
