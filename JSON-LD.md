@@ -32,7 +32,7 @@ To that end I thought I would show a brief/simple example of [a Launchpad item](
     "@vocab": "http://schema.org"
   },
   "@type": "Book",
-  "title": "Planet water : investing in the world's most valuable resource",
+  "name": "Planet water : investing in the world's most valuable resource",
   "author": "Hoffmann, Stephen J., 1955-",
   "about": [
     "Water quality management",
