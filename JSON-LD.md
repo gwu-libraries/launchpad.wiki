@@ -38,23 +38,23 @@ To that end I thought I would show a brief/simple example of [a Launchpad item](
     "Water quality management",
     "Water resources development -- Economic aspects",
     "Water-supply -- Economic aspects"
-   ],
-   "datePublished": "2009",
-   "publisher": {
-     "name": "Wiley",
-     "address": {
-       "addressLocality": "Hoboken",
-       "addressRegion": "NJ"
-     }
-   },
-   "inLanguage": "eng",
-   "isbn": "0470277408",
-   "sameAs": [
-     "http://www.worldcat.org/oclc/243547687",
-     "http://lccn.loc.gov/2008047039"
-   ], 
-   "numberOfPages": 352
-  ]
+  ],
+  "datePublished": "2009",
+  "publisher": {
+    "name": "Wiley",
+    "address": {
+      "addressLocality": "Hoboken",
+      "addressRegion": "NJ"
+    }
+  },
+  "inLanguage": "eng",
+  "isbn": "0470277408",
+  "sameAs": [
+    "http://www.worldcat.org/oclc/243547687",
+    "http://lccn.loc.gov/2008047039"
+  ], 
+  "numberOfPages": 352
+}
 ```
 
 TODO: do some research to see if there is a good holdings vocabulary we can use, or create one.
