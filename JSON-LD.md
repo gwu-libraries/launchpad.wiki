@@ -80,4 +80,4 @@ To that end I thought I would show a brief/simple example of [a Launchpad item](
 }
 ```
 
-You can see the holdings are expressed using Schema.org following [some work](http://www.w3.org/community/schemabibex/wiki/Holdings_via_Offer) done in the SchemaBibExtend community. It feels a bit strange to be marking up holdings like they are products. We could use the @context to alias `seller` to `property` etc, or we could decide to just create our own vocabulary. It might be worthwhile to do a bit more research to see if other people have represented holdings in RDF that we could reuse.
+You can see the holdings are expressed using Schema.org following [some work](http://www.w3.org/community/schemabibex/wiki/Holdings_via_Offer) done in the SchemaBibExtend community. It feels a bit strange to be marking up holdings like they are products. We could use the `@context` to alias `seller` to `property` etc, or we could decide to just create our own vocabulary. It might be worthwhile to do a bit more research to see if other people have represented holdings in RDF that we could reuse.
