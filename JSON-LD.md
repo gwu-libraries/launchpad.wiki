@@ -33,7 +33,10 @@ To that end I thought I would show a brief/simple example of [a Launchpad item](
   },
   "@type": "Book",
   "name": "Planet water : investing in the world's most valuable resource",
-  "author": "Hoffmann, Stephen J., 1955-",
+  "author": {
+    "name": "Hoffmann, Stephen J.",
+    "birthDate": "1955"
+  },
   "about": [
     "Water quality management",
     "Water resources development -- Economic aspects",
