@@ -2,12 +2,14 @@
 > Issue numbers enclosed in square brackets [ ] can be tested using casperjs automated scripts (see launchpad-autotest repository).
 
 ## Release: All
-Feature: **Launchpad displays non-Roman character sets**. 
+Feature: **Always show title and bibliographic info to the right of a book jacket thumbnail**. 
 
-* Reference: Django patch applied. [README](https://github.com/gwu-libraries/launchpad/blob/master/README.md) 
+* Reference: [251](https://github.com/gwu-libraries/launchpad/issues/251) 
 
-* Test Cases (live): [8876792 ](http://findit.library.gwu.edu/item/8876792 ) French diacritics; [11748640 ](http://findit.library.gwu.edu/item/11748640 ) German diacritics; [7771985](http://findit.library.gwu.edu/item/7771985) Chinese characters.
-* Test Cases (gwfindit-test): [8876792 ](http://gwfindit-test.wrlc.org/item/8876792 ) French diacritics; [11748640 ](http://gwfindit-test.wrlc.org/item/11748640 ) German diacritics; [7771985](http://gwfindit-test.wrlc.org/item/7771985) Chinese characters.
+* Test Case (live): [5622951](http://findit.library.gwu.edu/item/5622951)  [5622951]
+* Test Cases (gwfindit-test): [5622951](http://gwfindit-test.wrlc.org/item/5622951) [5622951 ]
+The page with this long title displays. The book jacket is displayed at the top left.
+Horses / photographs by Michael Eastman ; introductions by Jane Smiley and William H. Gass
 
 ### Release: m16_001 
 Release Date: Approximately February 11, 2014
@@ -20,4 +22,5 @@ These issues are related to user interface changes which may be verified through
 
 These issues may require manual testing
 * **16_001** = 251 . 260 .345 . 352 . 401 . 407 . 410 . 412 . 423 . 429 . 474 . 475
+
 
