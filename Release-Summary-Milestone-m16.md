@@ -1,15 +1,6 @@
 > This page status is: **in progress**. It covers m16_001.
 > Issue numbers enclosed in square brackets [ ] can be tested using casperjs automated scripts (see launchpad-autotest repository).
 
-## Release: All
-Feature: **Always show title and bibliographic info to the right of a book jacket thumbnail**. 
-
-* Reference: [251](https://github.com/gwu-libraries/launchpad/issues/251) 
-
-* Test Case (live): [5622951](http://findit.library.gwu.edu/item/5622951)  [5622951]
-* Test Cases (gwfindit-test): [5622951](http://gwfindit-test.wrlc.org/item/5622951) [5622951 ]
-The page with this long title displays. The book jacket is displayed at the top left.
-Horses / photographs by Michael Eastman ; introductions by Jane Smiley and William H. Gass
 
 ### Release: m16_001 
 Release Date: Approximately February 11, 2014
@@ -23,4 +14,11 @@ These issues are related to user interface changes which may be verified through
 These issues may require manual testing
 * **16_001** = 251 . 260 .345 . 352 . 401 . 407 . 410 . 412 . 423 . 429 . 474 . 475
 
+Feature: **Always show title and bibliographic info to the right of a book jacket thumbnail**. 
 
+* Reference: [251](https://github.com/gwu-libraries/launchpad/issues/251) 
+
+* Test Case (live): [5622951](http://findit.library.gwu.edu/item/5622951)  [5622951]
+* Test Cases (gwfindit-test): [5622951](http://gwfindit-test.wrlc.org/item/5622951) [5622951 ]
+The page with this long title displays. The book jacket is displayed at the top left.
+Horses / photographs by Michael Eastman ; introductions by Jane Smiley and William H. Gass
