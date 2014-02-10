@@ -6,13 +6,13 @@
 Release Date: Approximately February 11, 2014
 
 These issues are related to user interface changes which may be verified through automated testing
-* **16_001** = [198] . [227] . [233] . [249] 
+* **16_001** = [198] . [227] . [233] . [249] . [260]
 * **16_001** = [349] . [356] . [375] . [381] . [382] . [386] . [387] . [392] . [399]
 * **16_001** = [402] . [406] . [435] . [473] . [495]
 * **16_001** = [508] . [512] . [516] . [518]
 
 These issues may require manual testing
-* **16_001** = 251 . 260 .345 . 352 . 401 . 407 . 410 . 412 . 423 . 429 . 474 . 475
+* **16_001** = 251 . 345 . 352 . 401 . 407 . 410 . 412 . 423 . 429 . 474 . 475
 
 Feature: **Always show title and bibliographic info to the right of a book jacket thumbnail**. 
 
