@@ -27,7 +27,7 @@ Feature: **revisit db client encoding / django patch**.
 
 * Reference: [Issue 345](https://github.com/gwu-libraries/launchpad/issues/345)
 Check base.py and wsgi.py.template for proper settings.
-> '''
+'''
 import os
 os.environ.setdefault("DJANGO_SETTINGS_MODULE", "lp.settings")
 # Adjust because Voyager in Oracle *requires* ASCII-encoded connections
