@@ -22,3 +22,19 @@ Feature: **Always show title and bibliographic info to the right of a book jacke
 
 The page with this long title displays. The book jacket is displayed at the top left.
 Horses / photographs by Michael Eastman ; introductions by Jane Smiley and William H. Gass
+
+Feature: **revisit db client encoding / django patch**. 
+
+* Reference: [Issue 345](https://github.com/gwu-libraries/launchpad/issues/345)
+Check base.py and wsgi.py.template for proper settings.
+'''
+import os
+
+os.environ.setdefault("DJANGO_SETTINGS_MODULE", "lp.settings")
+
+# Adjust because Voyager in Oracle *requires* ASCII-encoded connections
+from django.db.backends.oracle.base import _setup_environment
+_setup_environment([
+    ('NLS_LANG', '.US7ASCII'),
+])'''
+
