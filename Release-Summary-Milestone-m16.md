@@ -14,7 +14,7 @@ These issues are related to user interface changes which may be verified through
 * **16_001** = [508] . [512] . [516] . [518]
 
 These issues may require manual testing
-* **16_001** = 251 . 345 . 352 . 401 . 412 . 429 . 474 . 475
+* **16_001** = 251 . 345 . 352 . 401 . 412/423 . 429 . 474 . 475
 
 Feature: **Always show title and bibliographic info to the right of a book jacket thumbnail**. 
 
