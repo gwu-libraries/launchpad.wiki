@@ -46,3 +46,11 @@ Check urls.py for two entries.
 url(r'^oclc/\(OCoLC\)on(?P<oclc>\d{6,10})$', 'oclc'),
 url(r'^oclc/\(OCoLC\)on(?P<oclc>\d{6,10})$', 'oclc'),
 ```
+
+Feature: **Display black font for all online resource labels for other libraries**. 
+
+* Reference: [Issue 401](https://github.com/gwu-libraries/launchpad/issues/401) and 490
+* Test Case (live): [2262190](http://findit.library.gwu.edu/item/5622951)  [2262190]
+* Test Cases (gwfindit-test): [2262190](http://gwfindit-test.wrlc.org/item/5622951) [2262190]
+
+Page with title "Communications of the ACM" displays. Scroll down, verify AU Only, UDC Only, GT Only, MU Only online resource labels are black font.
