@@ -5,14 +5,16 @@
 ### Release: m16_001 
 Release Date: Approximately February 11, 2014
 
-These issues are related to user interface changes which may be verified through automated testing
-* **16_001** = [198] . [227] . [233] . [249] . [260]
+These issues are related to user interface changes which may be verified through automated testing. Those marked [000g] verify that a change is present in the git repository.
+
+* **16_001** = [260g] . [407g] . [410g] 
+* **16_001** = [198] . [227] . [233] . [249] 
 * **16_001** = [349] . [356] . [375] . [381] . [382] . [386] . [387] . [392] . [399]
-* **16_001** = [402] . [406] . [407] . [435] . [473] . [495]
+* **16_001** = [402] . [406] . [435] . [473] . [495]
 * **16_001** = [508] . [512] . [516] . [518]
 
 These issues may require manual testing
-* **16_001** = 251 . 345 . 352 . 401 . 410 . 412 . 423 . 429 . 474 . 475
+* **16_001** = 251 . 345 . 352 . 401 . 412 . 423 . 429 . 474 . 475
 
 Feature: **Always show title and bibliographic info to the right of a book jacket thumbnail**. 
 
