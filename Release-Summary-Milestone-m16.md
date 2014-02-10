@@ -49,7 +49,7 @@ url(r'^oclc/\(OCoLC\)on(?P<oclc>\d{6,10})$', 'oclc'),
 
 Feature: **Display black font for all online resource labels for other libraries**. 
 
-* Reference: [Issue 401](https://github.com/gwu-libraries/launchpad/issues/401) and 490
+* Reference: [Issue 401](https://github.com/gwu-libraries/launchpad/issues/401) and 504
 * Test Case (live): [2262190](http://findit.library.gwu.edu/item/5622951)  [2262190]
 * Test Cases (gwfindit-test): [2262190](http://gwfindit-test.wrlc.org/item/5622951) [2262190]
 
