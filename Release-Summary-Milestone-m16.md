@@ -11,10 +11,10 @@ These issues are related to user interface changes which may be verified through
 * **16_001** = [198] . [227] . [233] . [249] 
 * **16_001** = [349] . [356] . [375] . [381] . [386] . [387] . [392] . [399]
 * **16_001** = [402] . [406] . [435] . [473] . [495]
-* **16_001** = [508] . [512] . [516] . [518] . [534] . [536] . [538] . [539] . [540] . [541]
+* **16_001** = [508] . [512] . [516] . [518] . [534] . [536] . [538] . [540] . [541]
 
 These issues may require manual testing
-* **16_001** = 251 . 345 . 352 . 401 . 429 . 474 . 475
+* **16_001** = 251 . 345 . 352 . 401 . 429 . 474 . 475 . 539
 
 Feature: **Always show title and bibliographic info to the right of a book jacket thumbnail**. 
 
@@ -56,3 +56,11 @@ Feature: **Display black font for all online resource labels for other libraries
 * Test Cases (gwfindit-test): [2262190](http://gwfindit-test.wrlc.org/item/5622951) [2262190]
 
 Page with title "Communications of the ACM" displays. Scroll down, verify AU Only, UDC Only, GT Only, MU Only online resource labels are black font.
+
+Feature: **If item is from WRLC, CLS Eligible is true even if item status has a DUE date**. 
+
+* Reference: [Issue 539](https://github.com/gwu-libraries/launchpad/issues/539) 
+* Test Case (live): [1351475](http://findit.library.gwu.edu/item/1351475 )  [1351475]
+* Test Cases (gwfindit-test): [1351475 ](http://gwfindit-test.wrlc.org/item/5622951) [1351475 ]
+
+Page with title "H.L. Menkin" displays. Holdings at WRLC Shared Collections Facility have CLS Request links.
