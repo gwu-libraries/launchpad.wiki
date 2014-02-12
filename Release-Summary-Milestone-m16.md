@@ -19,7 +19,7 @@ These issues may require manual testing
 Feature: **Always show title and bibliographic info to the right of a book jacket thumbnail**. 
 
 * Reference: [Issue 251](https://github.com/gwu-libraries/launchpad/issues/251) and 490
-* Test Case (live): [5622951](http://findit.library.gwu.edu/item/5622951)  [5622951]
+* Test Case (live): [5622951](http://findit.library.gwu.edu/item/5622951)  
 * Test Cases (gwfindit-test): [5622951](http://gwfindit-test.wrlc.org/item/5622951) [5622951 ]
 
 The page with this long title displays. The book jacket is displayed at the top left.
