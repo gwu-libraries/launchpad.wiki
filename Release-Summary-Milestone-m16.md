@@ -20,7 +20,7 @@ Feature: **Always show title and bibliographic info to the right of a book jacke
 
 * Reference: [Issue 251](https://github.com/gwu-libraries/launchpad/issues/251) and 490
 * Test Case (live): [5622951](http://findit.library.gwu.edu/item/5622951)  
-* Test Cases (gwfindit-test): [5622951](http://gwfindit-test.wrlc.org/item/5622951) [5622951 ]
+* Test Cases (gwfindit-test): [5622951](http://gwfindit-test.wrlc.org/item/5622951) 
 
 The page with this long title displays. The book jacket is displayed at the top left.
 Horses / photographs by Michael Eastman ; introductions by Jane Smiley and William H. Gass
@@ -52,15 +52,15 @@ url(r'^oclc/\(OCoLC\)on(?P<oclc>\d{6,10})$', 'oclc'),
 Feature: **Display black font for all online resource labels for other libraries**. 
 
 * Reference: [Issue 401](https://github.com/gwu-libraries/launchpad/issues/401) and 504
-* Test Case (live): [2262190](http://findit.library.gwu.edu/item/5622951)  [2262190]
-* Test Cases (gwfindit-test): [2262190](http://gwfindit-test.wrlc.org/item/5622951) [2262190]
+* Test Case (live): [2262190](http://findit.library.gwu.edu/item/5622951)  
+* Test Cases (gwfindit-test): [2262190](http://gwfindit-test.wrlc.org/item/5622951)
 
 Page with title "Communications of the ACM" displays. Scroll down, verify AU Only, UDC Only, GT Only, MU Only online resource labels are black font.
 
 Feature: **If item is from WRLC, CLS Eligible is true even if item status has a DUE date**. 
 
 * Reference: [Issue 539](https://github.com/gwu-libraries/launchpad/issues/539) 
-* Test Case (live): [1351475](http://findit.library.gwu.edu/item/1351475 )  [1351475]
-* Test Cases (gwfindit-test): [1351475 ](http://gwfindit-test.wrlc.org/item/5622951) [1351475 ]
+* Test Case (live): [1351475](http://findit.library.gwu.edu/item/1351475 )  
+* Test Cases (gwfindit-test): [1351475 ](http://gwfindit-test.wrlc.org/item/5622951) 
 
 Page with title "H.L. Menkin" displays. Holdings at WRLC Shared Collections Facility have CLS Request links.
