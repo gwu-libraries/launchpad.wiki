@@ -5,11 +5,14 @@ Visit the auto-generated index on the [Pages] (https://github.com/gwu-libraries/
 Histogram - most recent first. Bracketed [ id ] indicates available casperjs automated test (see launchpad-autotest repo).
 
 [m16] (https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestone-m16)
+* **16_001** = [260g] . [407g] . [410g] . [412/423]
 * **16_001** = [198] . [227] . [233] . [249] 
-* **16_001** = [349] . [356] . [375] . [381] . [382] . [386] . [387] . [392] . [399]
-* **16_001** = [402] . [406] . [423] . [435] . [473] . [495]
-* **16_001** = [508] . [512] . [516] . [518]
-* **16_001** = 251 . 260 .345 . 352 . 401 . 407 . 410 . 412 . 423 . 429 . 474 . 475
+* **16_001** = [349] . [356] . [375] . [381] . [386] . [387] . [392] . [399]
+* **16_001** = [402] . [406] . [429] . [435] . [473] . [495]
+* **16_001** = [508] . [512] . [516] . [518] . [534] . [536] . [538] . [541]
+
+These issues may require manual testing
+* **16_001** = 251 . 345 . 352 . 401 . 539 . 540
 
 [m15] (https://github.com/gwu-libraries/launchpad/wiki/Release-Summary-Milestones-m15)
 * **15_003** = [479] . [480]. [481] . [482] . [487] . [493]
