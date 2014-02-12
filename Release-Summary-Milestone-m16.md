@@ -10,11 +10,11 @@ These issues are related to user interface changes which may be verified through
 * **16_001** = [260g] . [407g] . [410g] . [412/423]
 * **16_001** = [198] . [227] . [233] . [249] 
 * **16_001** = [349] . [356] . [375] . [381] . [386] . [387] . [392] . [399]
-* **16_001** = [402] . [406] . [435] . [473] . [495]
-* **16_001** = [508] . [512] . [516] . [518] . [534] . [536] . [538] . [540] . [541]
+* **16_001** = [402] . [406] . [429] . [435] . [473] . [495]
+* **16_001** = [508] . [512] . [516] . [518] . [534] . [536] . [538] . [541]
 
 These issues may require manual testing
-* **16_001** = 251 . 345 . 352 . 401 . 429 . 474 . 475 . 539
+* **16_001** = 251 . 345 . 352 . 401 . 539 . 540
 
 Feature: **Always show title and bibliographic info to the right of a book jacket thumbnail**. 
 
@@ -64,3 +64,11 @@ Feature: **If item is from WRLC, CLS Eligible is true even if item status has a 
 * Test Cases (gwfindit-test): [1351475 ](http://gwfindit-test.wrlc.org/item/5622951) 
 
 Page with title "H.L. Menkin" displays. Holdings at WRLC Shared Collections Facility have CLS Request links.
+
+Feature: **Duplicate items should be removed from display**. 
+
+* Reference: [Issue 540](https://github.com/gwu-libraries/launchpad/issues/540) 
+* Test Case (live): [1351475](http://findit.library.gwu.edu/item/1351475)  
+* Test Cases (gwfindit-test): [1351475](http://gwfindit-test.wrlc.org/item/1351475) 
+
+Page with title "H.L. Menkin" displays. There should be only one holding displayed for American.
