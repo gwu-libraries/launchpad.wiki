@@ -1,9 +1,16 @@
-> This page status is: **in progress**. It covers m16_001.
+> This page status is: **in progress**. It covers m16_001 and 002.
 > Issue numbers enclosed in square brackets [ ] can be tested using casperjs automated scripts (see launchpad-autotest repository).
 
+### Release: m16_002 
+Release Date: Approximately February 20, 2014
+Minor bug fixes related to m16_001
+
+These issues are related to user interface changes which may be verified through automated testing. 
+
+* **16_002** = [547] . [548] . [549]
 
 ### Release: m16_001 
-Release Date: Approximately February 11, 2014
+Release Date: Approximately February 18, 2014
 
 These issues are related to user interface changes which may be verified through automated testing. Those marked [000g] verify that a change is present in the git repository.
 
