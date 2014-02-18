@@ -45,7 +45,7 @@ Feature: **update URLS.py to handle 10-digit oclc numbers**.
 * Reference: [Issue 352](https://github.com/gwu-libraries/launchpad/issues/352)
 Check urls.py for two entries.
 ```
-url(r'^oclc/\(OCoLC\)on(?P<oclc>\d{6,10})$', 'oclc'),
+url(r'^oclc/on(?P<oclc>\d{6,10})$', 'oclc'),
 url(r'^oclc/\(OCoLC\)on(?P<oclc>\d{6,10})$', 'oclc'),
 ```
 
