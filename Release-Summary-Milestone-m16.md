@@ -61,7 +61,7 @@ Feature: **If item is from WRLC, CLS Eligible is true even if item status has a 
 
 * Reference: [Issue 539](https://github.com/gwu-libraries/launchpad/issues/539) 
 * Test Case (live): [1351475](http://findit.library.gwu.edu/item/1351475 )  
-* Test Cases (gwfindit-test): [1351475 ](http://gwfindit-test.wrlc.org/item/5622951) 
+* Test Cases (gwfindit-test): [1351475 ](http://gwfindit-test.wrlc.org/item/1351475) 
 
 Page with title "H.L. Menkin" displays. Holdings at WRLC Shared Collections Facility have CLS Request links.
 
