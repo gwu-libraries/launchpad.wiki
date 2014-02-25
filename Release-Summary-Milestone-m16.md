@@ -2,7 +2,7 @@
 > Issue numbers enclosed in square brackets [ ] can be tested using casperjs automated scripts (see launchpad-autotest repository).
 
 ### Release: m16_002 
-Release Date: Approximately February 20, 2014
+Release Date: Approximately February 26, 2014
 Minor bug fixes related to m16_001
 
 These issues are related to user interface changes which may be verified through automated testing. 
