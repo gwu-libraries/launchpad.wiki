@@ -1,3 +1,7 @@
+Launchpad could have a Course Reserves link in the header after ‘found a problem?”
+
+The Course Reserves page would be a search form. The user would select a search type from course id, instructor last name, department, or book title. The form would submit a search request to launchpad. 
+
 A search request submitted to Launchpad could have the form  **/reserves/searchtype/searchterm**
 
 /reserves/course/**6302**
