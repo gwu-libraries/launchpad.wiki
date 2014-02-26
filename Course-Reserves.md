@@ -1,12 +1,12 @@
-A search request submitted to Launchpad could have the form  /reserves/searchtype/searchterm
+A search request submitted to Launchpad could have the form  **/reserves/searchtype/searchterm**
 
-/reserves/course/1234
+/reserves/course/**6302**
 
-/reserves/instructor/lancaster
+/reserves/instructor/**lancaster**
 
-/reserves/dept/accy
+/reserves/dept/**accy**
 
-/reserves/title/accounting
+/reserves/title/**accounting**
 
 Launchpad could return a table listing titles that match. Title links to search by bibid, Dept. links to search by department, Instructor links to search by instructor something like this:
  
@@ -34,17 +34,11 @@ FROM
 (((((((BIB_ITEM INNER JOIN RESERVE_LIST_ITEMS ON BIB_ITEM.ITEM_ID = RESERVE_LIST_ITEMS.ITEM_ID) 
 
 INNER JOIN RESERVE_LIST_COURSES ON RESERVE_LIST_ITEMS.RESERVE_LIST_ID = RESERVE_LIST_COURSES.RESERVE_LIST_ID)
-
 INNER JOIN DEPARTMENT ON RESERVE_LIST_COURSES.DEPARTMENT_ID = DEPARTMENT.DEPARTMENT_ID) 
-
 INNER JOIN INSTRUCTOR ON RESERVE_LIST_COURSES.INSTRUCTOR_ID = INSTRUCTOR.INSTRUCTOR_ID) 
-
 INNER JOIN COURSE ON RESERVE_LIST_COURSES.COURSE_ID = COURSE.COURSE_ID) 
-
 INNER JOIN BIB_TEXT ON BIB_ITEM.BIB_ID = BIB_TEXT.BIB_ID) 
-
 INNER JOIN BIB_MASTER ON BIB_TEXT.BIB_ID = BIB_MASTER.BIB_ID) 
-
 INNER JOIN LIBRARY ON BIB_MASTER.LIBRARY_ID = LIBRARY.LIBRARY_ID
 
 WHERE 
