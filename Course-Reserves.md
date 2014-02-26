@@ -11,14 +11,15 @@ A search request submitted to Launchpad could have the form  /reserves/searchtyp
 Launchpad could return a table listing titles that match. Title links to search by bibid, Dept. links to search by department, Instructor links to search by instructor something like this:
  
 **Titles on Reserve for Department ACCY**
+| Location, Title                                       |  Dept     | Course   | Instructor |
+| ----------------------------------------------------- | --------- |--------- | ---------- |
+| **George Washington** ||||
+| Accounting /	                                        |  ACCY	| GW 2001 | Li|
+| Business Law : The Ethical, Global, and E-Commerce    |  ACCY	| GW 6601 | Moersen|
+| Characteristics and Skills of the Forensic Accountant |  ACCY	| GW 6302 | Mankins|
+| Financial Accounting /                                |  ACCY	| GW 1051 | Lucero|
+| Intermediate accounting /                             |  ACCY	| GW 6104 | Lancaster|
 
-Location, Title						Dept	Course	Instructor
-George Washington```
-Accounting /						ACCY	GW 2001	Li
-Business Law : The Ethical, Global, and E-Commerce	ACCY	GW 6601	Moersen
-Characteristics and Skills of the Forensic Accountant	ACCY	GW 6302	Mankins
-Financial Accounting /					ACCY	GW 1051	Lucero
-Intermediate accounting /				ACCT	GW 6104	Lancaster
 
  
 `SQL for matching department match`
