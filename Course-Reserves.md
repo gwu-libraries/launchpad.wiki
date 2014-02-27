@@ -20,10 +20,10 @@ Launchpad could return a table listing titles that match. Title links to search 
 | ----------------------------------------------------- | --------- |--------- | ---------- |
 | **George Washington** | | | |
 | [Accounting](#) /	                                        |  ACCY	| GW 2001 | Li|
-| Business Law : The Ethical, Global, and E-Commerce    |  ACCY	| GW 6601 | Moersen|
-| Characteristics and Skills of the Forensic Accountant |  ACCY	| GW 6302 | Mankins|
-| Financial Accounting /                                |  ACCY	| GW 1051 | Lucero|
-| Intermediate accounting /                             |  ACCY	| GW 6104 | Lancaster|
+| [Business Law : The Ethical, Global, and E-Commerce](#)    |  ACCY	| GW 6601 | Moersen|
+| [Characteristics and Skills of the Forensic Accountant](#) |  ACCY	| GW 6302 | Mankins|
+| [Financial Accounting](#) /                                |  ACCY	| GW 1051 | Lucero|
+| [Intermediate accounting] (#) /                             |  ACCY	| GW 6104 | Lancaster|
 
 
  
