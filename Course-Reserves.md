@@ -2,7 +2,9 @@ Launchpad could have a Course Reserves link in the header after ‘found a probl
 
 Using the Course Reserves  search form, a user would select a search type from course id, instructor last name, department, or book title. The form would submit a search request to launchpad with a reserves url as described below. 
 
-A search request submitted to Launchpad could have the form  **/reserves/searchtype/searchterm**
+One approach could be to have the search form submit the request to Launchpad in this form 
+
+**/reserves/searchtype/searchterm**
 
 /reserves/course/**6302**
 
@@ -11,6 +13,8 @@ A search request submitted to Launchpad could have the form  **/reserves/searcht
 /reserves/dept/**acc**
 
 /reserves/title/**accounting**
+
+Alternatively, the form could submit the request in the form /reserves/?q=title:accounting
 
 Launchpad reserve search would return a table listing titles that match. The Title links are directed to search launchpad by bibid, Dept. links target  reserve search by department, Instructor links target reserve search by instructor. Results might look something like the table below. (Dept is not linked because this result a search for department.)
  
