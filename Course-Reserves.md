@@ -26,8 +26,10 @@ Launchpad could return a table listing titles that match. Title links to search 
 | [Intermediate accounting] (#) /                            |  ACCY	| GW [6104] (#) | [Lancaster] (#)|
 
 
+
+***
  
-**SQL for matching department match**
+**SQL for department search**
 
 SELECT 
 
