@@ -14,7 +14,7 @@ A search request submitted to Launchpad could have the form  **/reserves/searcht
 
 Launchpad could return a table listing titles that match. Title links to search by bibid, Dept. links to search by department, Instructor links to search by instructor something like the table below. Dept is not linked because this result a search for department.
  
-**Titles on Reserve for Department ACCY**
+**Titles on Reserve for Department ACC**
 
 | Institution, Title                                    |  Dept     | Course   | Instructor |
 | ----------------------------------------------------- | --------- |--------- | ---------- |
@@ -54,7 +54,7 @@ INNER JOIN BIB_MASTER ON BIB_TEXT.BIB_ID = BIB_MASTER.BIB_ID)
 INNER JOIN LIBRARY ON BIB_MASTER.LIBRARY_ID = LIBRARY.LIBRARY_ID
 
 WHERE 
-(((DEPARTMENT.DEPARTMENT_CODE) Like “*ACCY*”) 
+(((DEPARTMENT.DEPARTMENT_CODE) Like “*ACC*”) 
 
 AND ((COURSE.END_DATE) Is Null Or (COURSE.END_DATE)>Now()))
 
