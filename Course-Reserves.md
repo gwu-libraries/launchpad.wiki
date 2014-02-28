@@ -29,7 +29,7 @@ Launchpad could return a table listing titles that match. Title links to search 
 
 ***
  
-**SQL for department search**
+SQL for department search
 
 SELECT 
 
