@@ -12,7 +12,7 @@ A search request submitted to Launchpad could have the form  **/reserves/searcht
 
 /reserves/title/**accounting**
 
-Launchpad could return a table listing titles that match. Title links to search by bibid, Dept. links to search by department, Instructor links to search by instructor something like the table below. Dept is not linked because this result a search for department.
+Launchpad reserve search would return a table listing titles that match. The Title links are directed to search launchpad by bibid, Dept. links target  reserve search by department, Instructor links target reserve search by instructor. Results might look something like the table below. (Dept is not linked because this result a search for department.)
  
 **Titles on Reserve for Department ACC**
 
