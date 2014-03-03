@@ -1,6 +1,6 @@
 [JSON-LD](http://json-ld.org/) is a relatively new [W3C recommendation](http://www.w3.org/TR/json-ld/) for expressing Linked Data in JSON. Even though it is a new standard, it has been in development for a few years, and has been used fairly heavily already, notably by the [DPLA](http://dp.la/info/developers/codex/). 
 
-If you get bored of reading specifications, I recommend Markus Lanthaler's talk [Building Next-Gen Web APIs with JSON-LD and Hydra](http://www.youtube.com/watch?v=tRTD2W4W8G4). It has a nice discussion of how JSON-LD fits in with more traditional Web APIs, like the approach taken thus far in Launchpad (REST + JSON). You can probably tune out about halfway through where he talks about Hydra (not that Hydra)...or not, it's actually pretty interesting too from a read/write perspective.
+If you get bored of reading specifications, Markus Lanthaler's talk [Building Next-Gen Web APIs with JSON-LD and Hydra](http://www.youtube.com/watch?v=tRTD2W4W8G4). It has a nice discussion of how JSON-LD fits in with more traditional Web APIs, like the approach taken thus far in Launchpad (REST + JSON). You can probably tune out about halfway through where he talks about Hydra (not that Hydra)...or not, it's actually pretty interesting too from a read/write perspective.
 
 The basic idea is that in JSON-LD you add a `context` key to your JSON so that people know what you mean when you say something has a given `title`. For example instead of simply saying:
 
@@ -23,10 +23,10 @@ you say:
 
 This allows you document exactly what you mean by particular property names, and (in theory) allows others to interoperate easier with you. The library tradition of using a shared understanding of MARC to perform cooperative cataloging make the concept of JSON-LD kind of familiar, and perhaps, compelling? Also, there is possibly some PR value to say GWU is aligning with DPLA? There might also be an opportunity to nudge DPLA towards using schema.org as a vocabulary as Launchpad has in its HTML? Or we could instead decide to align with Europeana and DPLA's use of Dublin Core.
 
-Example
--------
+Item Example
+------------
 
-To that end I thought I would show a brief/simple example of [a Launchpad item](http://findit.library.gwu.edu/item/7664616) as JSON-LD using Schema.org:
+To that end here's a brief example of [a Launchpad item](http://findit.library.gwu.edu/item/7664616) as JSON-LD using Schema.org:
 
 ```json
 {
