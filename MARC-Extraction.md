@@ -1,4 +1,4 @@
-When fetching a record by bibid in `voyager.get_bib_data` the full MARC record is fetched and parsed with pymarc. The table below represents what data is pulled out and where it goes in the bib_data Python dictionary:
+When fetching a record by bibid in `voyager.get_bib_data` the full MARC record is fetched and parsed with pymarc. The table below represents what data is pulled out and where it goes in the bib_data Python dictionary. The lastest information is to be found in the file marc.py:
 
 | name                      | marc field specification |
 | ------------------------- | ------------------------ |
