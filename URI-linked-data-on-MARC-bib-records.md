@@ -1,12 +1,13 @@
-This is a list of MARC tags on bib records that could have URI's in subfield number 0. 
-Tag 787 has a URI on subfield letter 'o'
+This is a list of MARC tags on bib records that could have URI's in subfield number 0.  
+Tag 787 has a URI on subfield letter 'o'  
 
-033 DATE/TIME AND PLACE OF AN EVENT (R)
-034  $a-$z CODED CARTOGRAPHIC MATHEMATICAL DATA:  
-043  $a, $b, $c GEOGRAPHIC AREA CODE 
-336 Content type
-337 Media type
-338 Carrier type
+
+033 DATE/TIME AND PLACE OF AN EVENT (R)  
+034  $a-$z CODED CARTOGRAPHIC MATHEMATICAL DATA:    
+043  $a, $b, $c GEOGRAPHIC AREA CODE  
+336 Content type  
+337 Media type  
+338 Carrier type  
 340 Physical medium
 344 Sound characteristics
 345 Projection characteristics of moving image
