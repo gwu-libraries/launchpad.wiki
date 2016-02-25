@@ -24,6 +24,8 @@ Request this title through Interlibrary Loan
 **Services**  
 Export citation to: Refworks    
 
+The URL is http://findit.library.gwu.edu/isbn/0761304908    
+
 ### If you come from the Findit @ GW link in Worldcat, you see this:    
  
 Brain    
