@@ -1,5 +1,5 @@
-This result is based on using marcxml to parse this data.
-```records = marcxml.parse_xml_to_array(urlopen(url))```
+This result is based on using marcxml to parse this data.    
+```records = marcxml.parse_xml_to_array(urlopen(url))```    
 =LDR  00000cas a2200000K  4500  
 =001  609102750  
 =008  100423c19619999sw\\x\m\o\\\\\0\\\b0eng\d  
