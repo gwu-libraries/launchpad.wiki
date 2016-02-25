@@ -16,7 +16,7 @@ This result is based on using marcxml to parse this data.
 =710  2\$aUppsala universitet.  
 =856  40$3HathiTrust Digital Library Limited view (search only)$uhttp://catalog.hathitrust.org/api/volumes/oclc/2095473.html     
 
-The result (m35) list the following information:
+The result (m35) list the following information:    
 Brain    
 Anna Sandeman 
 Copper Beech Books 1996.    
