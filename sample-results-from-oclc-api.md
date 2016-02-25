@@ -1,20 +1,23 @@
 This result is based on using marcxml to parse this data.    
 ```records = marcxml.parse_xml_to_array(urlopen(url))```    
-=LDR  00000cas a2200000K  4500  
-=001  609102750  
-=008  100423c19619999sw\\x\m\o\\\\\0\\\b0eng\d  
-=022  \\$a0439-2132$l0439-2132  
-=041  0\$aengger  
-=245  00$aHistoria religionum$h[electronic resource].  
-=260  \\$aUppsala [etc.]$bAlmqvist & Wiksell.  
-=300  \\$c25 cm.  
-=490  0\$aActa Universitatis Upsaliensis  
-=538  \\$aMaster and use copy. Digital master created according to Benchmark for Faithful Digital Reproductions of Monographs and Serials, Version 1. Digital Library Federation, December 2002.$uhttp://purl.oclc.org/DLF/benchrepro0212$5MiAaHDL  
-=650  \0$aReligion$xHistory.  
-=655  \7$aHistory.$2fast$0(OCoLC)fst01411628  
-=650  \7$aReligion.$2fast$0(OCoLC)fst01093763  
-=710  2\$aUppsala universitet.  
-=856  40$3HathiTrust Digital Library Limited view (search only)$uhttp://catalog.hathitrust.org/api/volumes/oclc/2095473.html     
+=LDR  00000cam a2200000 a 4500    
+=001  34473395    
+=008  960313s1996\\\\ctua\\\b\\\\\\001\0\eng\\    
+=010  \\$a   96013907     
+=020  \\$a0761304908$q(lib. bdg.)    
+=020  \\$a9780761304906$q(lib. bdg.)    
+=100  1\$aSandeman, Anna.    
+=245  10$aBrain /$cAnna Sandeman ; illustrated by Ian Thompson.    
+=260  \\$aBrookfield, Conn. :$bCopper Beech Books,$c1996.    
+=300  \\$a31 pages :$billustrations (some color) ;$c23 cm.    
+=490  1\$aBody books    
+=500  \\$aIncludes index.    
+=520  \\$aDescribes the functions of the brain as the control system of the body and the nervous system, with a focus on learning and remembering as well as problems that can occur within the brain.    
+=650  \0$aBrain$xPhysiology$vJuvenile literature.    
+=650  \1$aBrain.    
+=650  \7$aBrain$xPhysiology.$2fast$0(OCoLC)fst00837651    
+=655  \7$aJuvenile works.$2fast$0(OCoLC)fst01411637    
+=700  1\$aThompson, Ian,$d1964-$eillustrator.    
 
 ### If users come from the link Check Availability at GWU or request through ILL:       
 **Brain /**     
@@ -24,7 +27,7 @@ Request this title through Interlibrary Loan
 **Services**  
 Export citation to: Refworks    
 
-The URL is http://findit.library.gwu.edu/isbn/0761304908    
+The URL is http://findit.library.gwu.edu/oclc/34473395
 
 ### If you come from the Findit @ GW link in Worldcat, you see this:    
  
