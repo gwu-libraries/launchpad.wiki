@@ -21,7 +21,7 @@ This result is based on using marcxml to parse this data.
 Sandeman, Anna.; Thompson, Ian, 1964- illustrator.    
 Copper Beech Books, 1996.   
 Request this title through Interlibrary Loan
-**Services  **  
+**Services**  
 Export citation to: Refworks    
 
 ### If you come from the Findit @ GW link in Worldcat, you see this:    
@@ -32,8 +32,8 @@ Copper Beech Books 1996.
 You are looking for:    
 Sandelman, Anna (1996), Brain,   
 
-Request this title through Interlibrary Loan   
-**Services **      
+Request this title through Interlibrary Loan       
+**Services**      
 
 The URL is:    
 http://findit.library.gwu.edu/isbn/0761304908?sid=FirstSearch%3AWorldCat&genre=book&isbn=9780761304906&title=Brain&date=1996&aulast=Sandeman&
