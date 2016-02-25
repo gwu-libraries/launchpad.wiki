@@ -14,4 +14,17 @@ This result is based on using marcxml to parse this data.
 =655  \7$aHistory.$2fast$0(OCoLC)fst01411628  
 =650  \7$aReligion.$2fast$0(OCoLC)fst01093763  
 =710  2\$aUppsala universitet.  
-=856  40$3HathiTrust Digital Library Limited view (search only)$uhttp://catalog.hathitrust.org/api/volumes/oclc/2095473.html  
+=856  40$3HathiTrust Digital Library Limited view (search only)$uhttp://catalog.hathitrust.org/api/volumes/oclc/2095473.html     
+
+The result (m35) list the following information:
+Brain    
+Anna Sandeman 
+Copper Beech Books 1996.    
+You are looking for:    
+Sandelman, Anna (1996), Brain,   
+
+Request this title through Interlibrary Loan   
+Services       
+
+The URL is:    
+http://findit.library.gwu.edu/isbn/0761304908?sid=FirstSearch%3AWorldCat&genre=book&isbn=9780761304906&title=Brain&date=1996&aulast=Sandeman&
