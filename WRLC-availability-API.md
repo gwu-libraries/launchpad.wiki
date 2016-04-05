@@ -1,0 +1,1 @@
+Summon calls an availability script at WRLC. Its a small php function. An example call is http://wrlcapi.wrlc.org/bibstatus/index.php?id=13352232
