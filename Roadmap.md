@@ -1,0 +1,16 @@
+## Current Release (m40_001) July, 2016
+This release focuses on upgrading the Ubuntu server from Ubuntu 12 to 14.4 and upgrading Oracle to 1.8
+
+
+## Near Term (m41_001) August, 2016 - December 2016
+We have tentatively assigned a few issues to milestone m41_001. Those issues describe work that would need to be done to accommodate the changes to the way Gelman periodicals are cataloged as proposed by the Continuing Resources group.
+These issues should be given priority.
+
+The majority of pending issues are enhancement ideas, represented by the tag 'consider'
+
+## Longer Term 
+The consortium libraries plan to migrate from Voyager and Summon to Alma and Primo, with an implementation target of Summer, 2018. The most active implementation period will be November/December 2017 through August, 2018. 
+
+Primo
+* We will be able to have a bento search interact with the Primo search API and return results scoped to articles vs items in the library catalog, just as we do now with Summon. 
+* Based on information provided at the ExLibris Users group meeting, it appears that the Primo discovery catalog will be much better, and more customizable than Summon. Primo will manage functions currently handled by the MyAccount and CLS fuctions through WRLC.  A likely scenario is that there would be little advantage to link users from Primo to a custom catalog view like launchpad.
