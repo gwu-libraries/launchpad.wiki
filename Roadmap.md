@@ -11,7 +11,9 @@ Remaining work entails
 This work should be complete by mid-August.
 
 ## Near Term (m41_001) mid-August, 2016 - December 2016
-We have tentatively assigned a few issues to milestone m41_001. Those issues describe work that would need to be done to accommodate the changes to the way Gelman periodicals are cataloged as proposed by the Continuing Resources group.
+We have tentatively assigned a few issues to [milestone m41_001](https://github.com/gwu-libraries/launchpad/milestone/73). 
+
+Those issues describe work that would need to be done to accommodate the changes to the way Gelman periodicals are cataloged as proposed by the Continuing Resources group.
 These issues should be given priority.
 
 The majority of other pending issues are enhancement ideas, represented by the tag 'consider' and would fall under longer term work.
