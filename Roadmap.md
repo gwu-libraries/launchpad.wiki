@@ -1,12 +1,20 @@
-## Current Release (m40_001) July, 2016
-This release focuses on upgrading the Ubuntu server from Ubuntu 12 to 14.4 and upgrading Oracle to 1.8
+## Current Release (m40_001) August, 2016
+This release focuses on upgrading the Ubuntu server from Ubuntu 12 to 14.4 and upgrading Oracle to Release 1.8, both of which are necessary. The procedure has been completed on three developer servers and the Ubuntu 14.4 test server. 
 
+Remaining work entails 
+* updating our semi-automated deployment script (fabric), 
+* establising a new Ubuntu 14.4 production server, 
+* deploying the system from a development server to the new test server,
+* deploying the system from a development server to the new production server, and 
+* redirecting traffic to the new production server.
 
-## Near Term (m41_001) August, 2016 - December 2016
+This work should be complete by mid-August.
+
+## Near Term (m41_001) mid-August, 2016 - December 2016
 We have tentatively assigned a few issues to milestone m41_001. Those issues describe work that would need to be done to accommodate the changes to the way Gelman periodicals are cataloged as proposed by the Continuing Resources group.
 These issues should be given priority.
 
-The majority of pending issues are enhancement ideas, represented by the tag 'consider'
+The majority of other pending issues are enhancement ideas, represented by the tag 'consider' and would fall under longer term work.
 
 ## Longer Term 
 The consortium libraries plan to migrate from Voyager and Summon to Alma and Primo, with an implementation target of Summer, 2018. The most active implementation period will be November/December 2017 through August, 2018. 
