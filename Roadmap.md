@@ -2,11 +2,12 @@
 This release focuses on upgrading the Ubuntu server from Ubuntu 12 to 14.4 and upgrading Oracle to Release 1.8, both of which are necessary. The procedure has been completed on three developer servers and the Ubuntu 14.4 test server. 
 
 Remaining work entails 
-* updating our semi-automated deployment script (fabric), 
-* establising a new Ubuntu 14.4 production server, 
-* deploying the system from a development server to the new test server,
-* deploying the system from a development server to the new production server, and 
-* redirecting traffic to the new production server.
+* test whether we should use SQL-Lite or Postgres for the default database 
+* update our semi-automated deployment script (fabric), 
+* establish a new Ubuntu 14.4 production server, 
+* deploy the system from a development server to the new test server,
+* deploy the system from a development server to the new production server, and 
+* redirect traffic to the new production server.
 
 This work should be complete by mid-August.
 
